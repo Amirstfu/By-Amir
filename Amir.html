@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#07070c">
-    <meta name="description" content="ZYNTH — L'univers créatif d'Amir. Dessin, design, code et imagination.">
+    <meta name="description" content="BY AMIRz — L'univers créatif d'Amir. Dessin, design, code et imagination.">
     <meta name="author" content="Amir">
-    <title>ZYNTH® — Creative Universe by Amir</title>
+    <title>BY AMIRz — Creative Universe</title>
 
     <style>
         /* =========================================
@@ -282,7 +282,7 @@
         .nav-brand-name {
             font-size: 1.12rem;
             font-weight: 950;
-            letter-spacing: 0.13em;
+            letter-spacing: 0.06em;
         }
 
         .nav-links {
@@ -380,10 +380,11 @@
 
         .hero-title {
             margin-left: -6px;
-            font-size: clamp(5.1rem, 12vw, 9.5rem);
+            font-size: clamp(4.4rem, 9.5vw, 7.7rem);
             font-weight: 1000;
-            letter-spacing: -0.105em;
-            line-height: 0.94;
+            letter-spacing: -0.095em;
+            line-height: 0.98;
+            white-space: nowrap;
         }
 
         .hero-title .registered {
@@ -528,7 +529,7 @@
 
         .visual-core span {
             position: relative;
-            font-size: 4.5rem;
+            font-size: 5.3rem;
             font-weight: 1000;
             letter-spacing: -0.12em;
             background: var(--accent-gradient);
@@ -818,7 +819,7 @@
         }
 
         /* =========================================
-           08. IDENTITÉ DE MARQUE ZYNTH
+           08. MON UNIVERS CRÉATIF
         ========================================= */
 
         .brand-section {
@@ -867,30 +868,21 @@
             position: relative;
             z-index: 2;
             display: grid;
-            width: 230px;
+            width: 260px;
             height: 150px;
             place-items: center;
         }
 
-        .brand-logo {
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain;
-        }
-
         .brand-logo-fallback {
-            font-size: clamp(3rem, 6vw, 4.8rem);
+            font-size: clamp(2.7rem, 5vw, 4.2rem);
             font-weight: 1000;
-            letter-spacing: -0.105em;
+            letter-spacing: -0.085em;
+            white-space: nowrap;
             background: var(--accent-gradient);
             -webkit-background-clip: text;
             background-clip: text;
             color: transparent;
             -webkit-text-fill-color: transparent;
-        }
-
-        .brand-logo-fallback[hidden] {
-            display: none;
         }
 
         .brand-visual-tag {
@@ -947,7 +939,7 @@
         }
 
         /* =========================================
-           09. SECTION CODE & PROJETS
+           09. SECTION MES PROJETS
         ========================================= */
 
         .projects-section {
@@ -956,15 +948,15 @@
 
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 22px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
             margin-top: 45px;
         }
 
         .project-card {
             position: relative;
-            min-height: 310px;
-            padding: 33px;
+            min-height: 330px;
+            padding: 27px;
             overflow: hidden;
             border: 1px solid var(--border);
             border-radius: var(--radius-large);
@@ -994,14 +986,15 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 15px;
-            margin-bottom: 32px;
+            gap: 10px;
+            margin-bottom: 28px;
         }
 
         .project-icon {
             display: grid;
             width: 53px;
             height: 53px;
+            flex-shrink: 0;
             place-items: center;
             border: 1px solid var(--border-strong);
             border-radius: 16px;
@@ -1011,14 +1004,15 @@
         }
 
         .project-type {
-            padding: 7px 12px;
+            padding: 7px 10px;
             border: 1px solid var(--border);
             border-radius: 50px;
             color: var(--text-muted);
-            font-size: 0.66rem;
+            font-size: 0.62rem;
             font-weight: 850;
-            letter-spacing: 0.09em;
+            letter-spacing: 0.07em;
             text-transform: uppercase;
+            text-align: center;
         }
 
         .project-card h3 {
@@ -1026,7 +1020,7 @@
             z-index: 1;
             margin-bottom: 11px;
             color: var(--text);
-            font-size: 1.45rem;
+            font-size: 1.32rem;
             font-weight: 850;
             letter-spacing: -0.04em;
         }
@@ -1034,9 +1028,8 @@
         .project-card p {
             position: relative;
             z-index: 1;
-            max-width: 430px;
             color: var(--text-secondary);
-            font-size: 0.86rem;
+            font-size: 0.82rem;
             line-height: 1.85;
         }
 
@@ -1050,12 +1043,30 @@
         }
 
         .project-tag {
-            padding: 6px 11px;
+            padding: 6px 10px;
             border: 1px solid var(--border);
             border-radius: 8px;
             color: var(--accent);
+            font-size: 0.66rem;
+            font-weight: 750;
+        }
+
+        .project-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            margin-top: 22px;
+            color: var(--text-muted);
             font-size: 0.69rem;
             font-weight: 750;
+        }
+
+        .project-status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #42dca1;
+            box-shadow: 0 0 10px rgba(66, 220, 161, 0.4);
         }
 
         .code-manifesto {
@@ -1197,7 +1208,7 @@
             color: var(--text);
             font-size: 0.86rem;
             font-weight: 950;
-            letter-spacing: 0.14em;
+            letter-spacing: 0.06em;
         }
 
         .footer-copy {
@@ -1341,6 +1352,17 @@
            15. RESPONSIVE DESIGN
         ========================================= */
 
+        @media (max-width: 1050px) {
+            .projects-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .project-card:last-child {
+                grid-column: 1 / -1;
+                min-height: 280px;
+            }
+        }
+
         @media (max-width: 950px) {
             .hero-grid {
                 grid-template-columns: 1fr 0.75fr;
@@ -1348,7 +1370,7 @@
             }
 
             .hero-title {
-                font-size: clamp(5rem, 11vw, 7.3rem);
+                font-size: clamp(4rem, 9vw, 6.2rem);
             }
 
             .hero-visual {
@@ -1427,7 +1449,8 @@
 
             .hero-title {
                 margin-left: 0;
-                font-size: clamp(5.1rem, 19vw, 7.7rem);
+                font-size: clamp(3.9rem, 13.5vw, 6rem);
+                letter-spacing: -0.09em;
             }
 
             .hero-subtitle {
@@ -1516,7 +1539,9 @@
                 margin-top: 32px;
             }
 
-            .project-card {
+            .project-card,
+            .project-card:last-child {
+                grid-column: auto;
                 min-height: 285px;
                 padding: 26px;
             }
@@ -1552,7 +1577,7 @@
             }
 
             .hero-title {
-                font-size: 4.6rem;
+                font-size: 3.6rem;
             }
 
             .gallery-grid {
@@ -1570,6 +1595,10 @@
 
             .visual-orbit {
                 width: 310px;
+            }
+
+            .brand-logo-wrap {
+                transform: scale(0.85);
             }
         }
 
@@ -1598,7 +1627,7 @@
         /* Appliquer le thème sauvegardé avant l'affichage de la page */
         (function () {
             try {
-                const savedTheme = localStorage.getItem("zynth-theme");
+                const savedTheme = localStorage.getItem("byam-theme");
 
                 if (savedTheme === "light" || savedTheme === "dark") {
                     document.documentElement.dataset.theme = savedTheme;
@@ -1624,16 +1653,16 @@
     <header class="site-header">
         <nav class="navbar container" aria-label="Navigation principale">
 
-            <a href="#accueil" class="nav-brand" aria-label="ZYNTH, accueil">
-                <span class="nav-brand-symbol">Z</span>
-                <span class="nav-brand-name">ZYNTH<span class="gradient-text">.</span></span>
+            <a href="#accueil" class="nav-brand" aria-label="BY AMIRz, accueil">
+                <span class="nav-brand-symbol">A</span>
+                <span class="nav-brand-name">BY AMIRz<span class="gradient-text">.</span></span>
             </a>
 
             <ul class="nav-links">
                 <li><a href="#accueil">Accueil</a></li>
                 <li><a href="#galerie">Créations</a></li>
-                <li><a href="#marque">La marque</a></li>
-                <li><a href="#projets">Code</a></li>
+                <li><a href="#univers">Mon univers</a></li>
+                <li><a href="#projets">Mes projets</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
@@ -1684,7 +1713,7 @@
                     </div>
 
                     <h1 class="hero-title">
-                        <span class="gradient-text">ZYNTH</span><span class="registered">®</span>
+                        <span class="gradient-text">BY AMIRz</span>
                     </h1>
 
                     <p class="hero-subtitle">
@@ -1695,8 +1724,8 @@
                         Moi, c'est <strong>Amir</strong>, un lycéen de 16 ans,
                         rêveur, créatif et constamment curieux.
                         Entre mes carnets de croquis, la construction de
-                        mon univers <strong>ZYNTH</strong>, le code et mes cours,
-                        je cherche toujours de nouvelles façons de créer.
+                        mes projets, le code et mes cours, je cherche toujours
+                        de nouvelles façons de créer.
                         Au lycée, je maintiens naturellement
                         <strong>15 de moyenne générale</strong>, tout en
                         gardant du temps pour imaginer, apprendre et construire
@@ -1718,8 +1747,8 @@
                             </svg>
                         </a>
 
-                        <a href="#marque" class="button-secondary">
-                            Découvrir ZYNTH
+                        <a href="#projets" class="button-secondary">
+                            Découvrir mes projets
                         </a>
                     </div>
 
@@ -1731,7 +1760,7 @@
                     <div class="visual-orbit visual-orbit-two"></div>
 
                     <div class="visual-core">
-                        <span>Z.</span>
+                        <span>A.</span>
                     </div>
 
                     <div class="floating-card floating-card-one">
@@ -2006,37 +2035,22 @@
 
 
         <!-- =========================================
-             IDENTITÉ DE LA MARQUE ZYNTH
+             MON UNIVERS CRÉATIF
         ========================================== -->
 
-        <section class="section brand-section" id="marque">
+        <section class="section brand-section" id="univers">
             <div class="container brand-layout">
 
                 <div class="brand-visual reveal">
 
                     <div class="brand-logo-wrap">
-
-                        <!--
-                            LOGO ZYNTH
-                            Ajoute ton fichier logo.png à la racine du projet.
-                            Il remplacera automatiquement le logo typographique.
-                        -->
-
-                        <img
-                            class="brand-logo"
-                            src="logo.png"
-                            alt="Logo officiel de ZYNTH"
-                            onerror="this.hidden = true; this.nextElementSibling.hidden = false;"
-                        >
-
-                        <span class="brand-logo-fallback" hidden>
-                            ZYNTH
+                        <span class="brand-logo-fallback">
+                            BY AMIRz
                         </span>
-
                     </div>
 
                     <span class="brand-visual-tag">
-                        EST. BY AMIR
+                        CREATIVE UNIVERSE
                     </span>
 
                 </div>
@@ -2044,24 +2058,22 @@
 
                 <div class="brand-content reveal">
 
-                    <div class="section-label">02 / L'univers ZYNTH</div>
+                    <div class="section-label">02 / Mon univers</div>
 
                     <h2 class="section-title">
                         Une idée devient<br>
-                        une <span class="gradient-text">identité.</span>
+                        une <span class="gradient-text">création.</span>
                     </h2>
 
                     <p class="section-description">
-                        ZYNTH, c'est bien plus qu'un nom.
-                        C'est un univers que je construis progressivement,
+                        Mon univers créatif se construit progressivement,
                         à partir de mes inspirations, de mes dessins
                         et de mon envie de créer quelque chose qui me ressemble.
                         <br><br>
                         Tout commence sur une feuille de papier.
                         Une forme, un symbole, une idée.
                         Puis viennent les recherches, les essais,
-                        le design et la construction d'une véritable
-                        identité de marque.
+                        le design et la construction de nouveaux projets.
                     </p>
 
                     <div class="brand-points">
@@ -2093,8 +2105,8 @@
                             <div>
                                 <h3>Une vision qui évolue</h3>
                                 <p>
-                                    ZYNTH évolue avec mes idées, mes projets
-                                    et tout ce que je découvre au fil du temps.
+                                    Des idées, des expériences et des créations
+                                    qui évoluent avec moi au fil du temps.
                                 </p>
                             </div>
                         </div>
@@ -2108,14 +2120,14 @@
 
 
         <!-- =========================================
-             CODE & PROJETS
+             MES PROJETS
         ========================================== -->
 
         <section class="section projects-section" id="projets">
             <div class="container">
 
                 <div class="reveal">
-                    <div class="section-label">03 / Code &amp; expérimentation</div>
+                    <div class="section-label">03 / Mes projets</div>
 
                     <h2 class="section-title">
                         Imaginer, développer,<br>
@@ -2123,16 +2135,51 @@
                     </h2>
 
                     <p class="section-description">
-                        J'aime aussi transformer mes idées en expériences
-                        numériques. Le code est un autre moyen de créer,
-                        d'expérimenter et de repousser les limites de mon imagination.
+                        Voici les projets que je développe et les idées
+                        que je souhaite transformer en créations concrètes.
+                        Du design au développement, chacun représente
+                        une nouvelle étape de mon évolution.
                     </p>
                 </div>
 
 
                 <div class="projects-grid">
 
-                    <!-- PROJET 01 : JEU -->
+                    <!-- PROJET 01 : ZYNTH -->
+
+                    <article class="project-card reveal">
+
+                        <div class="project-top">
+                            <div class="project-icon">◈</div>
+                            <span class="project-type">Brand creation</span>
+                        </div>
+
+                        <h3>ZYNTH</h3>
+
+                        <p>
+                            Ma marque en création. Un univers que je développe
+                            progressivement, depuis mes premiers dessins
+                            et recherches graphiques jusqu'à une véritable
+                            identité de marque. L'objectif : donner vie à
+                            une vision personnelle à travers le design,
+                            la créativité et des idées originales.
+                        </p>
+
+                        <div class="project-tags">
+                            <span class="project-tag">Branding</span>
+                            <span class="project-tag">Design</span>
+                            <span class="project-tag">Créativité</span>
+                        </div>
+
+                        <div class="project-status">
+                            <span class="project-status-dot"></span>
+                            En cours de création
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJET 02 : JEU -->
 
                     <article class="project-card reveal">
 
@@ -2158,10 +2205,15 @@
                             <span class="project-tag">Game Design</span>
                         </div>
 
+                        <div class="project-status">
+                            <span class="project-status-dot"></span>
+                            Projet en développement
+                        </div>
+
                     </article>
 
 
-                    <!-- PROJET 02 : ENCYCLOPÉDIE -->
+                    <!-- PROJET 03 : ENCYCLOPÉDIE -->
 
                     <article class="project-card reveal">
 
@@ -2184,6 +2236,11 @@
                             <span class="project-tag">CSS</span>
                             <span class="project-tag">JavaScript</span>
                             <span class="project-tag">Education</span>
+                        </div>
+
+                        <div class="project-status">
+                            <span class="project-status-dot"></span>
+                            Projet en développement
                         </div>
 
                     </article>
@@ -2228,12 +2285,6 @@
                             Tu peux me contacter par e-mail.
                         </p>
 
-                        <!--
-                            IMPORTANT :
-                            Remplace cette adresse par ta véritable adresse e-mail
-                            dans la constante EMAIL située dans le JavaScript.
-                        -->
-
                         <span class="contact-email" id="contactEmail">
                             ton-email@exemple.com
                         </span>
@@ -2277,11 +2328,11 @@
         <div class="container footer-inner">
 
             <a href="#accueil" class="footer-brand">
-                ZYNTH<span class="gradient-text">.</span>
+                BY AMIRz<span class="gradient-text">.</span>
             </a>
 
             <p class="footer-copy">
-                © <span id="currentYear"></span> ZYNTH — Créé avec
+                © <span id="currentYear"></span> BY AMIRz — Créé avec
                 <span>✦</span> par Amir.
             </p>
 
@@ -2345,7 +2396,7 @@
 
         /* =========================================
            01. CONFIGURATION PERSONNALISABLE
-        ========================================== */
+        ========================================= */
 
         /*
             MODIFIE CETTE ADRESSE AVANT DE PUBLIER TON SITE.
@@ -2359,7 +2410,7 @@
 
         /* =========================================
            02. SÉLECTEURS
-        ========================================== */
+        ========================================= */
 
         const html = document.documentElement;
 
@@ -2381,7 +2432,7 @@
 
         /* =========================================
            03. DOUBLE THÈME
-        ========================================== */
+        ========================================= */
 
         const sunIcon = `
             <circle cx="12" cy="12" r="4"></circle>
@@ -2438,7 +2489,7 @@
             html.dataset.theme = theme;
 
             try {
-                localStorage.setItem("zynth-theme", theme);
+                localStorage.setItem("byam-theme", theme);
             } catch (error) {
                 // Le site continue de fonctionner sans stockage local.
             }
@@ -2460,7 +2511,7 @@
 
         /* =========================================
            04. LIGHTBOX DE LA GALERIE
-        ========================================== */
+        ========================================= */
 
         let previousFocusedElement = null;
 
@@ -2490,7 +2541,7 @@
 
             lightboxCaption.textContent = title
                 ? title.textContent
-                : "Création ZYNTH";
+                : "Création personnelle";
 
             lightbox.hidden = false;
 
@@ -2545,7 +2596,7 @@
 
         /* =========================================
            05. COPIE DE L'ADRESSE E-MAIL
-        ========================================== */
+        ========================================= */
 
         let toastTimeout = null;
 
@@ -2653,7 +2704,7 @@
 
         /* =========================================
            06. ANNÉE AUTOMATIQUE DU FOOTER
-        ========================================== */
+        ========================================= */
 
         document.getElementById("currentYear").textContent =
             new Date().getFullYear();
@@ -2661,7 +2712,7 @@
 
         /* =========================================
            07. ANIMATIONS AU DÉFILEMENT
-        ========================================== */
+        ========================================= */
 
         const revealElements = document.querySelectorAll(".reveal");
 
@@ -2710,7 +2761,7 @@
 
         /* =========================================
            08. GESTION DES IMAGES DE LA GALERIE
-        ========================================== */
+        ========================================= */
 
         /*
             Chaque dessin possède déjà son événement onerror
@@ -2732,13 +2783,13 @@
 
 
         /* =========================================
-           09. VÉRIFICATION DES ÉLÉMENTS PRINCIPAUX
-        ========================================== */
+           09. INITIALISATION
+        ========================================= */
 
         document.addEventListener("DOMContentLoaded", function () {
 
             // Le site reste autonome et fonctionnel sans ressource externe.
-            document.body.classList.add("zynth-ready");
+            document.body.classList.add("portfolio-ready");
 
         });
 
