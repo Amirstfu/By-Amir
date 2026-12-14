@@ -1,16 +1,19 @@
 <!DOCTYPE html>
 <html lang="fr" data-theme="dark">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#07070c">
-    <meta name="description" content="BY AMIRz — L'univers créatif d'Amir. Dessin, design, code et imagination.">
+    <meta name="description" content="BY AMIRz — Portfolio créatif d'Amir. Découvrez ZYNTH, sa marque de vêtements, ses dessins et son univers créatif.">
     <meta name="author" content="Amir">
+
     <title>BY AMIRz — Creative Universe</title>
 
     <style>
+
         /* =========================================
-           01. VARIABLES & DOUBLE THÈME
+           01. VARIABLES ET THÈMES
         ========================================= */
 
         :root {
@@ -20,7 +23,7 @@
             --background-secondary: #0b0b13;
             --surface: #11111a;
             --surface-hover: #191926;
-            --surface-soft: rgba(255, 255, 255, 0.035);
+            --surface-soft: rgba(255,255,255,0.035);
 
             --text: #f5f4fa;
             --text-secondary: #a4a2b5;
@@ -28,20 +31,19 @@
 
             --accent: #3b82f6;
             --accent-secondary: #8b5cf6;
-            --accent-gradient: linear-gradient(120deg, #3b82f6, #8b5cf6);
-            --accent-glow: rgba(99, 102, 241, 0.24);
+            --accent-gradient: linear-gradient(120deg,#3b82f6,#8b5cf6);
+            --accent-glow: rgba(99,102,241,0.24);
 
-            --border: rgba(255, 255, 255, 0.085);
-            --border-strong: rgba(255, 255, 255, 0.14);
+            --border: rgba(255,255,255,0.085);
+            --border-strong: rgba(255,255,255,0.14);
 
-            --header-background: rgba(7, 7, 12, 0.78);
-            --card-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);
+            --header-background: rgba(7,7,12,0.78);
+            --card-shadow: 0 20px 70px rgba(0,0,0,0.25);
 
-            --radius-small: 14px;
             --radius-medium: 22px;
             --radius-large: 30px;
 
-            --transition: 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+            --transition: 0.35s cubic-bezier(0.2,0.8,0.2,1);
         }
 
         html[data-theme="light"] {
@@ -51,7 +53,7 @@
             --background-secondary: #fff9fb;
             --surface: #fff9fb;
             --surface-hover: #fff0f4;
-            --surface-soft: rgba(244, 114, 182, 0.055);
+            --surface-soft: rgba(244,114,182,0.055);
 
             --text: #29202b;
             --text-secondary: #776674;
@@ -59,18 +61,19 @@
 
             --accent: #f472b6;
             --accent-secondary: #ffb7c5;
-            --accent-gradient: linear-gradient(120deg, #ffb7c5, #f472b6);
-            --accent-glow: rgba(244, 114, 182, 0.2);
+            --accent-gradient: linear-gradient(120deg,#ffb7c5,#f472b6);
+            --accent-glow: rgba(244,114,182,0.2);
 
-            --border: rgba(158, 95, 125, 0.12);
-            --border-strong: rgba(158, 95, 125, 0.2);
+            --border: rgba(158,95,125,0.12);
+            --border-strong: rgba(158,95,125,0.2);
 
-            --header-background: rgba(255, 255, 255, 0.82);
-            --card-shadow: 0 20px 70px rgba(191, 111, 145, 0.09);
+            --header-background: rgba(255,255,255,0.82);
+            --card-shadow: 0 20px 70px rgba(191,111,145,0.09);
         }
 
+
         /* =========================================
-           02. RESET & BASE
+           02. RESET
         ========================================= */
 
         *,
@@ -91,27 +94,22 @@
             overflow-x: hidden;
             background: var(--background);
             color: var(--text);
-            font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI",
-                Roboto, Helvetica, Arial, sans-serif;
+
+            font-family:
+                Inter,
+                -apple-system,
+                BlinkMacSystemFont,
+                "Segoe UI",
+                Roboto,
+                Helvetica,
+                Arial,
+                sans-serif;
+
             line-height: 1.65;
+
             transition:
                 background var(--transition),
                 color var(--transition);
-        }
-
-        body,
-        button,
-        a,
-        .surface,
-        .artwork-card,
-        .project-card,
-        .brand-panel,
-        .contact-panel {
-            transition:
-                background-color var(--transition),
-                color var(--transition),
-                border-color var(--transition),
-                box-shadow var(--transition);
         }
 
         button,
@@ -128,15 +126,15 @@
             text-decoration: none;
         }
 
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
         button:focus-visible,
         a:focus-visible {
             outline: 2px solid var(--accent);
             outline-offset: 5px;
-        }
-
-        img {
-            display: block;
-            max-width: 100%;
         }
 
         ::selection {
@@ -151,7 +149,7 @@
 
         .section {
             position: relative;
-            padding: 115px 0;
+            padding: 110px 0;
         }
 
         .section-label {
@@ -159,7 +157,9 @@
             align-items: center;
             gap: 10px;
             margin-bottom: 17px;
+
             color: var(--accent);
+
             font-size: 0.76rem;
             font-weight: 800;
             letter-spacing: 0.19em;
@@ -175,17 +175,21 @@
 
         .section-title {
             max-width: 720px;
+
             color: var(--text);
-            font-size: clamp(2.2rem, 5vw, 3.65rem);
+
+            font-size: clamp(2.2rem,5vw,3.65rem);
             font-weight: 850;
             letter-spacing: -0.065em;
             line-height: 1.12;
         }
 
         .section-description {
-            max-width: 570px;
+            max-width: 590px;
             margin-top: 18px;
+
             color: var(--text-secondary);
+
             font-size: 1rem;
             line-height: 1.9;
         }
@@ -198,6 +202,7 @@
             -webkit-text-fill-color: transparent;
         }
 
+
         /* =========================================
            03. FOND DÉCORATIF
         ========================================= */
@@ -205,11 +210,15 @@
         .background-glow {
             position: absolute;
             z-index: -1;
+
             width: 470px;
             height: 470px;
+
             pointer-events: none;
             border-radius: 50%;
+
             background: var(--accent-glow);
+
             filter: blur(130px);
             opacity: 0.55;
         }
@@ -220,7 +229,7 @@
         }
 
         .glow-two {
-            top: 1000px;
+            top: 1300px;
             left: -280px;
             opacity: 0.25;
         }
@@ -229,10 +238,13 @@
             position: fixed;
             z-index: 20;
             inset: 0;
+
             pointer-events: none;
             opacity: 0.025;
+
             background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
         }
+
 
         /* =========================================
            04. NAVIGATION
@@ -241,18 +253,24 @@
         .site-header {
             position: fixed;
             z-index: 100;
+
             top: 0;
             right: 0;
             left: 0;
+
             border-bottom: 1px solid var(--border);
+
             background: var(--header-background);
+
             backdrop-filter: blur(22px);
             -webkit-backdrop-filter: blur(22px);
         }
 
         .navbar {
             display: flex;
+
             min-height: 82px;
+
             align-items: center;
             justify-content: space-between;
             gap: 25px;
@@ -267,15 +285,21 @@
 
         .nav-brand-symbol {
             display: grid;
+
             width: 37px;
             height: 37px;
+
             place-items: center;
+
             border: 1px solid var(--border-strong);
             border-radius: 12px;
+
             background: var(--accent-gradient);
             color: #fff;
+
             font-size: 18px;
             font-weight: 950;
+
             box-shadow: 0 5px 25px var(--accent-glow);
         }
 
@@ -288,14 +312,17 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 34px;
+            gap: 27px;
+
             list-style: none;
         }
 
         .nav-links a {
             color: var(--text-secondary);
-            font-size: 0.85rem;
+
+            font-size: 0.83rem;
             font-weight: 650;
+
             transition: color 0.2s ease;
         }
 
@@ -303,26 +330,27 @@
             color: var(--accent);
         }
 
-        .nav-actions {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
         .theme-switch {
             display: inline-flex;
+
             min-width: 111px;
             height: 43px;
+
             align-items: center;
             justify-content: center;
             gap: 9px;
+
             padding: 0 14px;
+
             border: 1px solid var(--border-strong);
             border-radius: 50px;
+
             background: var(--surface);
             color: var(--text);
+
             font-size: 0.78rem;
             font-weight: 750;
+
             transition: var(--transition);
         }
 
@@ -338,31 +366,42 @@
             color: var(--accent);
         }
 
+
         /* =========================================
            05. HERO
         ========================================= */
 
         .hero {
             position: relative;
+
             display: flex;
+
             min-height: 790px;
+
             align-items: center;
+
             padding: 145px 0 105px;
         }
 
         .hero-grid {
             display: grid;
+
             grid-template-columns: 1.15fr 0.85fr;
+
             align-items: center;
             gap: 65px;
         }
 
         .hero-intro {
             display: inline-flex;
+
             align-items: center;
             gap: 10px;
+
             margin-bottom: 27px;
+
             color: var(--text-secondary);
+
             font-size: 0.78rem;
             font-weight: 750;
             letter-spacing: 0.16em;
@@ -370,35 +409,32 @@
         }
 
         .status-dot {
-            position: relative;
             width: 8px;
             height: 8px;
+
             border-radius: 50%;
+
             background: #42dca1;
-            box-shadow: 0 0 13px rgba(66, 220, 161, 0.55);
+
+            box-shadow: 0 0 13px rgba(66,220,161,0.55);
         }
 
         .hero-title {
             margin-left: -6px;
-            font-size: clamp(4.4rem, 9.5vw, 7.7rem);
+
+            font-size: clamp(4.4rem,9.5vw,7.7rem);
             font-weight: 1000;
             letter-spacing: -0.095em;
             line-height: 0.98;
             white-space: nowrap;
         }
 
-        .hero-title .registered {
-            display: inline-block;
-            margin-left: 9px;
-            vertical-align: top;
-            font-size: 1rem;
-            letter-spacing: 0;
-        }
-
         .hero-subtitle {
             margin-top: 26px;
+
             color: var(--text);
-            font-size: clamp(1.05rem, 2vw, 1.35rem);
+
+            font-size: clamp(1.05rem,2vw,1.35rem);
             font-weight: 600;
             letter-spacing: -0.025em;
         }
@@ -406,7 +442,9 @@
         .hero-description {
             max-width: 560px;
             margin-top: 19px;
+
             color: var(--text-secondary);
+
             font-size: 0.99rem;
             line-height: 1.95;
         }
@@ -418,30 +456,39 @@
 
         .hero-buttons {
             display: flex;
+
             flex-wrap: wrap;
             align-items: center;
             gap: 15px;
+
             margin-top: 35px;
         }
 
         .button-primary,
         .button-secondary {
             display: inline-flex;
+
             min-height: 51px;
+
             align-items: center;
             justify-content: center;
             gap: 10px;
+
             padding: 0 23px;
+
             border: 1px solid transparent;
             border-radius: 50px;
+
             font-size: 0.85rem;
             font-weight: 800;
+
             transition: var(--transition);
         }
 
         .button-primary {
             background: var(--accent-gradient);
             color: #fff;
+
             box-shadow: 0 8px 30px var(--accent-glow);
         }
 
@@ -452,6 +499,7 @@
 
         .button-secondary {
             border-color: var(--border-strong);
+
             background: var(--surface);
             color: var(--text);
         }
@@ -461,77 +509,104 @@
             transform: translateY(-3px);
         }
 
-        .button-primary svg,
-        .button-secondary svg {
+        .button-primary svg {
             width: 17px;
             height: 17px;
         }
 
-        /* Visuel abstrait du hero */
+
+        /* HERO VISUAL */
 
         .hero-visual {
             position: relative;
+
             display: grid;
+
             min-height: 430px;
+
             place-items: center;
         }
 
         .visual-orbit {
             position: absolute;
-            width: min(390px, 100%);
+
+            width: min(390px,100%);
+
             aspect-ratio: 1;
+
             border: 1px solid var(--border-strong);
             border-radius: 50%;
+
             transform: rotate(-24deg);
         }
 
         .visual-orbit::before {
             position: absolute;
+
             top: 15%;
             right: 4%;
+
             width: 11px;
             height: 11px;
+
             border-radius: 50%;
+
             background: var(--accent);
+
             box-shadow: 0 0 25px var(--accent);
+
             content: "";
         }
 
         .visual-orbit-two {
-            width: min(315px, 82%);
-            border-color: rgba(139, 92, 246, 0.45);
+            width: min(315px,82%);
+
+            border-color: rgba(139,92,246,0.45);
+
             transform: rotate(38deg);
         }
 
         .visual-core {
             position: relative;
+
             display: grid;
+
             width: 230px;
             height: 230px;
+
             place-items: center;
+
             overflow: hidden;
+
             border: 1px solid var(--border-strong);
             border-radius: 38px;
+
             background:
-                radial-gradient(circle at 30% 20%, rgba(139, 92, 246, 0.4), transparent 55%),
-                linear-gradient(145deg, var(--surface), var(--background-secondary));
+                radial-gradient(circle at 30% 20%,rgba(139,92,246,0.4),transparent 55%),
+                linear-gradient(145deg,var(--surface),var(--background-secondary));
+
             box-shadow: 0 25px 100px var(--accent-glow);
+
             transform: rotate(-8deg);
         }
 
         .visual-core::before {
             position: absolute;
             inset: 12px;
+
             border: 1px solid var(--border);
             border-radius: 29px;
+
             content: "";
         }
 
         .visual-core span {
             position: relative;
+
             font-size: 5.3rem;
             font-weight: 1000;
             letter-spacing: -0.12em;
+
             background: var(--accent-gradient);
             -webkit-background-clip: text;
             background-clip: text;
@@ -541,14 +616,21 @@
 
         .floating-card {
             position: absolute;
+
             display: flex;
+
             align-items: center;
             gap: 11px;
+
             padding: 12px 17px;
+
             border: 1px solid var(--border-strong);
             border-radius: 15px;
+
             background: var(--surface);
+
             box-shadow: var(--card-shadow);
+
             animation: floating 5s ease-in-out infinite;
         }
 
@@ -560,17 +642,23 @@
         .floating-card-two {
             bottom: 13%;
             left: -5%;
+
             animation-delay: -2s;
         }
 
         .floating-icon {
             display: grid;
+
             width: 33px;
             height: 33px;
+
             place-items: center;
+
             border-radius: 10px;
+
             background: var(--accent-glow);
             color: var(--accent);
+
             font-size: 1rem;
         }
 
@@ -582,15 +670,18 @@
 
         .floating-subtext {
             display: block;
+
             color: var(--text-muted);
+
             font-size: 0.65rem;
             font-weight: 500;
         }
 
         @keyframes floating {
-            0%, 100% {
+            0%,100% {
                 transform: translateY(0);
             }
+
             50% {
                 transform: translateY(-12px);
             }
@@ -598,49 +689,65 @@
 
         .scroll-indicator {
             position: absolute;
+
             bottom: 35px;
             left: 50%;
+
             display: flex;
+
             align-items: center;
             gap: 12px;
+
             color: var(--text-muted);
+
             font-size: 0.67rem;
             font-weight: 700;
             letter-spacing: 0.14em;
             text-transform: uppercase;
+
             transform: translateX(-50%);
         }
 
         .scroll-indicator::before {
             width: 32px;
             height: 1px;
+
             background: var(--accent);
+
             content: "";
         }
 
+
         /* =========================================
-           06. BANDEAU IDENTITÉ
+           06. BANDEAU CENTRES D'INTÉRÊT
         ========================================= */
 
         .identity-strip {
             padding: 24px 0;
+
             border-block: 1px solid var(--border);
+
             background: var(--surface-soft);
         }
 
         .identity-strip-inner {
             display: flex;
+
             flex-wrap: wrap;
             align-items: center;
             justify-content: center;
+
             gap: 27px;
         }
 
         .identity-item {
             display: inline-flex;
+
             align-items: center;
             gap: 10px;
+
             color: var(--text-secondary);
+
             font-size: 0.78rem;
             font-weight: 750;
             letter-spacing: 0.04em;
@@ -654,51 +761,489 @@
         .identity-separator {
             width: 4px;
             height: 4px;
+
             border-radius: 50%;
+
             background: var(--accent);
+
             opacity: 0.6;
         }
 
+
         /* =========================================
-           07. GALERIE DE DESSINS
+           07. SECTION CRÉATIONS
         ========================================= */
 
-        .gallery-section {
+        .creations-section {
             background: var(--background);
+        }
+
+        .creations-header {
+            margin-bottom: 60px;
+        }
+
+
+        /* =========================================
+           08. PRÉSENTATION ZYNTH
+        ========================================= */
+
+        .zynth-feature {
+            position: relative;
+
+            display: grid;
+
+            grid-template-columns: 0.95fr 1.05fr;
+
+            min-height: 430px;
+
+            align-items: center;
+            gap: 55px;
+
+            margin-bottom: 100px;
+
+            padding: 43px;
+
+            overflow: hidden;
+
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-large);
+
+            background:
+                radial-gradient(circle at 10% 10%,var(--accent-glow),transparent 45%),
+                var(--surface);
+
+            box-shadow: var(--card-shadow);
+        }
+
+        .zynth-feature::before {
+            position: absolute;
+
+            top: -150px;
+            right: -100px;
+
+            width: 400px;
+            height: 400px;
+
+            border: 1px solid var(--border);
+            border-radius: 50%;
+
+            content: "";
+
+            pointer-events: none;
+        }
+
+        .zynth-feature::after {
+            position: absolute;
+
+            top: -115px;
+            right: -65px;
+
+            width: 330px;
+            height: 330px;
+
+            border: 1px dashed var(--border-strong);
+            border-radius: 50%;
+
+            content: "";
+
+            pointer-events: none;
+        }
+
+        .zynth-visual {
+            position: relative;
+            z-index: 1;
+
+            display: grid;
+
+            min-height: 320px;
+
+            place-items: center;
+
+            overflow: hidden;
+
+            border: 1px solid var(--border);
+            border-radius: 23px;
+
+            background:
+                radial-gradient(circle at 50% 45%,var(--accent-glow),transparent 65%),
+                var(--background-secondary);
+        }
+
+        .zynth-logo-wrap {
+            position: relative;
+            z-index: 2;
+
+            display: grid;
+
+            width: 85%;
+            height: 180px;
+
+            place-items: center;
+        }
+
+        .zynth-logo {
+            max-width: 90%;
+            max-height: 150px;
+
+            object-fit: contain;
+        }
+
+        .zynth-logo[hidden] {
+            display: none;
+        }
+
+        .zynth-logo-fallback {
+            color: var(--text);
+
+            font-size: clamp(3rem,6vw,5.3rem);
+            font-weight: 1000;
+            letter-spacing: -0.105em;
+
+            text-shadow: 0 0 50px var(--accent-glow);
+        }
+
+        .zynth-logo-fallback[hidden] {
+            display: none;
+        }
+
+        .zynth-visual-tag {
+            position: absolute;
+
+            right: 18px;
+            bottom: 16px;
+
+            color: var(--text-muted);
+
+            font-size: 0.65rem;
+            font-weight: 750;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        .zynth-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .zynth-topline {
+            display: flex;
+
+            flex-wrap: wrap;
+            align-items: center;
+
+            gap: 12px;
+
+            margin-bottom: 17px;
+        }
+
+        .zynth-status {
+            display: inline-flex;
+
+            align-items: center;
+            gap: 8px;
+
+            padding: 7px 12px;
+
+            border: 1px solid var(--border);
+            border-radius: 50px;
+
+            background: var(--surface-hover);
+
+            color: var(--text-secondary);
+
+            font-size: 0.67rem;
+            font-weight: 750;
+        }
+
+        .zynth-status-dot {
+            width: 7px;
+            height: 7px;
+
+            border-radius: 50%;
+
+            background: #42dca1;
+
+            box-shadow: 0 0 10px rgba(66,220,161,0.5);
+        }
+
+        .zynth-content h3 {
+            margin-bottom: 17px;
+
+            font-size: clamp(2.5rem,5vw,4rem);
+            font-weight: 950;
+            letter-spacing: -0.075em;
+            line-height: 1;
+        }
+
+        .zynth-content p {
+            max-width: 500px;
+
+            color: var(--text-secondary);
+
+            font-size: 0.91rem;
+            line-height: 1.9;
+        }
+
+        .zynth-details {
+            display: flex;
+
+            flex-wrap: wrap;
+            gap: 9px;
+
+            margin-top: 25px;
+        }
+
+        .zynth-detail {
+            padding: 7px 12px;
+
+            border: 1px solid var(--border);
+            border-radius: 8px;
+
+            color: var(--accent);
+
+            font-size: 0.71rem;
+            font-weight: 750;
+        }
+
+        .zynth-bottom-note {
+            margin-top: 23px;
+
+            color: var(--text-muted);
+
+            font-size: 0.73rem;
+        }
+
+
+        /* =========================================
+           09. GALERIE DE VÊTEMENTS ZYNTH
+        ========================================= */
+
+        .clothing-section {
+            margin-bottom: 110px;
         }
 
         .gallery-header {
             display: flex;
+
             align-items: end;
             justify-content: space-between;
+
             gap: 25px;
-            margin-bottom: 42px;
+
+            margin-bottom: 35px;
         }
 
         .gallery-note {
             max-width: 240px;
+
             color: var(--text-muted);
+
             font-size: 0.76rem;
             line-height: 1.8;
         }
 
-        .gallery-grid {
+        .clothing-grid {
             display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
+
+            grid-template-columns: repeat(4,minmax(0,1fr));
+
+            gap: 18px;
+        }
+
+        .clothing-card {
+            display: block;
+
+            width: 100%;
+            min-width: 0;
+
+            overflow: hidden;
+
+            border: 1px solid var(--border);
+            border-radius: var(--radius-medium);
+
+            background: var(--surface);
+
+            box-shadow: var(--card-shadow);
+
+            text-align: left;
+
+            transition: var(--transition);
+        }
+
+        .clothing-card:not(:disabled):hover {
+            border-color: var(--accent);
+            transform: translateY(-6px);
+        }
+
+        .clothing-card:disabled {
+            cursor: default;
+        }
+
+        .clothing-media {
+            position: relative;
+
+            display: grid;
+
+            width: 100%;
+            aspect-ratio: 4 / 5;
+
+            overflow: hidden;
+
+            place-items: center;
+
+            background:
+                radial-gradient(circle at 50% 40%,var(--accent-glow),transparent 70%),
+                var(--surface-hover);
+        }
+
+        .clothing-media img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: transform 0.6s cubic-bezier(0.2,0.8,0.2,1);
+        }
+
+        .clothing-card:not(:disabled):hover .clothing-media img {
+            transform: scale(1.07);
+        }
+
+        .clothing-fallback {
+            position: absolute;
+            inset: 0;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+
+            gap: 13px;
+
+            padding: 20px;
+
+            background:
+                radial-gradient(circle at 50% 35%,var(--accent-glow),transparent 60%),
+                var(--surface);
+
+            text-align: center;
+        }
+
+        .clothing-fallback[hidden] {
+            display: none;
+        }
+
+        .clothing-fallback-symbol {
+            display: grid;
+
+            width: 65px;
+            height: 65px;
+
+            place-items: center;
+
+            border: 1px solid var(--border-strong);
+            border-radius: 20px;
+
+            background: var(--surface-hover);
+
+            color: var(--accent);
+
+            font-size: 1.7rem;
+        }
+
+        .clothing-fallback-title {
+            color: var(--text);
+
+            font-size: 0.85rem;
+            font-weight: 850;
+        }
+
+        .clothing-fallback-subtitle {
+            color: var(--text-muted);
+
+            font-size: 0.7rem;
+            line-height: 1.6;
+        }
+
+        .clothing-info {
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+
+            padding: 17px;
+        }
+
+        .clothing-name {
+            color: var(--text);
+
+            font-size: 0.83rem;
+            font-weight: 800;
+        }
+
+        .clothing-number {
+            color: var(--accent);
+
+            font-size: 0.69rem;
+            font-weight: 850;
+            letter-spacing: 0.08em;
+        }
+
+        .clothing-caption {
+            display: flex;
+
+            justify-content: center;
+
+            margin-top: 32px;
+
+            color: var(--text-muted);
+
+            font-size: 0.76rem;
+        }
+
+
+        /* =========================================
+           10. CARNET DE DESSINS
+        ========================================= */
+
+        .drawings-section {
+            padding-top: 70px;
+
+            border-top: 1px solid var(--border);
+        }
+
+        .drawings-header {
+            margin-bottom: 35px;
+        }
+
+        .drawings-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4,minmax(0,1fr));
+
             gap: 18px;
         }
 
         .artwork-card {
-            position: relative;
             display: block;
+
             width: 100%;
             min-width: 0;
+
             overflow: hidden;
+
             border: 1px solid var(--border);
             border-radius: var(--radius-medium);
+
             background: var(--surface);
+
             box-shadow: var(--card-shadow);
+
             text-align: left;
+
+            transition: var(--transition);
         }
 
         .artwork-card:not(:disabled):hover {
@@ -712,21 +1257,26 @@
 
         .artwork-media {
             position: relative;
+
             display: grid;
+
             width: 100%;
             aspect-ratio: 4 / 5;
+
             overflow: hidden;
+
             place-items: center;
-            background:
-                radial-gradient(circle at 50% 40%, var(--accent-glow), transparent 70%),
-                var(--surface-hover);
+
+            background: var(--surface-hover);
         }
 
         .artwork-media img {
             width: 100%;
             height: 100%;
+
             object-fit: cover;
-            transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+
+            transition: transform 0.6s ease;
         }
 
         .artwork-card:not(:disabled):hover .artwork-media img {
@@ -736,17 +1286,21 @@
         .art-fallback {
             position: absolute;
             inset: 0;
+
             display: flex;
+
             align-items: center;
             justify-content: center;
             flex-direction: column;
+
             gap: 12px;
+
             padding: 20px;
-            border: 1px solid transparent;
+
             background:
-                radial-gradient(circle at 50% 35%, var(--accent-glow), transparent 60%),
+                radial-gradient(circle at 50% 35%,var(--accent-glow),transparent 60%),
                 var(--surface);
-            color: var(--text-secondary);
+
             text-align: center;
         }
 
@@ -756,369 +1310,248 @@
 
         .fallback-symbol {
             display: grid;
+
             width: 57px;
             height: 57px;
+
             place-items: center;
+
             border: 1px solid var(--border-strong);
             border-radius: 18px;
+
             background: var(--surface-hover);
+
             color: var(--accent);
+
             font-size: 1.55rem;
         }
 
         .fallback-title {
             color: var(--text);
+
             font-size: 0.82rem;
             font-weight: 850;
         }
 
         .fallback-subtitle {
-            max-width: 170px;
             color: var(--text-muted);
+
             font-size: 0.68rem;
             line-height: 1.6;
         }
 
         .artwork-info {
             display: flex;
+
             align-items: center;
             justify-content: space-between;
             gap: 10px;
+
             padding: 17px;
         }
 
         .artwork-name {
             color: var(--text);
+
             font-size: 0.82rem;
             font-weight: 800;
         }
 
         .artwork-number {
             color: var(--accent);
+
             font-size: 0.7rem;
             font-weight: 850;
             letter-spacing: 0.08em;
         }
 
-        .gallery-bottom {
-            display: flex;
-            justify-content: center;
-            margin-top: 35px;
-        }
-
-        .gallery-caption {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--text-muted);
-            font-size: 0.76rem;
-        }
-
-        .gallery-caption span {
-            color: var(--accent);
-        }
 
         /* =========================================
-           08. MON UNIVERS CRÉATIF
+           11. UNIVERS DES JEUX VIDÉO
         ========================================= */
 
-        .brand-section {
+        .gaming-section {
             background: var(--background-secondary);
         }
 
-        .brand-layout {
+        .gaming-panel {
             display: grid;
-            grid-template-columns: 0.9fr 1.1fr;
+
+            grid-template-columns: 1fr 0.8fr;
+
             align-items: center;
-            gap: 75px;
+            gap: 55px;
         }
 
-        .brand-visual {
-            position: relative;
-            display: grid;
-            min-height: 390px;
-            place-items: center;
-            overflow: hidden;
-            border: 1px solid var(--border);
-            border-radius: var(--radius-large);
-            background:
-                radial-gradient(circle at 50% 35%, var(--accent-glow), transparent 65%),
-                var(--surface);
-            box-shadow: var(--card-shadow);
+        .gaming-content {
+            max-width: 600px;
         }
 
-        .brand-visual::before,
-        .brand-visual::after {
-            position: absolute;
-            width: 260px;
-            height: 260px;
-            border: 1px solid var(--border-strong);
-            border-radius: 50%;
-            content: "";
-        }
+        .gaming-content p {
+            margin-top: 20px;
 
-        .brand-visual::after {
-            width: 320px;
-            height: 320px;
-            border-style: dashed;
-            opacity: 0.5;
-        }
-
-        .brand-logo-wrap {
-            position: relative;
-            z-index: 2;
-            display: grid;
-            width: 260px;
-            height: 150px;
-            place-items: center;
-        }
-
-        .brand-logo-fallback {
-            font-size: clamp(2.7rem, 5vw, 4.2rem);
-            font-weight: 1000;
-            letter-spacing: -0.085em;
-            white-space: nowrap;
-            background: var(--accent-gradient);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .brand-visual-tag {
-            position: absolute;
-            right: 22px;
-            bottom: 20px;
-            color: var(--text-muted);
-            font-size: 0.66rem;
-            font-weight: 750;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-        }
-
-        .brand-content .section-description {
-            max-width: 510px;
-        }
-
-        .brand-points {
-            display: grid;
-            gap: 18px;
-            margin-top: 34px;
-        }
-
-        .brand-point {
-            display: flex;
-            align-items: flex-start;
-            gap: 15px;
-        }
-
-        .brand-point-icon {
-            display: grid;
-            width: 42px;
-            height: 42px;
-            flex-shrink: 0;
-            place-items: center;
-            border: 1px solid var(--border);
-            border-radius: 13px;
-            background: var(--surface);
-            color: var(--accent);
-            font-size: 1.1rem;
-        }
-
-        .brand-point h3 {
-            margin-bottom: 3px;
-            color: var(--text);
-            font-size: 0.9rem;
-            font-weight: 850;
-        }
-
-        .brand-point p {
             color: var(--text-secondary);
-            font-size: 0.79rem;
-            line-height: 1.75;
+
+            font-size: 0.94rem;
+            line-height: 1.95;
         }
 
-        /* =========================================
-           09. SECTION MES PROJETS
-        ========================================= */
-
-        .projects-section {
-            background: var(--background);
+        .gaming-content strong {
+            color: var(--text);
         }
 
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 18px;
-            margin-top: 45px;
-        }
-
-        .project-card {
+        .gaming-visual {
             position: relative;
+
+            display: grid;
+
             min-height: 330px;
-            padding: 27px;
+
+            place-items: center;
+
             overflow: hidden;
+
             border: 1px solid var(--border);
             border-radius: var(--radius-large);
-            background: var(--surface);
+
+            background:
+                radial-gradient(circle at 50% 40%,var(--accent-glow),transparent 65%),
+                var(--surface);
+
             box-shadow: var(--card-shadow);
         }
 
-        .project-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-5px);
-        }
+        .gaming-symbol {
+            position: relative;
 
-        .project-card::after {
-            position: absolute;
-            right: -80px;
-            bottom: -100px;
-            width: 250px;
-            height: 250px;
-            border-radius: 50%;
-            background: var(--accent-glow);
-            filter: blur(65px);
-            content: "";
-            pointer-events: none;
-        }
-
-        .project-top {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            margin-bottom: 28px;
-        }
-
-        .project-icon {
             display: grid;
-            width: 53px;
-            height: 53px;
-            flex-shrink: 0;
+
+            width: 145px;
+            height: 145px;
+
             place-items: center;
+
             border: 1px solid var(--border-strong);
-            border-radius: 16px;
+            border-radius: 35px;
+
             background: var(--surface-hover);
+
             color: var(--accent);
-            font-size: 1.45rem;
+
+            font-size: 4.3rem;
+
+            box-shadow: 0 25px 80px var(--accent-glow);
+
+            transform: rotate(-8deg);
         }
 
-        .project-type {
-            padding: 7px 10px;
-            border: 1px solid var(--border);
-            border-radius: 50px;
+        .gaming-orbit {
+            position: absolute;
+
+            width: 255px;
+            height: 255px;
+
+            border: 1px dashed var(--border-strong);
+            border-radius: 50%;
+
+            animation: rotateOrbit 25s linear infinite;
+        }
+
+        @keyframes rotateOrbit {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .gaming-caption {
+            position: absolute;
+
+            right: 20px;
+            bottom: 18px;
+
             color: var(--text-muted);
-            font-size: 0.62rem;
-            font-weight: 850;
-            letter-spacing: 0.07em;
+
+            font-size: 0.67rem;
+            font-weight: 750;
+            letter-spacing: 0.13em;
             text-transform: uppercase;
-            text-align: center;
         }
 
-        .project-card h3 {
-            position: relative;
-            z-index: 1;
-            margin-bottom: 11px;
-            color: var(--text);
-            font-size: 1.32rem;
-            font-weight: 850;
-            letter-spacing: -0.04em;
-        }
-
-        .project-card p {
-            position: relative;
-            z-index: 1;
-            color: var(--text-secondary);
-            font-size: 0.82rem;
-            line-height: 1.85;
-        }
-
-        .project-tags {
-            position: relative;
-            z-index: 1;
+        .idea-pills {
             display: flex;
+
             flex-wrap: wrap;
-            gap: 8px;
+            gap: 10px;
+
             margin-top: 25px;
         }
 
-        .project-tag {
-            padding: 6px 10px;
+        .idea-pill {
+            padding: 8px 13px;
+
             border: 1px solid var(--border);
-            border-radius: 8px;
+            border-radius: 10px;
+
+            background: var(--surface);
+
             color: var(--accent);
-            font-size: 0.66rem;
+
+            font-size: 0.74rem;
             font-weight: 750;
         }
 
-        .project-status {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            margin-top: 22px;
-            color: var(--text-muted);
-            font-size: 0.69rem;
-            font-weight: 750;
-        }
-
-        .project-status-dot {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: #42dca1;
-            box-shadow: 0 0 10px rgba(66, 220, 161, 0.4);
-        }
-
-        .code-manifesto {
-            margin-top: 23px;
-            padding: 24px 27px;
-            border: 1px solid var(--border);
-            border-radius: var(--radius-medium);
-            background: var(--surface-soft);
-            color: var(--text-secondary);
-            font-size: 0.88rem;
-            line-height: 1.8;
-        }
-
-        .code-manifesto strong {
-            color: var(--text);
-        }
 
         /* =========================================
-           10. CONTACT
+           12. CONTACT
         ========================================= */
 
         .contact-section {
-            padding-top: 90px;
-            padding-bottom: 110px;
-            background: var(--background-secondary);
+            padding: 100px 0 110px;
+
+            background: var(--background);
         }
 
         .contact-panel {
             position: relative;
+
             display: flex;
+
             align-items: center;
             justify-content: space-between;
             gap: 35px;
+
             padding: 55px;
+
             overflow: hidden;
+
             border: 1px solid var(--border-strong);
             border-radius: var(--radius-large);
+
             background:
-                radial-gradient(circle at 85% 20%, var(--accent-glow), transparent 38%),
+                radial-gradient(circle at 85% 20%,var(--accent-glow),transparent 38%),
                 var(--surface);
+
             box-shadow: var(--card-shadow);
         }
 
         .contact-panel::after {
             position: absolute;
+
             right: -95px;
             bottom: -170px;
+
             width: 340px;
             height: 340px;
+
             border: 1px solid var(--border-strong);
             border-radius: 50%;
+
             content: "";
+
             pointer-events: none;
         }
 
@@ -1129,9 +1562,12 @@
 
         .contact-content h2 {
             max-width: 550px;
+
             margin-bottom: 13px;
+
             color: var(--text);
-            font-size: clamp(2.1rem, 4vw, 3.4rem);
+
+            font-size: clamp(2.1rem,4vw,3.4rem);
             font-weight: 900;
             letter-spacing: -0.07em;
             line-height: 1.12;
@@ -1139,41 +1575,55 @@
 
         .contact-content p {
             max-width: 470px;
+
             color: var(--text-secondary);
+
             font-size: 0.9rem;
             line-height: 1.85;
         }
 
         .contact-email {
             display: inline-block;
+
             margin-top: 16px;
+
             color: var(--accent);
+
             font-size: 0.88rem;
             font-weight: 750;
-            letter-spacing: 0.01em;
+
             overflow-wrap: anywhere;
         }
 
         .contact-action {
             position: relative;
             z-index: 1;
+
             flex-shrink: 0;
         }
 
         .copy-button {
             display: inline-flex;
+
             min-height: 56px;
+
             align-items: center;
             justify-content: center;
             gap: 11px;
+
             padding: 0 25px;
+
             border: none;
             border-radius: 50px;
+
             background: var(--accent-gradient);
             color: white;
+
             font-size: 0.85rem;
             font-weight: 850;
+
             box-shadow: 0 10px 35px var(--accent-glow);
+
             transition: var(--transition);
         }
 
@@ -1187,18 +1637,22 @@
             height: 18px;
         }
 
+
         /* =========================================
-           11. FOOTER
+           13. FOOTER
         ========================================= */
 
         .site-footer {
             padding: 28px 0;
+
             border-top: 1px solid var(--border);
+
             background: var(--background);
         }
 
         .footer-inner {
             display: flex;
+
             align-items: center;
             justify-content: space-between;
             gap: 20px;
@@ -1206,6 +1660,7 @@
 
         .footer-brand {
             color: var(--text);
+
             font-size: 0.86rem;
             font-weight: 950;
             letter-spacing: 0.06em;
@@ -1213,6 +1668,7 @@
 
         .footer-copy {
             color: var(--text-muted);
+
             font-size: 0.72rem;
             text-align: right;
         }
@@ -1221,21 +1677,28 @@
             color: var(--accent);
         }
 
+
         /* =========================================
-           12. LIGHTBOX
+           14. LIGHTBOX
         ========================================= */
 
         .lightbox {
             position: fixed;
             z-index: 1000;
             inset: 0;
+
             display: flex;
+
             align-items: center;
             justify-content: center;
+
             padding: 30px;
-            background: rgba(3, 3, 8, 0.94);
+
+            background: rgba(3,3,8,0.94);
+
             backdrop-filter: blur(15px);
             -webkit-backdrop-filter: blur(15px);
+
             animation: lightboxFade 0.2s ease;
         }
 
@@ -1247,6 +1710,7 @@
             from {
                 opacity: 0;
             }
+
             to {
                 opacity: 1;
             }
@@ -1254,70 +1718,98 @@
 
         .lightbox-image {
             display: block;
-            max-width: min(100%, 950px);
+
+            max-width: min(100%,950px);
             max-height: 85vh;
-            border: 1px solid rgba(255, 255, 255, 0.15);
+
+            border: 1px solid rgba(255,255,255,0.15);
             border-radius: 14px;
+
             object-fit: contain;
-            box-shadow: 0 25px 100px rgba(0, 0, 0, 0.5);
+
+            box-shadow: 0 25px 100px rgba(0,0,0,0.5);
         }
 
         .lightbox-close {
             position: absolute;
+
             top: 25px;
             right: 28px;
+
             display: grid;
+
             width: 47px;
             height: 47px;
+
             place-items: center;
-            border: 1px solid rgba(255, 255, 255, 0.2);
+
+            border: 1px solid rgba(255,255,255,0.2);
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.08);
+
+            background: rgba(255,255,255,0.08);
             color: white;
+
             font-size: 1.4rem;
+
             transition: var(--transition);
         }
 
         .lightbox-close:hover {
-            background: rgba(255, 255, 255, 0.18);
+            background: rgba(255,255,255,0.18);
             transform: rotate(90deg);
         }
 
         .lightbox-caption {
             position: absolute;
+
             right: 20px;
             bottom: 25px;
             left: 20px;
-            color: rgba(255, 255, 255, 0.8);
+
+            color: rgba(255,255,255,0.8);
+
             font-size: 0.8rem;
             font-weight: 700;
             text-align: center;
         }
 
+
         /* =========================================
-           13. NOTIFICATION COPIE
+           15. NOTIFICATION
         ========================================= */
 
         .toast {
             position: fixed;
             z-index: 1100;
+
             right: 25px;
             bottom: 25px;
+
             display: flex;
+
             align-items: center;
             gap: 11px;
+
             max-width: calc(100% - 40px);
+
             padding: 15px 21px;
+
             border: 1px solid var(--border-strong);
             border-radius: 14px;
+
             background: var(--surface);
             color: var(--text);
+
             font-size: 0.82rem;
             font-weight: 750;
+
             box-shadow: var(--card-shadow);
+
             opacity: 0;
             pointer-events: none;
+
             transform: translateY(15px);
+
             transition: 0.3s ease;
         }
 
@@ -1331,16 +1823,18 @@
             font-size: 1.1rem;
         }
 
+
         /* =========================================
-           14. ANIMATIONS D'APPARITION
+           16. ANIMATIONS
         ========================================= */
 
         .reveal {
             opacity: 0;
             transform: translateY(24px);
+
             transition:
                 opacity 0.75s ease,
-                transform 0.75s cubic-bezier(0.2, 0.8, 0.2, 1);
+                transform 0.75s cubic-bezier(0.2,0.8,0.2,1);
         }
 
         .reveal.visible {
@@ -1348,56 +1842,56 @@
             transform: translateY(0);
         }
 
+
         /* =========================================
-           15. RESPONSIVE DESIGN
+           17. RESPONSIVE TABLETTE
         ========================================= */
 
-        @media (max-width: 1050px) {
-            .projects-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-
-            .project-card:last-child {
-                grid-column: 1 / -1;
-                min-height: 280px;
-            }
-        }
-
         @media (max-width: 950px) {
+
             .hero-grid {
                 grid-template-columns: 1fr 0.75fr;
                 gap: 25px;
             }
 
             .hero-title {
-                font-size: clamp(4rem, 9vw, 6.2rem);
+                font-size: clamp(4rem,9vw,6.2rem);
             }
 
             .hero-visual {
                 transform: scale(0.88);
             }
 
-            .gallery-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
+            .clothing-grid,
+            .drawings-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
                 gap: 20px;
             }
 
-            .brand-layout {
-                gap: 40px;
+            .zynth-feature {
+                gap: 30px;
+                padding: 30px;
             }
 
-            .brand-visual {
-                min-height: 330px;
+            .gaming-panel {
+                gap: 30px;
             }
 
             .nav-links {
-                gap: 20px;
+                gap: 17px;
             }
+
         }
 
+
+        /* =========================================
+           18. RESPONSIVE MOBILE
+        ========================================= */
+
         @media (max-width: 700px) {
+
             .container {
-                width: min(100% - 36px, 540px);
+                width: min(100% - 36px,540px);
             }
 
             .section {
@@ -1449,7 +1943,7 @@
 
             .hero-title {
                 margin-left: 0;
-                font-size: clamp(3.9rem, 13.5vw, 6rem);
+                font-size: clamp(3.9rem,13.5vw,6rem);
                 letter-spacing: -0.09em;
             }
 
@@ -1496,10 +1990,44 @@
                 display: none;
             }
 
+            .creations-header {
+                margin-bottom: 40px;
+            }
+
+            .zynth-feature {
+                grid-template-columns: 1fr;
+                gap: 25px;
+
+                margin-bottom: 75px;
+                padding: 23px;
+            }
+
+            .zynth-visual {
+                min-height: 240px;
+                order: 1;
+            }
+
+            .zynth-content {
+                order: 2;
+            }
+
+            .zynth-logo-wrap {
+                height: 145px;
+            }
+
+            .zynth-content h3 {
+                font-size: 3rem;
+            }
+
+            .clothing-section {
+                margin-bottom: 80px;
+            }
+
             .gallery-header {
                 align-items: flex-start;
                 flex-direction: column;
                 gap: 15px;
+
                 margin-bottom: 30px;
             }
 
@@ -1507,43 +2035,28 @@
                 max-width: 400px;
             }
 
-            .gallery-grid {
+            .clothing-grid,
+            .drawings-grid {
                 gap: 12px;
             }
 
+            .clothing-info,
             .artwork-info {
                 padding: 12px;
             }
 
+            .clothing-name,
             .artwork-name {
                 font-size: 0.73rem;
             }
 
-            .brand-layout {
+            .gaming-panel {
                 grid-template-columns: 1fr;
-                gap: 35px;
+                gap: 30px;
             }
 
-            .brand-visual {
-                min-height: 300px;
-                order: 2;
-            }
-
-            .brand-content {
-                order: 1;
-            }
-
-            .projects-grid {
-                grid-template-columns: 1fr;
-                gap: 15px;
-                margin-top: 32px;
-            }
-
-            .project-card,
-            .project-card:last-child {
-                grid-column: auto;
-                min-height: 285px;
-                padding: 26px;
+            .gaming-visual {
+                min-height: 260px;
             }
 
             .contact-panel {
@@ -1569,9 +2082,16 @@
             .footer-copy {
                 text-align: left;
             }
+
         }
 
+
+        /* =========================================
+           19. PETITS ÉCRANS
+        ========================================= */
+
         @media (max-width: 380px) {
+
             .container {
                 width: calc(100% - 28px);
             }
@@ -1580,10 +2100,12 @@
                 font-size: 3.6rem;
             }
 
-            .gallery-grid {
+            .clothing-grid,
+            .drawings-grid {
                 grid-template-columns: 1fr;
             }
 
+            .clothing-media,
             .artwork-media {
                 aspect-ratio: 5 / 4;
             }
@@ -1597,16 +2119,15 @@
                 width: 310px;
             }
 
-            .brand-logo-wrap {
-                transform: scale(0.85);
-            }
         }
 
+
         /* =========================================
-           16. ACCESSIBILITÉ : MOUVEMENTS RÉDUITS
+           20. ACCESSIBILITÉ
         ========================================= */
 
         @media (prefers-reduced-motion: reduce) {
+
             *,
             *::before,
             *::after {
@@ -1620,24 +2141,38 @@
                 opacity: 1;
                 transform: none;
             }
+
         }
+
     </style>
 
+
     <script>
-        /* Appliquer le thème sauvegardé avant l'affichage de la page */
+
+        /* Charger le thème sauvegardé */
+
         (function () {
+
             try {
+
                 const savedTheme = localStorage.getItem("byam-theme");
 
                 if (savedTheme === "light" || savedTheme === "dark") {
                     document.documentElement.dataset.theme = savedTheme;
                 }
+
             } catch (error) {
+
                 document.documentElement.dataset.theme = "dark";
+
             }
+
         })();
+
     </script>
+
 </head>
+
 
 <body>
 
@@ -1646,154 +2181,248 @@
     <div class="background-glow glow-one" aria-hidden="true"></div>
     <div class="background-glow glow-two" aria-hidden="true"></div>
 
+
     <!-- =========================================
          NAVIGATION
-    ========================================== -->
+    ========================================= -->
 
     <header class="site-header">
+
         <nav class="navbar container" aria-label="Navigation principale">
 
             <a href="#accueil" class="nav-brand" aria-label="BY AMIRz, accueil">
+
                 <span class="nav-brand-symbol">A</span>
-                <span class="nav-brand-name">BY AMIRz<span class="gradient-text">.</span></span>
+
+                <span class="nav-brand-name">
+                    BY AMIRz<span class="gradient-text">.</span>
+                </span>
+
             </a>
 
+
             <ul class="nav-links">
+
                 <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#galerie">Créations</a></li>
-                <li><a href="#univers">Mon univers</a></li>
-                <li><a href="#projets">Mes projets</a></li>
+
+                <li><a href="#creations">Créations</a></li>
+
+                <li><a href="#zynth">ZYNTH</a></li>
+
+                <li><a href="#idees">Jeux vidéo</a></li>
+
                 <li><a href="#contact">Contact</a></li>
+
             </ul>
 
-            <div class="nav-actions">
-                <button
-                    class="theme-switch"
-                    id="themeSwitch"
-                    type="button"
-                    aria-label="Activer le thème clair"
-                    aria-pressed="false"
-                >
-                    <svg id="themeIcon" viewBox="0 0 24 24" fill="none"
-                         stroke="currentColor" stroke-width="1.8"
-                         stroke-linecap="round" stroke-linejoin="round"
-                         aria-hidden="true">
-                        <circle cx="12" cy="12" r="4"></circle>
-                        <path d="M12 2v2"></path>
-                        <path d="M12 20v2"></path>
-                        <path d="m4.93 4.93 1.42 1.42"></path>
-                        <path d="m17.65 17.65 1.42 1.42"></path>
-                        <path d="M2 12h2"></path>
-                        <path d="M20 12h2"></path>
-                        <path d="m6.35 17.65-1.42 1.42"></path>
-                        <path d="m19.07 4.93-1.42 1.42"></path>
-                    </svg>
-                    <span id="themeLabel">Mode clair</span>
-                </button>
-            </div>
+
+            <button
+                class="theme-switch"
+                id="themeSwitch"
+                type="button"
+                aria-label="Activer le thème clair"
+                aria-pressed="false"
+            >
+
+                <svg id="themeIcon"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.8"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2"></path>
+                    <path d="M12 20v2"></path>
+                    <path d="m4.93 4.93 1.42 1.42"></path>
+                    <path d="m17.65 17.65 1.42 1.42"></path>
+                    <path d="M2 12h2"></path>
+                    <path d="M20 12h2"></path>
+                    <path d="m6.35 17.65-1.42 1.42"></path>
+                    <path d="m19.07 4.93-1.42 1.42"></path>
+
+                </svg>
+
+                <span id="themeLabel">Mode clair</span>
+
+            </button>
 
         </nav>
+
     </header>
 
 
     <main>
 
+
         <!-- =========================================
-             HERO / PRÉSENTATION
-        ========================================== -->
+             HERO
+        ========================================= -->
 
         <section class="hero" id="accueil">
+
             <div class="container hero-grid">
+
 
                 <div class="hero-content reveal">
 
                     <div class="hero-intro">
+
                         <span class="status-dot"></span>
+
                         <span>Bienvenue dans mon univers créatif</span>
+
                     </div>
 
+
                     <h1 class="hero-title">
+
                         <span class="gradient-text">BY AMIRz</span>
+
                     </h1>
 
+
                     <p class="hero-subtitle">
+
                         Imagination sans limites. Créativité sans frontières.
+
                     </p>
+
 
                     <p class="hero-description">
+
                         Moi, c'est <strong>Amir</strong>, un lycéen de 16 ans,
                         rêveur, créatif et constamment curieux.
-                        Entre mes carnets de croquis, la construction de
-                        mes projets, le code et mes cours, je cherche toujours
-                        de nouvelles façons de créer.
-                        Au lycée, je maintiens naturellement
-                        <strong>15 de moyenne générale</strong>, tout en
-                        gardant du temps pour imaginer, apprendre et construire
-                        mes propres projets.
+
                         <br><br>
-                        Ici, tu découvres un peu de tout ce qui me définit :
-                        des dessins, des idées, du design et des expériences
-                        numériques.
+
+                        Entre mes carnets de croquis, la création de ma marque
+                        de vêtements <strong>ZYNTH</strong>, mes inspirations
+                        mode et toutes les idées qui me traversent l'esprit,
+                        j'aime imaginer de nouvelles choses et leur donner
+                        une identité.
+
+                        <br><br>
+
+                        Je suis également passionné par l'univers du jeu vidéo.
+                        J'ai énormément d'idées de jeux à créer, d'univers
+                        à imaginer et d'histoires à raconter. La programmation
+                        reste encore quelque chose que je souhaite apprendre.
+
+                        <br><br>
+
+                        Ce site est un aperçu de mon imagination,
+                        de mes créations et de tout ce que je construis
+                        petit à petit.
+
                     </p>
 
+
                     <div class="hero-buttons">
-                        <a href="#galerie" class="button-primary">
-                            Explorer mes créations
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                 stroke-width="2" stroke-linecap="round"
-                                 stroke-linejoin="round" aria-hidden="true">
+
+                        <a href="#creations" class="button-primary">
+
+                            Découvrir mes créations
+
+                            <svg viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
+
                                 <path d="M5 12h14"></path>
                                 <path d="m12 5 7 7-7 7"></path>
+
                             </svg>
+
                         </a>
 
-                        <a href="#projets" class="button-secondary">
-                            Découvrir mes projets
+
+                        <a href="#zynth" class="button-secondary">
+
+                            Découvrir ZYNTH
+
                         </a>
+
                     </div>
 
                 </div>
+
+
+                <!-- VISUEL HERO -->
 
                 <div class="hero-visual reveal" aria-hidden="true">
 
                     <div class="visual-orbit"></div>
+
                     <div class="visual-orbit visual-orbit-two"></div>
 
+
                     <div class="visual-core">
+
                         <span>A.</span>
+
                     </div>
+
 
                     <div class="floating-card floating-card-one">
+
                         <span class="floating-icon">✦</span>
+
                         <span class="floating-text">
+
                             Creative mind
-                            <span class="floating-subtext">Always imagining</span>
+
+                            <span class="floating-subtext">
+                                Always imagining
+                            </span>
+
                         </span>
+
                     </div>
 
+
                     <div class="floating-card floating-card-two">
-                        <span class="floating-icon">⌘</span>
+
+                        <span class="floating-icon">◈</span>
+
                         <span class="floating-text">
-                            Digital creator
-                            <span class="floating-subtext">Design × Code</span>
+
+                            Fashion &amp; design
+
+                            <span class="floating-subtext">
+                                Building my vision
+                            </span>
+
                         </span>
+
                     </div>
 
                 </div>
 
             </div>
 
+
             <div class="scroll-indicator" aria-hidden="true">
+
                 Faire défiler
+
             </div>
+
         </section>
 
 
+
         <!-- =========================================
-             IDENTITÉ / CENTRES D'INTÉRÊT
-        ========================================== -->
+             BANDEAU CENTRES D'INTÉRÊT
+        ========================================= -->
 
         <div class="identity-strip">
+
             <div class="container identity-strip-inner">
 
                 <div class="identity-item">
@@ -1805,491 +2434,950 @@
 
                 <div class="identity-item">
                     <span>✦</span>
-                    <span>Créativité</span>
-                </div>
-
-                <span class="identity-separator"></span>
-
-                <div class="identity-item">
-                    <span>⌘</span>
-                    <span>Développement</span>
+                    <span>Mode</span>
                 </div>
 
                 <span class="identity-separator"></span>
 
                 <div class="identity-item">
                     <span>◈</span>
-                    <span>Entrepreneuriat</span>
+                    <span>Design</span>
+                </div>
+
+                <span class="identity-separator"></span>
+
+                <div class="identity-item">
+                    <span>🎮</span>
+                    <span>Jeux vidéo</span>
+                </div>
+
+                <span class="identity-separator"></span>
+
+                <div class="identity-item">
+                    <span>◎</span>
+                    <span>Imagination</span>
                 </div>
 
             </div>
+
         </div>
 
 
-        <!-- =========================================
-             GALERIE DE DESSINS
-        ========================================== -->
 
-        <section class="section gallery-section" id="galerie">
+        <!-- =========================================
+             CRÉATIONS
+        ========================================= -->
+
+        <section class="section creations-section" id="creations">
+
             <div class="container">
 
-                <div class="gallery-header reveal">
-                    <div>
-                        <div class="section-label">01 / Mes créations</div>
+
+                <div class="creations-header reveal">
+
+                    <div class="section-label">
+
+                        01 / Mes créations
+
+                    </div>
+
+
+                    <h2 class="section-title">
+
+                        Mon univers.<br>
+
+                        <span class="gradient-text">
+                            Mes idées. Mes créations.
+                        </span>
+
+                    </h2>
+
+
+                    <p class="section-description">
+
+                        Entre la mode, le dessin et l'imagination,
+                        voici les univers que je développe et les créations
+                        que j'ai envie de partager.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- =================================
+                     ZYNTH : MARQUE DE VÊTEMENTS
+                ================================== -->
+
+                <div class="zynth-feature reveal" id="zynth">
+
+
+                    <!-- VISUEL DU LOGO -->
+
+                    <div class="zynth-visual">
+
+                        <div class="zynth-logo-wrap">
+
+                            <!--
+                                Ajoute ton logo sous le nom logo.png
+                                à la racine du dossier GitHub.
+
+                                Le texte ZYNTH apparaît automatiquement
+                                tant que le fichier logo.png est absent.
+                            -->
+
+                            <img
+                                class="zynth-logo"
+                                src="logo.png"
+                                alt="Logo officiel de la marque de vêtements ZYNTH"
+                                onerror="this.hidden = true; this.nextElementSibling.hidden = false;"
+                            >
+
+                            <span class="zynth-logo-fallback" hidden>
+
+                                ZYNTH
+
+                            </span>
+
+                        </div>
+
+
+                        <span class="zynth-visual-tag">
+
+                            CLOTHING BRAND
+
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- PRÉSENTATION DE ZYNTH -->
+
+                    <div class="zynth-content">
+
+
+                        <div class="zynth-topline">
+
+                            <span class="section-label">
+                                02 / Ma marque
+                            </span>
+
+                            <span class="zynth-status">
+
+                                <span class="zynth-status-dot"></span>
+
+                                En développement
+
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+
+                            <span class="gradient-text">ZYNTH.</span>
+
+                        </h3>
+
+
+                        <p>
+
+                            ZYNTH est ma marque de vêtements.
+
+                            <br><br>
+
+                            C'est un projet qui me permet de donner vie
+                            à ma créativité à travers la mode, le design
+                            et la création de pièces originales.
+
+                            <br><br>
+
+                            J'imagine les vêtements, les styles, les visuels
+                            et l'identité de la marque. Je souhaite construire
+                            un univers reconnaissable, avec une vraie
+                            personnalité et une direction artistique qui
+                            me ressemble.
+
+                            <br><br>
+
+                            Cette section est dédiée à ZYNTH :
+                            ses vêtements, ses concepts, ses créations
+                            et son évolution.
+
+                        </p>
+
+
+                        <div class="zynth-details">
+
+                            <span class="zynth-detail">
+                                Streetwear
+                            </span>
+
+                            <span class="zynth-detail">
+                                Clothing
+                            </span>
+
+                            <span class="zynth-detail">
+                                Fashion Design
+                            </span>
+
+                            <span class="zynth-detail">
+                                Identity
+                            </span>
+
+                        </div>
+
+
+                        <div class="zynth-bottom-note">
+
+                            ✦ ZYNTH — A brand built from imagination.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================
+                     GALERIE DE VÊTEMENTS ZYNTH
+                ================================== -->
+
+                <div class="clothing-section">
+
+
+                    <div class="gallery-header reveal">
+
+                        <div>
+
+                            <div class="section-label">
+
+                                03 / ZYNTH collection
+
+                            </div>
+
+
+                            <h2 class="section-title">
+
+                                Mes créations<br>
+
+                                <span class="gradient-text">
+                                    vestimentaires.
+                                </span>
+
+                            </h2>
+
+
+                            <p class="section-description">
+
+                                Découvre les vêtements que j'imagine
+                                et que je crée pour ZYNTH.
+
+                                Chaque pièce représente une partie
+                                de l'identité que je souhaite donner
+                                à ma marque.
+
+                            </p>
+
+                        </div>
+
+
+                        <p class="gallery-note">
+
+                            Les premières pièces et visuels
+                            seront bientôt présentés ici.
+
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="clothing-grid">
+
+
+                        <!-- VÊTEMENT 01 -->
+
+                        <div class="reveal">
+
+                            <button
+                                class="clothing-card"
+                                type="button"
+                                onclick="openLightbox(this)"
+                                aria-label="Voir le vêtement ZYNTH numéro 1"
+                            >
+
+                                <div class="clothing-media">
+
+                                    <img
+                                        src="vetement1.jpg"
+                                        alt="Première création vestimentaire ZYNTH"
+                                        loading="lazy"
+                                        onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
+                                    >
+
+                                    <span class="clothing-fallback" hidden>
+
+                                        <span class="clothing-fallback-symbol">
+                                            ◈
+                                        </span>
+
+                                        <span class="clothing-fallback-title">
+                                            ZYNTH — Piece 01
+                                        </span>
+
+                                        <span class="clothing-fallback-subtitle">
+                                            Première création bientôt disponible
+                                        </span>
+
+                                    </span>
+
+                                </div>
+
+
+                                <div class="clothing-info">
+
+                                    <span class="clothing-name">
+                                        ZYNTH Piece 01
+                                    </span>
+
+                                    <span class="clothing-number">
+                                        01 / 04
+                                    </span>
+
+                                </div>
+
+                            </button>
+
+                        </div>
+
+
+
+                        <!-- VÊTEMENT 02 -->
+
+                        <div class="reveal">
+
+                            <button
+                                class="clothing-card"
+                                type="button"
+                                onclick="openLightbox(this)"
+                                aria-label="Voir le vêtement ZYNTH numéro 2"
+                            >
+
+                                <div class="clothing-media">
+
+                                    <img
+                                        src="vetement2.jpg"
+                                        alt="Deuxième création vestimentaire ZYNTH"
+                                        loading="lazy"
+                                        onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
+                                    >
+
+                                    <span class="clothing-fallback" hidden>
+
+                                        <span class="clothing-fallback-symbol">
+                                            ✦
+                                        </span>
+
+                                        <span class="clothing-fallback-title">
+                                            ZYNTH — Piece 02
+                                        </span>
+
+                                        <span class="clothing-fallback-subtitle">
+                                            Deuxième création bientôt disponible
+                                        </span>
+
+                                    </span>
+
+                                </div>
+
+
+                                <div class="clothing-info">
+
+                                    <span class="clothing-name">
+                                        ZYNTH Piece 02
+                                    </span>
+
+                                    <span class="clothing-number">
+                                        02 / 04
+                                    </span>
+
+                                </div>
+
+                            </button>
+
+                        </div>
+
+
+
+                        <!-- VÊTEMENT 03 -->
+
+                        <div class="reveal">
+
+                            <button
+                                class="clothing-card"
+                                type="button"
+                                onclick="openLightbox(this)"
+                                aria-label="Voir le vêtement ZYNTH numéro 3"
+                            >
+
+                                <div class="clothing-media">
+
+                                    <img
+                                        src="vetement3.jpg"
+                                        alt="Troisième création vestimentaire ZYNTH"
+                                        loading="lazy"
+                                        onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
+                                    >
+
+                                    <span class="clothing-fallback" hidden>
+
+                                        <span class="clothing-fallback-symbol">
+                                            ✧
+                                        </span>
+
+                                        <span class="clothing-fallback-title">
+                                            ZYNTH — Piece 03
+                                        </span>
+
+                                        <span class="clothing-fallback-subtitle">
+                                            Troisième création bientôt disponible
+                                        </span>
+
+                                    </span>
+
+                                </div>
+
+
+                                <div class="clothing-info">
+
+                                    <span class="clothing-name">
+                                        ZYNTH Piece 03
+                                    </span>
+
+                                    <span class="clothing-number">
+                                        03 / 04
+                                    </span>
+
+                                </div>
+
+                            </button>
+
+                        </div>
+
+
+
+                        <!-- VÊTEMENT 04 -->
+
+                        <div class="reveal">
+
+                            <button
+                                class="clothing-card"
+                                type="button"
+                                onclick="openLightbox(this)"
+                                aria-label="Voir le vêtement ZYNTH numéro 4"
+                            >
+
+                                <div class="clothing-media">
+
+                                    <img
+                                        src="vetement4.jpg"
+                                        alt="Quatrième création vestimentaire ZYNTH"
+                                        loading="lazy"
+                                        onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
+                                    >
+
+                                    <span class="clothing-fallback" hidden>
+
+                                        <span class="clothing-fallback-symbol">
+                                            ◇
+                                        </span>
+
+                                        <span class="clothing-fallback-title">
+                                            ZYNTH — Piece 04
+                                        </span>
+
+                                        <span class="clothing-fallback-subtitle">
+                                            Quatrième création bientôt disponible
+                                        </span>
+
+                                    </span>
+
+                                </div>
+
+
+                                <div class="clothing-info">
+
+                                    <span class="clothing-name">
+                                        ZYNTH Piece 04
+                                    </span>
+
+                                    <span class="clothing-number">
+                                        04 / 04
+                                    </span>
+
+                                </div>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="clothing-caption">
+
+                        ✦ D'autres pièces ZYNTH seront ajoutées au fil du temps.
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================
+                     GALERIE DE DESSINS
+                ================================== -->
+
+                <div class="drawings-section">
+
+
+                    <div class="drawings-header reveal">
+
+                        <div class="section-label">
+
+                            04 / Carnet de croquis
+
+                        </div>
+
 
                         <h2 class="section-title">
-                            Un carnet rempli<br>
-                            de <span class="gradient-text">possibilités.</span>
+
+                            De la feuille<br>
+
+                            <span class="gradient-text">
+                                à l'imagination.
+                            </span>
+
                         </h2>
 
+
                         <p class="section-description">
-                            Chaque dessin commence quelque part :
-                            une idée, un détail, une inspiration.
-                            Voici un espace dédié à mes créations sur papier.
+
+                            Mes dessins, mes recherches visuelles
+                            et les idées qui prennent forme sur papier.
+
+                            Le dessin fait partie de ma façon de réfléchir,
+                            d'imaginer et de créer.
+
                         </p>
-                    </div>
-
-                    <p class="gallery-note">
-                        Les prochaines œuvres arriveront ici.
-                        Chaque croquis raconte une petite partie de mon univers.
-                    </p>
-                </div>
-
-
-                <div class="gallery-grid">
-
-                    <!-- ŒUVRE 01 -->
-
-                    <div class="artwork-wrapper reveal">
-
-                        <button
-                            class="artwork-card"
-                            type="button"
-                            onclick="openLightbox(this)"
-                            aria-label="Aperçu du croquis numéro 1"
-                        >
-                            <div class="artwork-media">
-
-                                <img
-                                    src="dessin1.jpg"
-                                    alt="Dessin numéro 1 réalisé par Amir"
-                                    loading="lazy"
-                                    onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
-                                >
-
-                                <span class="art-fallback" hidden>
-                                    <span class="fallback-symbol">✎</span>
-                                    <span class="fallback-title">
-                                        Croquis #01
-                                    </span>
-                                    <span class="fallback-subtitle">
-                                        Bientôt disponible
-                                    </span>
-                                </span>
-
-                            </div>
-
-                            <div class="artwork-info">
-                                <span class="artwork-name">Premier trait</span>
-                                <span class="artwork-number">01 / 04</span>
-                            </div>
-
-                        </button>
 
                     </div>
 
 
-                    <!-- ŒUVRE 02 -->
 
-                    <div class="artwork-wrapper reveal">
+                    <div class="drawings-grid">
 
-                        <button
-                            class="artwork-card"
-                            type="button"
-                            onclick="openLightbox(this)"
-                            aria-label="Aperçu du croquis numéro 2"
-                        >
-                            <div class="artwork-media">
 
-                                <img
-                                    src="dessin2.jpg"
-                                    alt="Dessin numéro 2 réalisé par Amir"
-                                    loading="lazy"
-                                    onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
-                                >
+                        <!-- DESSIN 01 -->
 
-                                <span class="art-fallback" hidden>
-                                    <span class="fallback-symbol">✧</span>
-                                    <span class="fallback-title">
-                                        Croquis #02
+                        <div class="reveal">
+
+                            <button
+                                class="artwork-card"
+                                type="button"
+                                onclick="openLightbox(this)"
+                                aria-label="Voir le croquis numéro 1"
+                            >
+
+                                <div class="artwork-media">
+
+                                    <img
+                                        src="dessin1.jpg"
+                                        alt="Premier dessin d'Amir"
+                                        loading="lazy"
+                                        onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
+                                    >
+
+                                    <span class="art-fallback" hidden>
+
+                                        <span class="fallback-symbol">
+                                            ✎
+                                        </span>
+
+                                        <span class="fallback-title">
+                                            Croquis #01
+                                        </span>
+
+                                        <span class="fallback-subtitle">
+                                            Bientôt disponible
+                                        </span>
+
                                     </span>
-                                    <span class="fallback-subtitle">
-                                        Bientôt disponible
+
+                                </div>
+
+
+                                <div class="artwork-info">
+
+                                    <span class="artwork-name">
+                                        Premier trait
                                     </span>
-                                </span>
 
-                            </div>
+                                    <span class="artwork-number">
+                                        01 / 04
+                                    </span>
 
-                            <div class="artwork-info">
-                                <span class="artwork-name">Nouvelle perspective</span>
-                                <span class="artwork-number">02 / 04</span>
-                            </div>
+                                </div>
 
-                        </button>
+                            </button>
+
+                        </div>
+
+
+
+                        <!-- DESSIN 02 -->
+
+                        <div class="reveal">
+
+                            <button
+                                class="artwork-card"
+                                type="button"
+                                onclick="openLightbox(this)"
+                                aria-label="Voir le croquis numéro 2"
+                            >
+
+                                <div class="artwork-media">
+
+                                    <img
+                                        src="dessin2.jpg"
+                                        alt="Deuxième dessin d'Amir"
+                                        loading="lazy"
+                                        onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
+                                    >
+
+                                    <span class="art-fallback" hidden>
+
+                                        <span class="fallback-symbol">
+                                            ✧
+                                        </span>
+
+                                        <span class="fallback-title">
+                                            Croquis #02
+                                        </span>
+
+                                        <span class="fallback-subtitle">
+                                            Bientôt disponible
+                                        </span>
+
+                                    </span>
+
+                                </div>
+
+
+                                <div class="artwork-info">
+
+                                    <span class="artwork-name">
+                                        Perspective
+                                    </span>
+
+                                    <span class="artwork-number">
+                                        02 / 04
+                                    </span>
+
+                                </div>
+
+                            </button>
+
+                        </div>
+
+
+
+                        <!-- DESSIN 03 -->
+
+                        <div class="reveal">
+
+                            <button
+                                class="artwork-card"
+                                type="button"
+                                onclick="openLightbox(this)"
+                                aria-label="Voir le croquis numéro 3"
+                            >
+
+                                <div class="artwork-media">
+
+                                    <img
+                                        src="dessin3.jpg"
+                                        alt="Troisième dessin d'Amir"
+                                        loading="lazy"
+                                        onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
+                                    >
+
+                                    <span class="art-fallback" hidden>
+
+                                        <span class="fallback-symbol">
+                                            ◇
+                                        </span>
+
+                                        <span class="fallback-title">
+                                            Croquis #03
+                                        </span>
+
+                                        <span class="fallback-subtitle">
+                                            Bientôt disponible
+                                        </span>
+
+                                    </span>
+
+                                </div>
+
+
+                                <div class="artwork-info">
+
+                                    <span class="artwork-name">
+                                        Ligne &amp; forme
+                                    </span>
+
+                                    <span class="artwork-number">
+                                        03 / 04
+                                    </span>
+
+                                </div>
+
+                            </button>
+
+                        </div>
+
+
+
+                        <!-- DESSIN 04 -->
+
+                        <div class="reveal">
+
+                            <button
+                                class="artwork-card"
+                                type="button"
+                                onclick="openLightbox(this)"
+                                aria-label="Voir le croquis numéro 4"
+                            >
+
+                                <div class="artwork-media">
+
+                                    <img
+                                        src="dessin4.jpg"
+                                        alt="Quatrième dessin d'Amir"
+                                        loading="lazy"
+                                        onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
+                                    >
+
+                                    <span class="art-fallback" hidden>
+
+                                        <span class="fallback-symbol">
+                                            ✦
+                                        </span>
+
+                                        <span class="fallback-title">
+                                            Croquis #04
+                                        </span>
+
+                                        <span class="fallback-subtitle">
+                                            Bientôt disponible
+                                        </span>
+
+                                    </span>
+
+                                </div>
+
+
+                                <div class="artwork-info">
+
+                                    <span class="artwork-name">
+                                        À découvrir
+                                    </span>
+
+                                    <span class="artwork-number">
+                                        04 / 04
+                                    </span>
+
+                                </div>
+
+                            </button>
+
+                        </div>
 
                     </div>
 
-
-                    <!-- ŒUVRE 03 -->
-
-                    <div class="artwork-wrapper reveal">
-
-                        <button
-                            class="artwork-card"
-                            type="button"
-                            onclick="openLightbox(this)"
-                            aria-label="Aperçu du croquis numéro 3"
-                        >
-                            <div class="artwork-media">
-
-                                <img
-                                    src="dessin3.jpg"
-                                    alt="Dessin numéro 3 réalisé par Amir"
-                                    loading="lazy"
-                                    onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
-                                >
-
-                                <span class="art-fallback" hidden>
-                                    <span class="fallback-symbol">◇</span>
-                                    <span class="fallback-title">
-                                        Croquis #03
-                                    </span>
-                                    <span class="fallback-subtitle">
-                                        Bientôt disponible
-                                    </span>
-                                </span>
-
-                            </div>
-
-                            <div class="artwork-info">
-                                <span class="artwork-name">Ligne &amp; forme</span>
-                                <span class="artwork-number">03 / 04</span>
-                            </div>
-
-                        </button>
-
-                    </div>
-
-
-                    <!-- ŒUVRE 04 -->
-
-                    <div class="artwork-wrapper reveal">
-
-                        <button
-                            class="artwork-card"
-                            type="button"
-                            onclick="openLightbox(this)"
-                            aria-label="Aperçu du croquis numéro 4"
-                        >
-                            <div class="artwork-media">
-
-                                <img
-                                    src="dessin4.jpg"
-                                    alt="Dessin numéro 4 réalisé par Amir"
-                                    loading="lazy"
-                                    onerror="this.hidden = true; this.nextElementSibling.hidden = false; this.closest('button').disabled = true;"
-                                >
-
-                                <span class="art-fallback" hidden>
-                                    <span class="fallback-symbol">✦</span>
-                                    <span class="fallback-title">
-                                        Croquis #04
-                                    </span>
-                                    <span class="fallback-subtitle">
-                                        Bientôt disponible
-                                    </span>
-                                </span>
-
-                            </div>
-
-                            <div class="artwork-info">
-                                <span class="artwork-name">À découvrir</span>
-                                <span class="artwork-number">04 / 04</span>
-                            </div>
-
-                        </button>
-
-                    </div>
-
-                </div>
-
-                <div class="gallery-bottom reveal">
-                    <p class="gallery-caption">
-                        <span>✦</span>
-                        De nouvelles créations arrivent bientôt.
-                    </p>
                 </div>
 
             </div>
+
         </section>
 
 
+
         <!-- =========================================
-             MON UNIVERS CRÉATIF
-        ========================================== -->
+             UNIVERS DES JEUX VIDÉO
+        ========================================= -->
 
-        <section class="section brand-section" id="univers">
-            <div class="container brand-layout">
+        <section class="section gaming-section" id="idees">
 
-                <div class="brand-visual reveal">
+            <div class="container gaming-panel">
 
-                    <div class="brand-logo-wrap">
-                        <span class="brand-logo-fallback">
-                            BY AMIRz
-                        </span>
+
+                <div class="gaming-content reveal">
+
+                    <div class="section-label">
+
+                        05 / Mon imagination
+
                     </div>
 
-                    <span class="brand-visual-tag">
-                        CREATIVE UNIVERSE
+
+                    <h2 class="section-title">
+
+                        Des idées de jeux<br>
+
+                        <span class="gradient-text">
+                            plein la tête.
+                        </span>
+
+                    </h2>
+
+
+                    <p>
+
+                        J'ai toujours été attiré par l'univers du jeu vidéo.
+
+                        <br><br>
+
+                        J'imagine régulièrement des concepts de jeux,
+                        des histoires, des personnages, des mondes ouverts
+                        et des mécaniques de gameplay.
+
+                        <br><br>
+
+                        J'aimerais un jour pouvoir transformer certaines
+                        de ces idées en véritables jeux vidéo.
+
+                        <strong>
+                            Je ne maîtrise pas encore la programmation,
+                            mais apprendre à créer mes propres jeux
+                            fait partie de mes ambitions.
+                        </strong>
+
+                        <br><br>
+
+                        Pour l'instant, j'explore les possibilités,
+                        je réfléchis aux concepts et je développe
+                        mon imagination.
+
+                    </p>
+
+
+                    <div class="idea-pills">
+
+                        <span class="idea-pill">
+                            Game Concepts
+                        </span>
+
+                        <span class="idea-pill">
+                            Open Worlds
+                        </span>
+
+                        <span class="idea-pill">
+                            Storytelling
+                        </span>
+
+                        <span class="idea-pill">
+                            Characters
+                        </span>
+
+                        <span class="idea-pill">
+                            Game Design
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="gaming-visual reveal">
+
+                    <div class="gaming-orbit"></div>
+
+                    <div class="gaming-symbol">
+
+                        🎮
+
+                    </div>
+
+                    <span class="gaming-caption">
+
+                        Future game creator
+
                     </span>
 
                 </div>
 
-
-                <div class="brand-content reveal">
-
-                    <div class="section-label">02 / Mon univers</div>
-
-                    <h2 class="section-title">
-                        Une idée devient<br>
-                        une <span class="gradient-text">création.</span>
-                    </h2>
-
-                    <p class="section-description">
-                        Mon univers créatif se construit progressivement,
-                        à partir de mes inspirations, de mes dessins
-                        et de mon envie de créer quelque chose qui me ressemble.
-                        <br><br>
-                        Tout commence sur une feuille de papier.
-                        Une forme, un symbole, une idée.
-                        Puis viennent les recherches, les essais,
-                        le design et la construction de nouveaux projets.
-                    </p>
-
-                    <div class="brand-points">
-
-                        <div class="brand-point">
-                            <div class="brand-point-icon">✎</div>
-                            <div>
-                                <h3>De l'imagination au papier</h3>
-                                <p>
-                                    Des croquis, des inspirations et des concepts
-                                    qui prennent vie à travers le dessin.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="brand-point">
-                            <div class="brand-point-icon">◈</div>
-                            <div>
-                                <h3>Une identité visuelle</h3>
-                                <p>
-                                    Des choix esthétiques, une direction artistique
-                                    et un univers visuel reconnaissable.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="brand-point">
-                            <div class="brand-point-icon">✦</div>
-                            <div>
-                                <h3>Une vision qui évolue</h3>
-                                <p>
-                                    Des idées, des expériences et des créations
-                                    qui évoluent avec moi au fil du temps.
-                                </p>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-
             </div>
+
         </section>
 
-
-        <!-- =========================================
-             MES PROJETS
-        ========================================== -->
-
-        <section class="section projects-section" id="projets">
-            <div class="container">
-
-                <div class="reveal">
-                    <div class="section-label">03 / Mes projets</div>
-
-                    <h2 class="section-title">
-                        Imaginer, développer,<br>
-                        <span class="gradient-text">donner vie.</span>
-                    </h2>
-
-                    <p class="section-description">
-                        Voici les projets que je développe et les idées
-                        que je souhaite transformer en créations concrètes.
-                        Du design au développement, chacun représente
-                        une nouvelle étape de mon évolution.
-                    </p>
-                </div>
-
-
-                <div class="projects-grid">
-
-                    <!-- PROJET 01 : ZYNTH -->
-
-                    <article class="project-card reveal">
-
-                        <div class="project-top">
-                            <div class="project-icon">◈</div>
-                            <span class="project-type">Brand creation</span>
-                        </div>
-
-                        <h3>ZYNTH</h3>
-
-                        <p>
-                            Ma marque en création. Un univers que je développe
-                            progressivement, depuis mes premiers dessins
-                            et recherches graphiques jusqu'à une véritable
-                            identité de marque. L'objectif : donner vie à
-                            une vision personnelle à travers le design,
-                            la créativité et des idées originales.
-                        </p>
-
-                        <div class="project-tags">
-                            <span class="project-tag">Branding</span>
-                            <span class="project-tag">Design</span>
-                            <span class="project-tag">Créativité</span>
-                        </div>
-
-                        <div class="project-status">
-                            <span class="project-status-dot"></span>
-                            En cours de création
-                        </div>
-
-                    </article>
-
-
-                    <!-- PROJET 02 : JEU -->
-
-                    <article class="project-card reveal">
-
-                        <div class="project-top">
-                            <div class="project-icon">🎮</div>
-                            <span class="project-type">Game development</span>
-                        </div>
-
-                        <h3>Projet Action 2D</h3>
-
-                        <p>
-                            Un projet de jeu d'action en deux dimensions,
-                            inspiré des jeux de monde ouvert comme GTA.
-                            L'objectif : créer un univers interactif,
-                            avec une direction visuelle personnelle,
-                            des personnages et une expérience de jeu en HTML5.
-                        </p>
-
-                        <div class="project-tags">
-                            <span class="project-tag">HTML5</span>
-                            <span class="project-tag">JavaScript</span>
-                            <span class="project-tag">Canvas</span>
-                            <span class="project-tag">Game Design</span>
-                        </div>
-
-                        <div class="project-status">
-                            <span class="project-status-dot"></span>
-                            Projet en développement
-                        </div>
-
-                    </article>
-
-
-                    <!-- PROJET 03 : ENCYCLOPÉDIE -->
-
-                    <article class="project-card reveal">
-
-                        <div class="project-top">
-                            <div class="project-icon">📚</div>
-                            <span class="project-type">Education &amp; Web</span>
-                        </div>
-
-                        <h3>Encyclopédie du Lycée</h3>
-
-                        <p>
-                            Une plateforme de révision pensée pour organiser
-                            les connaissances du lycée : matières,
-                            notions importantes, fiches, définitions
-                            et ressources pour apprendre plus efficacement.
-                        </p>
-
-                        <div class="project-tags">
-                            <span class="project-tag">HTML</span>
-                            <span class="project-tag">CSS</span>
-                            <span class="project-tag">JavaScript</span>
-                            <span class="project-tag">Education</span>
-                        </div>
-
-                        <div class="project-status">
-                            <span class="project-status-dot"></span>
-                            Projet en développement
-                        </div>
-
-                    </article>
-
-                </div>
-
-
-                <div class="code-manifesto reveal">
-                    <strong>Ma vision :</strong>
-                    apprendre en construisant, expérimenter sans avoir peur
-                    de recommencer et transformer chaque idée en quelque chose
-                    de concret. Chaque projet est une nouvelle occasion
-                    de progresser.
-                </div>
-
-            </div>
-        </section>
 
 
         <!-- =========================================
              CONTACT
-        ========================================== -->
+        ========================================= -->
 
         <section class="section contact-section" id="contact">
+
             <div class="container">
 
                 <div class="contact-panel reveal">
 
+
                     <div class="contact-content">
 
-                        <div class="section-label">04 / Restons en contact</div>
+                        <div class="section-label">
+
+                            06 / Restons en contact
+
+                        </div>
+
 
                         <h2>
+
                             Une idée en tête ?
-                            <span class="gradient-text">Parlons-en.</span>
+
+                            <span class="gradient-text">
+                                Parlons-en.
+                            </span>
+
                         </h2>
 
+
                         <p>
-                            Un projet créatif, une collaboration ou simplement
-                            envie d'échanger autour du dessin, du design
-                            ou du développement ?
+
+                            Un projet créatif, une question sur ZYNTH
+                            ou simplement envie d'échanger autour de la mode,
+                            du design ou de la création ?
+
                             Tu peux me contacter par e-mail.
+
                         </p>
 
+
                         <span class="contact-email" id="contactEmail">
+
                             ton-email@exemple.com
+
                         </span>
 
                     </div>
+
 
 
                     <div class="contact-action">
@@ -2299,15 +3387,23 @@
                             id="copyEmailButton"
                             type="button"
                         >
-                            <svg viewBox="0 0 24 24" fill="none"
-                                 stroke="currentColor" stroke-width="1.8"
-                                 stroke-linecap="round" stroke-linejoin="round"
+
+                            <svg viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.8"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
                                  aria-hidden="true">
+
                                 <rect x="8" y="8" width="13" height="13" rx="2"></rect>
+
                                 <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"></path>
+
                             </svg>
 
                             Copier mon e-mail
+
                         </button>
 
                     </div>
@@ -2315,41 +3411,51 @@
                 </div>
 
             </div>
+
         </section>
 
     </main>
 
 
+
     <!-- =========================================
          FOOTER
-    ========================================== -->
+    ========================================= -->
 
     <footer class="site-footer">
+
         <div class="container footer-inner">
 
             <a href="#accueil" class="footer-brand">
+
                 BY AMIRz<span class="gradient-text">.</span>
+
             </a>
 
+
             <p class="footer-copy">
-                © <span id="currentYear"></span> BY AMIRz — Créé avec
-                <span>✦</span> par Amir.
+
+                © <span id="currentYear"></span> BY AMIRz —
+                Créé avec <span>✦</span> par Amir.
+
             </p>
 
         </div>
+
     </footer>
+
 
 
     <!-- =========================================
          LIGHTBOX
-    ========================================== -->
+    ========================================= -->
 
     <div
         class="lightbox"
         id="lightbox"
         role="dialog"
         aria-modal="true"
-        aria-label="Aperçu du dessin"
+        aria-label="Aperçu de la création"
         tabindex="-1"
         hidden
     >
@@ -2360,8 +3466,11 @@
             id="lightboxClose"
             aria-label="Fermer l'aperçu"
         >
+
             ×
+
         </button>
+
 
         <img
             class="lightbox-image"
@@ -2370,27 +3479,35 @@
             alt=""
         >
 
+
         <p class="lightbox-caption" id="lightboxCaption"></p>
 
     </div>
 
 
+
     <!-- =========================================
          NOTIFICATION
-    ========================================== -->
+    ========================================= -->
 
     <div class="toast" id="toast" role="status" aria-live="polite">
+
         <span class="toast-icon">✓</span>
-        <span id="toastMessage">Adresse copiée !</span>
+
+        <span id="toastMessage">
+            Adresse copiée !
+        </span>
+
     </div>
+
 
 
     <!-- =========================================
          JAVASCRIPT
-         Toutes les fonctionnalités sont intégrées.
-    ========================================== -->
+    ========================================= -->
 
     <script>
+
         "use strict";
 
 
@@ -2399,7 +3516,7 @@
         ========================================= */
 
         /*
-            MODIFIE CETTE ADRESSE AVANT DE PUBLIER TON SITE.
+            REMPLACE CETTE ADRESSE PAR TON VRAI E-MAIL.
 
             Exemple :
             const EMAIL = "amir@gmail.com";
@@ -2451,22 +3568,29 @@
         `;
 
 
-        /**
-         * Actualise les éléments du bouton de thème.
-         */
         function updateThemeInterface() {
+
             const currentTheme = html.dataset.theme;
             const isDark = currentTheme === "dark";
 
-            themeLabel.textContent = isDark ? "Mode clair" : "Mode sombre";
+            themeLabel.textContent = isDark
+                ? "Mode clair"
+                : "Mode sombre";
 
-            themeIcon.innerHTML = isDark ? sunIcon : moonIcon;
+            themeIcon.innerHTML = isDark
+                ? sunIcon
+                : moonIcon;
 
-            themeSwitch.setAttribute("aria-pressed", String(!isDark));
+            themeSwitch.setAttribute(
+                "aria-pressed",
+                String(!isDark)
+            );
 
             themeSwitch.setAttribute(
                 "aria-label",
-                isDark ? "Activer le thème clair" : "Activer le thème sombre"
+                isDark
+                    ? "Activer le thème clair"
+                    : "Activer le thème sombre"
             );
 
             document
@@ -2475,13 +3599,12 @@
                     "content",
                     isDark ? "#07070c" : "#ffffff"
                 );
+
         }
 
 
-        /**
-         * Change le thème et essaie de sauvegarder le choix.
-         */
         function setTheme(theme) {
+
             if (theme !== "dark" && theme !== "light") {
                 return;
             }
@@ -2489,46 +3612,56 @@
             html.dataset.theme = theme;
 
             try {
+
                 localStorage.setItem("byam-theme", theme);
+
             } catch (error) {
-                // Le site continue de fonctionner sans stockage local.
+
+                // Le site fonctionne même sans stockage local.
+
             }
 
             updateThemeInterface();
+
         }
 
 
         themeSwitch.addEventListener("click", function () {
+
             const currentTheme = html.dataset.theme;
 
-            setTheme(currentTheme === "dark" ? "light" : "dark");
+            setTheme(
+                currentTheme === "dark"
+                    ? "light"
+                    : "dark"
+            );
+
         });
 
 
-        // Synchronisation au chargement.
         updateThemeInterface();
 
 
         /* =========================================
-           04. LIGHTBOX DE LA GALERIE
+           04. LIGHTBOX PHOTOS
         ========================================= */
 
         let previousFocusedElement = null;
 
 
-        /**
-         * Ouvre l'image dans la lightbox.
-         * Le bouton contenant une image indisponible est désactivé
-         * automatiquement par son événement onerror.
-         */
         function openLightbox(button) {
+
             if (!button || button.disabled) {
                 return;
             }
 
-            const image = button.querySelector(".artwork-media img");
+            const image = button.querySelector("img");
 
-            if (!image || !image.complete || image.naturalWidth === 0) {
+            if (
+                !image ||
+                !image.complete ||
+                image.naturalWidth === 0
+            ) {
                 return;
             }
 
@@ -2537,7 +3670,9 @@
             lightboxImage.src = image.src;
             lightboxImage.alt = image.alt;
 
-            const title = button.querySelector(".artwork-name");
+            const title =
+                button.querySelector(".clothing-name") ||
+                button.querySelector(".artwork-name");
 
             lightboxCaption.textContent = title
                 ? title.textContent
@@ -2548,13 +3683,12 @@
             document.body.style.overflow = "hidden";
 
             lightboxClose.focus();
+
         }
 
 
-        /**
-         * Ferme la lightbox et restaure le focus.
-         */
         function closeLightbox() {
+
             if (lightbox.hidden) {
                 return;
             }
@@ -2570,41 +3704,49 @@
                 previousFocusedElement &&
                 typeof previousFocusedElement.focus === "function"
             ) {
+
                 previousFocusedElement.focus();
+
             }
+
         }
 
 
         lightboxClose.addEventListener("click", closeLightbox);
 
 
-        // Fermer en cliquant sur l'arrière-plan.
         lightbox.addEventListener("click", function (event) {
+
             if (event.target === lightbox) {
                 closeLightbox();
             }
+
         });
 
 
-        // Fermer avec la touche Échap.
         document.addEventListener("keydown", function (event) {
-            if (event.key === "Escape" && !lightbox.hidden) {
+
+            if (
+                event.key === "Escape" &&
+                !lightbox.hidden
+            ) {
+
                 closeLightbox();
+
             }
+
         });
 
 
         /* =========================================
-           05. COPIE DE L'ADRESSE E-MAIL
+           05. COPIE DE L'E-MAIL
         ========================================= */
 
         let toastTimeout = null;
 
 
-        /**
-         * Affiche une notification temporaire.
-         */
         function showToast(message) {
+
             toastMessage.textContent = message;
 
             toast.classList.add("show");
@@ -2614,20 +3756,22 @@
             }
 
             toastTimeout = setTimeout(function () {
+
                 toast.classList.remove("show");
+
                 toastTimeout = null;
+
             }, 2800);
+
         }
 
 
-        /**
-         * Solution de secours pour les environnements
-         * où l'API Clipboard n'est pas disponible.
-         */
         function fallbackCopyText(text) {
+
             const temporaryInput = document.createElement("textarea");
 
             temporaryInput.value = text;
+
             temporaryInput.setAttribute("readonly", "");
 
             temporaryInput.style.position = "fixed";
@@ -2637,73 +3781,96 @@
             document.body.appendChild(temporaryInput);
 
             temporaryInput.select();
+
             temporaryInput.setSelectionRange(0, text.length);
 
             let copied = false;
 
             try {
+
                 copied = document.execCommand("copy");
+
             } catch (error) {
+
                 copied = false;
+
             }
 
             document.body.removeChild(temporaryInput);
 
             return copied;
+
         }
 
 
-        /**
-         * Copie l'adresse e-mail.
-         */
         async function copyEmail() {
+
             if (
                 !EMAIL ||
                 EMAIL === "ton-email@exemple.com"
             ) {
-                showToast("Pense à configurer ton adresse e-mail dans le code.");
+
+                showToast(
+                    "Pense à configurer ton adresse e-mail dans le code."
+                );
+
                 return;
+
             }
 
             try {
+
                 if (
                     navigator.clipboard &&
                     typeof navigator.clipboard.writeText === "function"
                 ) {
+
                     await navigator.clipboard.writeText(EMAIL);
+
                     showToast("Adresse e-mail copiée !");
+
                     return;
+
                 }
 
                 const copied = fallbackCopyText(EMAIL);
 
                 if (copied) {
+
                     showToast("Adresse e-mail copiée !");
+
                 } else {
+
                     showToast("Copie impossible sur ce navigateur.");
+
                 }
 
             } catch (error) {
+
                 const copied = fallbackCopyText(EMAIL);
 
                 if (copied) {
+
                     showToast("Adresse e-mail copiée !");
+
                 } else {
+
                     showToast("Copie impossible sur ce navigateur.");
+
                 }
+
             }
+
         }
 
 
         copyEmailButton.addEventListener("click", copyEmail);
 
-
-        // Affiche l'adresse définie dans la configuration.
         contactEmail.textContent = EMAIL;
 
 
         /* =========================================
-           06. ANNÉE AUTOMATIQUE DU FOOTER
+           06. ANNÉE AUTOMATIQUE
         ========================================= */
 
         document.getElementById("currentYear").textContent =
@@ -2717,13 +3884,10 @@
         const revealElements = document.querySelectorAll(".reveal");
 
 
-        /**
-         * Rend visibles les éléments lorsqu'ils entrent dans
-         * la zone de visualisation.
-         */
         if ("IntersectionObserver" in window) {
 
             const revealObserver = new IntersectionObserver(
+
                 function (entries, observer) {
 
                     entries.forEach(function (entry) {
@@ -2733,52 +3897,72 @@
                             entry.target.classList.add("visible");
 
                             observer.unobserve(entry.target);
+
                         }
 
                     });
 
                 },
+
                 {
                     threshold: 0.12,
                     rootMargin: "0px 0px -35px 0px"
                 }
+
             );
 
 
             revealElements.forEach(function (element) {
+
                 revealObserver.observe(element);
+
             });
 
         } else {
 
-            // Solution de secours pour les anciens navigateurs.
             revealElements.forEach(function (element) {
+
                 element.classList.add("visible");
+
             });
 
         }
 
 
         /* =========================================
-           08. GESTION DES IMAGES DE LA GALERIE
+           08. GESTION DES IMAGES
         ========================================= */
 
         /*
-            Chaque dessin possède déjà son événement onerror
-            directement dans son balisage HTML.
+            IMAGES ZYNTH :
 
-            Lorsque dessin1.jpg, dessin2.jpg, dessin3.jpg ou
-            dessin4.jpg n'existe pas, le navigateur :
+            logo.png
+            vetement1.jpg
+            vetement2.jpg
+            vetement3.jpg
+            vetement4.jpg
 
-            1. Masque l'image défectueuse.
-            2. Affiche automatiquement le cadre de remplacement.
-            3. Désactive le zoom pour ce cadre.
 
-            Lorsque tu ajoutes les fichiers JPG dans le dépôt
-            GitHub avec les mêmes noms, les images s'affichent
-            directement à la place des cadres de remplacement.
+            DESSINS :
 
-            Aucun autre JavaScript n'est nécessaire.
+            dessin1.jpg
+            dessin2.jpg
+            dessin3.jpg
+            dessin4.jpg
+
+
+            Toutes les images possèdent leur propre événement
+            onerror directement dans le HTML.
+
+            En l'absence d'un fichier :
+
+            1. L'image défectueuse est masquée.
+            2. Le cadre de remplacement est affiché.
+            3. La carte correspondante est désactivée pour le zoom.
+
+            Dès que tu ajoutes le fichier avec le bon nom
+            à la racine de ton dépôt GitHub, il s'affiche
+            automatiquement à la place du cadre.
         */
 
 
@@ -2788,7 +3972,6 @@
 
         document.addEventListener("DOMContentLoaded", function () {
 
-            // Le site reste autonome et fonctionnel sans ressource externe.
             document.body.classList.add("portfolio-ready");
 
         });
@@ -2796,4 +3979,5 @@
     </script>
 
 </body>
+
 </html>
