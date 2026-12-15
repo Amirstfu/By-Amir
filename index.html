@@ -5,13 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#07070c">
-    <meta name="description" content="BY AMIRz — Portfolio créatif d'Amir. Découvrez ZYNTH, sa marque de vêtements, ses dessins et son univers créatif.">
+    <meta name="description" content="BY AMIRz — Mon univers créatif, mes dessins, mes idées et ma marque de vêtements ZYNTH.">
     <meta name="author" content="Amir">
-
-    <title>BY AMIRz — Creative Universe</title>
+    <title>BY AMIRz — Mon univers créatif</title>
 
     <style>
-
         /* =========================================
            01. VARIABLES ET THÈMES
         ========================================= */
@@ -37,7 +35,7 @@
             --border: rgba(255,255,255,0.085);
             --border-strong: rgba(255,255,255,0.14);
 
-            --header-background: rgba(7,7,12,0.78);
+            --header-background: rgba(7,7,12,0.82);
             --card-shadow: 0 20px 70px rgba(0,0,0,0.25);
 
             --radius-medium: 22px;
@@ -67,7 +65,7 @@
             --border: rgba(158,95,125,0.12);
             --border-strong: rgba(158,95,125,0.2);
 
-            --header-background: rgba(255,255,255,0.82);
+            --header-background: rgba(255,255,255,0.86);
             --card-shadow: 0 20px 70px rgba(191,111,145,0.09);
         }
 
@@ -175,7 +173,6 @@
 
         .section-title {
             max-width: 720px;
-
             color: var(--text);
 
             font-size: clamp(2.2rem,5vw,3.65rem);
@@ -187,7 +184,6 @@
         .section-description {
             max-width: 590px;
             margin-top: 18px;
-
             color: var(--text-secondary);
 
             font-size: 1rem;
@@ -210,7 +206,6 @@
         .background-glow {
             position: absolute;
             z-index: -1;
-
             width: 470px;
             height: 470px;
 
@@ -218,7 +213,6 @@
             border-radius: 50%;
 
             background: var(--accent-glow);
-
             filter: blur(130px);
             opacity: 0.55;
         }
@@ -238,7 +232,6 @@
             position: fixed;
             z-index: 20;
             inset: 0;
-
             pointer-events: none;
             opacity: 0.025;
 
@@ -253,13 +246,11 @@
         .site-header {
             position: fixed;
             z-index: 100;
-
             top: 0;
             right: 0;
             left: 0;
 
             border-bottom: 1px solid var(--border);
-
             background: var(--header-background);
 
             backdrop-filter: blur(22px);
@@ -268,7 +259,6 @@
 
         .navbar {
             display: flex;
-
             min-height: 82px;
 
             align-items: center;
@@ -285,7 +275,6 @@
 
         .nav-brand-symbol {
             display: grid;
-
             width: 37px;
             height: 37px;
 
@@ -313,16 +302,13 @@
             display: flex;
             align-items: center;
             gap: 27px;
-
             list-style: none;
         }
 
         .nav-links a {
             color: var(--text-secondary);
-
             font-size: 0.83rem;
             font-weight: 650;
-
             transition: color 0.2s ease;
         }
 
@@ -332,7 +318,6 @@
 
         .theme-switch {
             display: inline-flex;
-
             min-width: 111px;
             height: 43px;
 
@@ -373,19 +358,15 @@
 
         .hero {
             position: relative;
-
             display: flex;
-
             min-height: 790px;
 
             align-items: center;
-
             padding: 145px 0 105px;
         }
 
         .hero-grid {
             display: grid;
-
             grid-template-columns: 1.15fr 0.85fr;
 
             align-items: center;
@@ -394,7 +375,6 @@
 
         .hero-intro {
             display: inline-flex;
-
             align-items: center;
             gap: 10px;
 
@@ -411,11 +391,9 @@
         .status-dot {
             width: 8px;
             height: 8px;
-
             border-radius: 50%;
 
             background: #42dca1;
-
             box-shadow: 0 0 13px rgba(66,220,161,0.55);
         }
 
@@ -456,7 +434,6 @@
 
         .hero-buttons {
             display: flex;
-
             flex-wrap: wrap;
             align-items: center;
             gap: 15px;
@@ -467,7 +444,6 @@
         .button-primary,
         .button-secondary {
             display: inline-flex;
-
             min-height: 51px;
 
             align-items: center;
@@ -499,7 +475,6 @@
 
         .button-secondary {
             border-color: var(--border-strong);
-
             background: var(--surface);
             color: var(--text);
         }
@@ -515,23 +490,20 @@
         }
 
 
-        /* HERO VISUAL */
+        /* =========================================
+           VISUEL HERO
+        ========================================= */
 
         .hero-visual {
             position: relative;
-
             display: grid;
-
             min-height: 430px;
-
             place-items: center;
         }
 
         .visual-orbit {
             position: absolute;
-
             width: min(390px,100%);
-
             aspect-ratio: 1;
 
             border: 1px solid var(--border-strong);
@@ -542,17 +514,14 @@
 
         .visual-orbit::before {
             position: absolute;
-
             top: 15%;
             right: 4%;
 
             width: 11px;
             height: 11px;
-
             border-radius: 50%;
 
             background: var(--accent);
-
             box-shadow: 0 0 25px var(--accent);
 
             content: "";
@@ -560,9 +529,7 @@
 
         .visual-orbit-two {
             width: min(315px,82%);
-
             border-color: rgba(139,92,246,0.45);
-
             transform: rotate(38deg);
         }
 
@@ -618,7 +585,6 @@
             position: absolute;
 
             display: flex;
-
             align-items: center;
             gap: 11px;
 
@@ -628,7 +594,6 @@
             border-radius: 15px;
 
             background: var(--surface);
-
             box-shadow: var(--card-shadow);
 
             animation: floating 5s ease-in-out infinite;
@@ -642,13 +607,11 @@
         .floating-card-two {
             bottom: 13%;
             left: -5%;
-
             animation-delay: -2s;
         }
 
         .floating-icon {
             display: grid;
-
             width: 33px;
             height: 33px;
 
@@ -670,9 +633,7 @@
 
         .floating-subtext {
             display: block;
-
             color: var(--text-muted);
-
             font-size: 0.65rem;
             font-weight: 500;
         }
@@ -689,12 +650,10 @@
 
         .scroll-indicator {
             position: absolute;
-
             bottom: 35px;
             left: 50%;
 
             display: flex;
-
             align-items: center;
             gap: 12px;
 
@@ -711,9 +670,7 @@
         .scroll-indicator::before {
             width: 32px;
             height: 1px;
-
             background: var(--accent);
-
             content: "";
         }
 
@@ -726,23 +683,20 @@
             padding: 24px 0;
 
             border-block: 1px solid var(--border);
-
             background: var(--surface-soft);
         }
 
         .identity-strip-inner {
             display: flex;
-
             flex-wrap: wrap;
+
             align-items: center;
             justify-content: center;
-
             gap: 27px;
         }
 
         .identity-item {
             display: inline-flex;
-
             align-items: center;
             gap: 10px;
 
@@ -750,28 +704,24 @@
 
             font-size: 0.78rem;
             font-weight: 750;
-            letter-spacing: 0.04em;
         }
 
         .identity-item span:first-child {
             color: var(--accent);
-            font-size: 1rem;
         }
 
         .identity-separator {
             width: 4px;
             height: 4px;
-
             border-radius: 50%;
 
             background: var(--accent);
-
             opacity: 0.6;
         }
 
 
         /* =========================================
-           07. SECTION CRÉATIONS
+           07. CRÉATIONS
         ========================================= */
 
         .creations-section {
@@ -791,7 +741,6 @@
             position: relative;
 
             display: grid;
-
             grid-template-columns: 0.95fr 1.05fr;
 
             min-height: 430px;
@@ -800,7 +749,6 @@
             gap: 55px;
 
             margin-bottom: 100px;
-
             padding: 43px;
 
             overflow: hidden;
@@ -817,7 +765,6 @@
 
         .zynth-feature::before {
             position: absolute;
-
             top: -150px;
             right: -100px;
 
@@ -828,13 +775,11 @@
             border-radius: 50%;
 
             content: "";
-
             pointer-events: none;
         }
 
         .zynth-feature::after {
             position: absolute;
-
             top: -115px;
             right: -65px;
 
@@ -845,7 +790,6 @@
             border-radius: 50%;
 
             content: "";
-
             pointer-events: none;
         }
 
@@ -854,11 +798,9 @@
             z-index: 1;
 
             display: grid;
-
             min-height: 320px;
 
             place-items: center;
-
             overflow: hidden;
 
             border: 1px solid var(--border);
@@ -882,6 +824,11 @@
         }
 
         .zynth-logo {
+            display: block;
+
+            width: auto;
+            height: auto;
+
             max-width: 90%;
             max-height: 150px;
 
@@ -908,7 +855,6 @@
 
         .zynth-visual-tag {
             position: absolute;
-
             right: 18px;
             bottom: 16px;
 
@@ -927,10 +873,9 @@
 
         .zynth-topline {
             display: flex;
-
             flex-wrap: wrap;
-            align-items: center;
 
+            align-items: center;
             gap: 12px;
 
             margin-bottom: 17px;
@@ -938,7 +883,6 @@
 
         .zynth-status {
             display: inline-flex;
-
             align-items: center;
             gap: 8px;
 
@@ -948,7 +892,6 @@
             border-radius: 50px;
 
             background: var(--surface-hover);
-
             color: var(--text-secondary);
 
             font-size: 0.67rem;
@@ -962,7 +905,6 @@
             border-radius: 50%;
 
             background: #42dca1;
-
             box-shadow: 0 0 10px rgba(66,220,161,0.5);
         }
 
@@ -986,7 +928,6 @@
 
         .zynth-details {
             display: flex;
-
             flex-wrap: wrap;
             gap: 9px;
 
@@ -1027,7 +968,6 @@
 
             align-items: end;
             justify-content: space-between;
-
             gap: 25px;
 
             margin-bottom: 35px;
@@ -1044,188 +984,11 @@
 
         .clothing-grid {
             display: grid;
-
             grid-template-columns: repeat(4,minmax(0,1fr));
-
             gap: 18px;
         }
 
-        .clothing-card {
-            display: block;
-
-            width: 100%;
-            min-width: 0;
-
-            overflow: hidden;
-
-            border: 1px solid var(--border);
-            border-radius: var(--radius-medium);
-
-            background: var(--surface);
-
-            box-shadow: var(--card-shadow);
-
-            text-align: left;
-
-            transition: var(--transition);
-        }
-
-        .clothing-card:not(:disabled):hover {
-            border-color: var(--accent);
-            transform: translateY(-6px);
-        }
-
-        .clothing-card:disabled {
-            cursor: default;
-        }
-
-        .clothing-media {
-            position: relative;
-
-            display: grid;
-
-            width: 100%;
-            aspect-ratio: 4 / 5;
-
-            overflow: hidden;
-
-            place-items: center;
-
-            background:
-                radial-gradient(circle at 50% 40%,var(--accent-glow),transparent 70%),
-                var(--surface-hover);
-        }
-
-        .clothing-media img {
-            width: 100%;
-            height: 100%;
-
-            object-fit: cover;
-
-            transition: transform 0.6s cubic-bezier(0.2,0.8,0.2,1);
-        }
-
-        .clothing-card:not(:disabled):hover .clothing-media img {
-            transform: scale(1.07);
-        }
-
-        .clothing-fallback {
-            position: absolute;
-            inset: 0;
-
-            display: flex;
-
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-
-            gap: 13px;
-
-            padding: 20px;
-
-            background:
-                radial-gradient(circle at 50% 35%,var(--accent-glow),transparent 60%),
-                var(--surface);
-
-            text-align: center;
-        }
-
-        .clothing-fallback[hidden] {
-            display: none;
-        }
-
-        .clothing-fallback-symbol {
-            display: grid;
-
-            width: 65px;
-            height: 65px;
-
-            place-items: center;
-
-            border: 1px solid var(--border-strong);
-            border-radius: 20px;
-
-            background: var(--surface-hover);
-
-            color: var(--accent);
-
-            font-size: 1.7rem;
-        }
-
-        .clothing-fallback-title {
-            color: var(--text);
-
-            font-size: 0.85rem;
-            font-weight: 850;
-        }
-
-        .clothing-fallback-subtitle {
-            color: var(--text-muted);
-
-            font-size: 0.7rem;
-            line-height: 1.6;
-        }
-
-        .clothing-info {
-            display: flex;
-
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-
-            padding: 17px;
-        }
-
-        .clothing-name {
-            color: var(--text);
-
-            font-size: 0.83rem;
-            font-weight: 800;
-        }
-
-        .clothing-number {
-            color: var(--accent);
-
-            font-size: 0.69rem;
-            font-weight: 850;
-            letter-spacing: 0.08em;
-        }
-
-        .clothing-caption {
-            display: flex;
-
-            justify-content: center;
-
-            margin-top: 32px;
-
-            color: var(--text-muted);
-
-            font-size: 0.76rem;
-        }
-
-
-        /* =========================================
-           10. CARNET DE DESSINS
-        ========================================= */
-
-        .drawings-section {
-            padding-top: 70px;
-
-            border-top: 1px solid var(--border);
-        }
-
-        .drawings-header {
-            margin-bottom: 35px;
-        }
-
-        .drawings-grid {
-            display: grid;
-
-            grid-template-columns: repeat(4,minmax(0,1fr));
-
-            gap: 18px;
-        }
-
+        .clothing-card,
         .artwork-card {
             display: block;
 
@@ -1246,15 +1009,18 @@
             transition: var(--transition);
         }
 
+        .clothing-card:not(:disabled):hover,
         .artwork-card:not(:disabled):hover {
             border-color: var(--accent);
             transform: translateY(-6px);
         }
 
+        .clothing-card:disabled,
         .artwork-card:disabled {
             cursor: default;
         }
 
+        .clothing-media,
         .artwork-media {
             position: relative;
 
@@ -1264,37 +1030,39 @@
             aspect-ratio: 4 / 5;
 
             overflow: hidden;
-
             place-items: center;
 
-            background: var(--surface-hover);
+            background:
+                radial-gradient(circle at 50% 40%,var(--accent-glow),transparent 70%),
+                var(--surface-hover);
         }
 
+        .clothing-media img,
         .artwork-media img {
             width: 100%;
             height: 100%;
 
             object-fit: cover;
 
-            transition: transform 0.6s ease;
+            transition: transform 0.6s cubic-bezier(0.2,0.8,0.2,1);
         }
 
+        .clothing-card:not(:disabled):hover .clothing-media img,
         .artwork-card:not(:disabled):hover .artwork-media img {
             transform: scale(1.07);
         }
 
+        .clothing-fallback,
         .art-fallback {
             position: absolute;
             inset: 0;
 
             display: flex;
-
             align-items: center;
             justify-content: center;
             flex-direction: column;
 
-            gap: 12px;
-
+            gap: 13px;
             padding: 20px;
 
             background:
@@ -1304,42 +1072,46 @@
             text-align: center;
         }
 
+        .clothing-fallback[hidden],
         .art-fallback[hidden] {
             display: none;
         }
 
+        .clothing-fallback-symbol,
         .fallback-symbol {
             display: grid;
 
-            width: 57px;
-            height: 57px;
+            width: 65px;
+            height: 65px;
 
             place-items: center;
 
             border: 1px solid var(--border-strong);
-            border-radius: 18px;
+            border-radius: 20px;
 
             background: var(--surface-hover);
-
             color: var(--accent);
 
-            font-size: 1.55rem;
+            font-size: 1.7rem;
         }
 
+        .clothing-fallback-title,
         .fallback-title {
             color: var(--text);
 
-            font-size: 0.82rem;
+            font-size: 0.85rem;
             font-weight: 850;
         }
 
+        .clothing-fallback-subtitle,
         .fallback-subtitle {
             color: var(--text-muted);
 
-            font-size: 0.68rem;
+            font-size: 0.7rem;
             line-height: 1.6;
         }
 
+        .clothing-info,
         .artwork-info {
             display: flex;
 
@@ -1350,19 +1122,52 @@
             padding: 17px;
         }
 
+        .clothing-name,
         .artwork-name {
             color: var(--text);
 
-            font-size: 0.82rem;
+            font-size: 0.83rem;
             font-weight: 800;
         }
 
+        .clothing-number,
         .artwork-number {
             color: var(--accent);
 
-            font-size: 0.7rem;
+            font-size: 0.69rem;
             font-weight: 850;
             letter-spacing: 0.08em;
+        }
+
+        .clothing-caption {
+            display: flex;
+            justify-content: center;
+
+            margin-top: 32px;
+
+            color: var(--text-muted);
+
+            font-size: 0.76rem;
+        }
+
+
+        /* =========================================
+           10. DESSINS
+        ========================================= */
+
+        .drawings-section {
+            padding-top: 70px;
+            border-top: 1px solid var(--border);
+        }
+
+        .drawings-header {
+            margin-bottom: 35px;
+        }
+
+        .drawings-grid {
+            display: grid;
+            grid-template-columns: repeat(4,minmax(0,1fr));
+            gap: 18px;
         }
 
 
@@ -1376,7 +1181,6 @@
 
         .gaming-panel {
             display: grid;
-
             grid-template-columns: 1fr 0.8fr;
 
             align-items: center;
@@ -1408,7 +1212,6 @@
             min-height: 330px;
 
             place-items: center;
-
             overflow: hidden;
 
             border: 1px solid var(--border);
@@ -1435,7 +1238,6 @@
             border-radius: 35px;
 
             background: var(--surface-hover);
-
             color: var(--accent);
 
             font-size: 4.3rem;
@@ -1483,7 +1285,6 @@
 
         .idea-pills {
             display: flex;
-
             flex-wrap: wrap;
             gap: 10px;
 
@@ -1497,7 +1298,6 @@
             border-radius: 10px;
 
             background: var(--surface);
-
             color: var(--accent);
 
             font-size: 0.74rem;
@@ -1511,7 +1311,6 @@
 
         .contact-section {
             padding: 100px 0 110px;
-
             background: var(--background);
         }
 
@@ -1551,7 +1350,6 @@
             border-radius: 50%;
 
             content: "";
-
             pointer-events: none;
         }
 
@@ -1562,7 +1360,6 @@
 
         .contact-content h2 {
             max-width: 550px;
-
             margin-bottom: 13px;
 
             color: var(--text);
@@ -1584,7 +1381,6 @@
 
         .contact-email {
             display: inline-block;
-
             margin-top: 16px;
 
             color: var(--accent);
@@ -1598,7 +1394,6 @@
         .contact-action {
             position: relative;
             z-index: 1;
-
             flex-shrink: 0;
         }
 
@@ -1646,7 +1441,6 @@
             padding: 28px 0;
 
             border-top: 1px solid var(--border);
-
             background: var(--background);
         }
 
@@ -1671,10 +1465,6 @@
 
             font-size: 0.72rem;
             text-align: right;
-        }
-
-        .footer-copy span {
-            color: var(--accent);
         }
 
 
@@ -1825,7 +1615,7 @@
 
 
         /* =========================================
-           16. ANIMATIONS
+           16. ANIMATIONS D'APPARITION
         ========================================= */
 
         .reveal {
@@ -2149,7 +1939,7 @@
 
     <script>
 
-        /* Charger le thème sauvegardé */
+        /* Charger le thème enregistré */
 
         (function () {
 
@@ -2179,6 +1969,7 @@
     <div class="noise" aria-hidden="true"></div>
 
     <div class="background-glow glow-one" aria-hidden="true"></div>
+
     <div class="background-glow glow-two" aria-hidden="true"></div>
 
 
@@ -2272,7 +2063,7 @@
 
                         <span class="status-dot"></span>
 
-                        <span>Bienvenue dans mon univers créatif</span>
+                        <span>Bienvenue dans mon univers</span>
 
                     </div>
 
@@ -2286,36 +2077,36 @@
 
                     <p class="hero-subtitle">
 
-                        Imagination sans limites. Créativité sans frontières.
+                        Des idées, de la créativité et beaucoup d'imagination.
 
                     </p>
 
 
                     <p class="hero-description">
 
-                        Moi, c'est <strong>Amir</strong>, un lycéen de 16 ans,
-                        rêveur, créatif et constamment curieux.
+                        Salut, moi c'est <strong>Amir</strong>, j'ai 16 ans
+                        et j'aime créer, imaginer et découvrir de nouvelles choses.
 
                         <br><br>
 
-                        Entre mes carnets de croquis, la création de ma marque
-                        de vêtements <strong>ZYNTH</strong>, mes inspirations
-                        mode et toutes les idées qui me traversent l'esprit,
-                        j'aime imaginer de nouvelles choses et leur donner
-                        une identité.
+                        Je passe pas mal de temps à dessiner, à réfléchir
+                        à de nouvelles idées et à développer mon univers.
+                        La mode occupe aussi une place importante dans
+                        ce que je fais, notamment avec ma marque
+                        de vêtements <strong>ZYNTH</strong>.
 
                         <br><br>
 
-                        Je suis également passionné par l'univers du jeu vidéo.
-                        J'ai énormément d'idées de jeux à créer, d'univers
-                        à imaginer et d'histoires à raconter. La programmation
-                        reste encore quelque chose que je souhaite apprendre.
+                        J'aime également beaucoup les jeux vidéo.
+                        J'ai plein d'idées de jeux que j'aimerais un jour
+                        pouvoir créer, même si j'ai encore beaucoup
+                        à apprendre dans ce domaine.
 
                         <br><br>
 
-                        Ce site est un aperçu de mon imagination,
-                        de mes créations et de tout ce que je construis
-                        petit à petit.
+                        Ce site, c'est simplement un endroit où je peux
+                        partager ce que je fais, ce que j'imagine
+                        et les projets qui me tiennent à cœur.
 
                     </p>
 
@@ -2324,7 +2115,7 @@
 
                         <a href="#creations" class="button-primary">
 
-                            Découvrir mes créations
+                            Voir mes créations
 
                             <svg viewBox="0 0 24 24"
                                  fill="none"
@@ -2418,7 +2209,7 @@
 
 
         <!-- =========================================
-             BANDEAU CENTRES D'INTÉRÊT
+             CENTRES D'INTÉRÊT
         ========================================= -->
 
         <div class="identity-strip">
@@ -2484,10 +2275,10 @@
 
                     <h2 class="section-title">
 
-                        Mon univers.<br>
+                        Les choses que<br>
 
                         <span class="gradient-text">
-                            Mes idées. Mes créations.
+                            j'aime imaginer.
                         </span>
 
                     </h2>
@@ -2496,8 +2287,8 @@
                     <p class="section-description">
 
                         Entre la mode, le dessin et l'imagination,
-                        voici les univers que je développe et les créations
-                        que j'ai envie de partager.
+                        voici quelques univers que j'ai envie de partager.
+                        Chaque idée a son histoire et sa place ici.
 
                     </p>
 
@@ -2506,25 +2297,38 @@
 
 
                 <!-- =================================
-                     ZYNTH : MARQUE DE VÊTEMENTS
+                     PRÉSENTATION ZYNTH
                 ================================== -->
 
                 <div class="zynth-feature reveal" id="zynth">
 
 
-                    <!-- VISUEL DU LOGO -->
+                    <!--
+                        LOGO ZYNTH
+
+                        LIGNE À MODIFIER SI BESOIN :
+
+                        src="logo.png"
+
+                        Pour ajouter ton logo, place simplement
+                        ton fichier logo.png à côté de index.html.
+
+                        Exemple :
+                        mon-site/
+                        ├── index.html
+                        └── logo.png
+
+                        Si ton logo est dans un dossier images :
+                        src="images/logo.png"
+
+                        Si le fichier n'existe pas, le texte ZYNTH
+                        s'affiche automatiquement.
+                    -->
+
 
                     <div class="zynth-visual">
 
                         <div class="zynth-logo-wrap">
-
-                            <!--
-                                Ajoute ton logo sous le nom logo.png
-                                à la racine du dossier GitHub.
-
-                                Le texte ZYNTH apparaît automatiquement
-                                tant que le fichier logo.png est absent.
-                            -->
 
                             <img
                                 class="zynth-logo"
@@ -2534,25 +2338,21 @@
                             >
 
                             <span class="zynth-logo-fallback" hidden>
-
                                 ZYNTH
-
                             </span>
 
                         </div>
 
 
                         <span class="zynth-visual-tag">
-
                             CLOTHING BRAND
-
                         </span>
 
                     </div>
 
 
 
-                    <!-- PRÉSENTATION DE ZYNTH -->
+                    <!-- TEXTE DE PRÉSENTATION -->
 
                     <div class="zynth-content">
 
@@ -2575,63 +2375,51 @@
 
 
                         <h3>
-
                             <span class="gradient-text">ZYNTH.</span>
-
                         </h3>
 
 
                         <p>
 
-                            ZYNTH est ma marque de vêtements.
+                            ZYNTH, c'est ma marque de vêtements.
 
                             <br><br>
 
-                            C'est un projet qui me permet de donner vie
-                            à ma créativité à travers la mode, le design
-                            et la création de pièces originales.
+                            J'ai eu envie de créer quelque chose qui me ressemble,
+                            avec son propre nom, son identité et son univers.
 
                             <br><br>
 
-                            J'imagine les vêtements, les styles, les visuels
-                            et l'identité de la marque. Je souhaite construire
-                            un univers reconnaissable, avec une vraie
-                            personnalité et une direction artistique qui
-                            me ressemble.
+                            J'aime réfléchir aux vêtements, aux couleurs,
+                            aux logos, aux détails et à l'ambiance que
+                            je veux donner à la marque.
 
                             <br><br>
 
-                            Cette section est dédiée à ZYNTH :
-                            ses vêtements, ses concepts, ses créations
-                            et son évolution.
+                            Mon objectif est de faire évoluer ZYNTH petit à petit
+                            et de construire quelque chose dont je serai fier.
+                            Ce n'est que le début, et j'ai encore plein
+                            d'idées en tête.
 
                         </p>
 
 
                         <div class="zynth-details">
 
-                            <span class="zynth-detail">
-                                Streetwear
-                            </span>
+                            <span class="zynth-detail">Streetwear</span>
 
-                            <span class="zynth-detail">
-                                Clothing
-                            </span>
+                            <span class="zynth-detail">Fashion</span>
 
-                            <span class="zynth-detail">
-                                Fashion Design
-                            </span>
+                            <span class="zynth-detail">Design</span>
 
-                            <span class="zynth-detail">
-                                Identity
-                            </span>
+                            <span class="zynth-detail">Clothing</span>
 
                         </div>
 
 
                         <div class="zynth-bottom-note">
 
-                            ✦ ZYNTH — A brand built from imagination.
+                            ✦ Une marque, des idées et beaucoup de projets.
 
                         </div>
 
@@ -2642,7 +2430,7 @@
 
 
                 <!-- =================================
-                     GALERIE DE VÊTEMENTS ZYNTH
+                     VÊTEMENTS ZYNTH
                 ================================== -->
 
                 <div class="clothing-section">
@@ -2653,9 +2441,7 @@
                         <div>
 
                             <div class="section-label">
-
-                                03 / ZYNTH collection
-
+                                03 / Les vêtements ZYNTH
                             </div>
 
 
@@ -2672,12 +2458,9 @@
 
                             <p class="section-description">
 
-                                Découvre les vêtements que j'imagine
-                                et que je crée pour ZYNTH.
-
-                                Chaque pièce représente une partie
-                                de l'identité que je souhaite donner
-                                à ma marque.
+                                Voici l'espace réservé aux vêtements que
+                                j'imagine pour ZYNTH. Des pièces, des idées
+                                et des concepts que j'aimerais voir prendre vie.
 
                             </p>
 
@@ -2686,8 +2469,8 @@
 
                         <p class="gallery-note">
 
-                            Les premières pièces et visuels
-                            seront bientôt présentés ici.
+                            Les photos de mes créations seront ajoutées ici
+                            au fur et à mesure.
 
                         </p>
 
@@ -2729,7 +2512,7 @@
                                         </span>
 
                                         <span class="clothing-fallback-subtitle">
-                                            Première création bientôt disponible
+                                            Ma première création bientôt disponible
                                         </span>
 
                                     </span>
@@ -2786,7 +2569,7 @@
                                         </span>
 
                                         <span class="clothing-fallback-subtitle">
-                                            Deuxième création bientôt disponible
+                                            Ma deuxième création bientôt disponible
                                         </span>
 
                                     </span>
@@ -2843,7 +2626,7 @@
                                         </span>
 
                                         <span class="clothing-fallback-subtitle">
-                                            Troisième création bientôt disponible
+                                            Ma troisième création bientôt disponible
                                         </span>
 
                                     </span>
@@ -2900,7 +2683,7 @@
                                         </span>
 
                                         <span class="clothing-fallback-subtitle">
-                                            Quatrième création bientôt disponible
+                                            Ma quatrième création bientôt disponible
                                         </span>
 
                                     </span>
@@ -2929,7 +2712,7 @@
 
                     <div class="clothing-caption">
 
-                        ✦ D'autres pièces ZYNTH seront ajoutées au fil du temps.
+                        ✦ Les prochaines pièces arriveront ici.
 
                     </div>
 
@@ -2938,7 +2721,7 @@
 
 
                 <!-- =================================
-                     GALERIE DE DESSINS
+                     DESSINS
                 ================================== -->
 
                 <div class="drawings-section">
@@ -2947,18 +2730,16 @@
                     <div class="drawings-header reveal">
 
                         <div class="section-label">
-
-                            04 / Carnet de croquis
-
+                            04 / Mon carnet
                         </div>
 
 
                         <h2 class="section-title">
 
-                            De la feuille<br>
+                            Quelques traits,<br>
 
                             <span class="gradient-text">
-                                à l'imagination.
+                                beaucoup d'idées.
                             </span>
 
                         </h2>
@@ -2966,11 +2747,9 @@
 
                         <p class="section-description">
 
-                            Mes dessins, mes recherches visuelles
-                            et les idées qui prennent forme sur papier.
-
-                            Le dessin fait partie de ma façon de réfléchir,
-                            d'imaginer et de créer.
+                            J'ai toujours aimé dessiner et mettre mes idées
+                            sur papier. Cette galerie me permettra de
+                            partager mes croquis et les dessins que je réalise.
 
                         </p>
 
@@ -3218,7 +2997,7 @@
 
 
         <!-- =========================================
-             UNIVERS DES JEUX VIDÉO
+             JEUX VIDÉO ET IDÉES
         ========================================= -->
 
         <section class="section gaming-section" id="idees">
@@ -3229,9 +3008,7 @@
                 <div class="gaming-content reveal">
 
                     <div class="section-label">
-
-                        05 / Mon imagination
-
+                        05 / Une autre passion
                     </div>
 
 
@@ -3248,55 +3025,39 @@
 
                     <p>
 
-                        J'ai toujours été attiré par l'univers du jeu vidéo.
+                        Les jeux vidéo font aussi partie de mon univers.
+                        J'aime découvrir de nouveaux jeux, leurs mondes,
+                        leurs personnages et tout ce qui les rend intéressants.
 
                         <br><br>
 
-                        J'imagine régulièrement des concepts de jeux,
-                        des histoires, des personnages, des mondes ouverts
-                        et des mécaniques de gameplay.
+                        J'ai souvent des idées de jeux qui me viennent en tête :
+                        des univers, des histoires, des personnages,
+                        des mécaniques de gameplay et parfois même
+                        des concepts assez ambitieux.
 
                         <br><br>
 
-                        J'aimerais un jour pouvoir transformer certaines
-                        de ces idées en véritables jeux vidéo.
-
-                        <strong>
-                            Je ne maîtrise pas encore la programmation,
-                            mais apprendre à créer mes propres jeux
-                            fait partie de mes ambitions.
-                        </strong>
-
-                        <br><br>
-
-                        Pour l'instant, j'explore les possibilités,
-                        je réfléchis aux concepts et je développe
-                        mon imagination.
+                        Je ne sais pas encore programmer, mais j'aimerais
+                        vraiment apprendre à créer mes propres jeux
+                        un jour. Pour l'instant, je garde mes idées,
+                        j'imagine leurs univers et je réfléchis
+                        à ce que j'aimerais construire.
 
                     </p>
 
 
                     <div class="idea-pills">
 
-                        <span class="idea-pill">
-                            Game Concepts
-                        </span>
+                        <span class="idea-pill">Game Concepts</span>
 
-                        <span class="idea-pill">
-                            Open Worlds
-                        </span>
+                        <span class="idea-pill">Open Worlds</span>
 
-                        <span class="idea-pill">
-                            Storytelling
-                        </span>
+                        <span class="idea-pill">Storytelling</span>
 
-                        <span class="idea-pill">
-                            Characters
-                        </span>
+                        <span class="idea-pill">Characters</span>
 
-                        <span class="idea-pill">
-                            Game Design
-                        </span>
+                        <span class="idea-pill">Game Design</span>
 
                     </div>
 
@@ -3309,15 +3070,11 @@
                     <div class="gaming-orbit"></div>
 
                     <div class="gaming-symbol">
-
                         🎮
-
                     </div>
 
                     <span class="gaming-caption">
-
                         Future game creator
-
                     </span>
 
                 </div>
@@ -3342,18 +3099,16 @@
                     <div class="contact-content">
 
                         <div class="section-label">
-
-                            06 / Restons en contact
-
+                            06 / Contact
                         </div>
 
 
                         <h2>
 
-                            Une idée en tête ?
+                            On a quelque chose<br>
 
                             <span class="gradient-text">
-                                Parlons-en.
+                                à partager ?
                             </span>
 
                         </h2>
@@ -3361,19 +3116,17 @@
 
                         <p>
 
-                            Un projet créatif, une question sur ZYNTH
-                            ou simplement envie d'échanger autour de la mode,
-                            du design ou de la création ?
+                            Une question sur ZYNTH, une idée,
+                            ou simplement envie de discuter de mode,
+                            de dessin ou de création ?
 
-                            Tu peux me contacter par e-mail.
+                            Tu peux m'écrire ici.
 
                         </p>
 
 
                         <span class="contact-email" id="contactEmail">
-
                             ton-email@exemple.com
-
                         </span>
 
                     </div>
@@ -3420,6 +3173,7 @@
 
     <!-- =========================================
          FOOTER
+         Sans mention "Fait par Amir".
     ========================================= -->
 
     <footer class="site-footer">
@@ -3435,8 +3189,7 @@
 
             <p class="footer-copy">
 
-                © <span id="currentYear"></span> BY AMIRz —
-                Créé avec <span>✦</span> par Amir.
+                © <span id="currentYear"></span> BY AMIRz.
 
             </p>
 
@@ -3466,9 +3219,7 @@
             id="lightboxClose"
             aria-label="Fermer l'aperçu"
         >
-
             ×
-
         </button>
 
 
@@ -3512,11 +3263,11 @@
 
 
         /* =========================================
-           01. CONFIGURATION PERSONNALISABLE
+           01. CONFIGURATION E-MAIL
         ========================================= */
 
         /*
-            REMPLACE CETTE ADRESSE PAR TON VRAI E-MAIL.
+            REMPLACE CETTE ADRESSE PAR TON ADRESSE.
 
             Exemple :
             const EMAIL = "amir@gmail.com";
@@ -3643,7 +3394,7 @@
 
 
         /* =========================================
-           04. LIGHTBOX PHOTOS
+           04. LIGHTBOX DES IMAGES
         ========================================= */
 
         let previousFocusedElement = null;
@@ -3771,7 +3522,6 @@
             const temporaryInput = document.createElement("textarea");
 
             temporaryInput.value = text;
-
             temporaryInput.setAttribute("readonly", "");
 
             temporaryInput.style.position = "fixed";
@@ -3781,7 +3531,6 @@
             document.body.appendChild(temporaryInput);
 
             temporaryInput.select();
-
             temporaryInput.setSelectionRange(0, text.length);
 
             let copied = false;
@@ -3930,39 +3679,35 @@
 
 
         /* =========================================
-           08. GESTION DES IMAGES
+           08. IMAGES
         ========================================= */
 
         /*
-            IMAGES ZYNTH :
-
+            LOGO ZYNTH :
             logo.png
+
+            VÊTEMENTS :
             vetement1.jpg
             vetement2.jpg
             vetement3.jpg
             vetement4.jpg
 
-
             DESSINS :
-
             dessin1.jpg
             dessin2.jpg
             dessin3.jpg
             dessin4.jpg
 
+            Tous ces fichiers peuvent être placés dans le même
+            dossier que index.html.
 
-            Toutes les images possèdent leur propre événement
-            onerror directement dans le HTML.
+            Si une image manque :
+            - son emplacement affiche un joli cadre de remplacement ;
+            - l'image cassée est masquée ;
+            - la lightbox reste désactivée sur cette carte.
 
-            En l'absence d'un fichier :
-
-            1. L'image défectueuse est masquée.
-            2. Le cadre de remplacement est affiché.
-            3. La carte correspondante est désactivée pour le zoom.
-
-            Dès que tu ajoutes le fichier avec le bon nom
-            à la racine de ton dépôt GitHub, il s'affiche
-            automatiquement à la place du cadre.
+            Le logo utilise également un remplacement typographique
+            lorsque logo.png n'est pas encore disponible.
         */
 
 
