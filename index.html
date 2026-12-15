@@ -793,58 +793,91 @@
             pointer-events: none;
         }
 
+
+        /* CADRE PRINCIPAL DU LOGO ZYNTH */
+
         .zynth-visual {
             position: relative;
             z-index: 1;
 
-            display: grid;
-            min-height: 320px;
+            display: flex;
 
-            place-items: center;
+            width: 100%;
+            min-width: 0;
+            min-height: 390px;
+
+            align-items: center;
+            justify-content: center;
+
+            padding: 35px 30px 60px;
+
             overflow: hidden;
 
             border: 1px solid var(--border);
-            border-radius: 23px;
+            border-radius: 25px;
 
             background:
-                radial-gradient(circle at 50% 45%,var(--accent-glow),transparent 65%),
+                radial-gradient(
+                    circle at 50% 45%,
+                    var(--accent-glow),
+                    transparent 70%
+                ),
                 var(--background-secondary);
         }
+
+
+        /* Conteneur de l'image du logo */
 
         .zynth-logo-wrap {
             position: relative;
             z-index: 2;
 
-            display: grid;
+            display: flex;
 
-            width: 85%;
-            height: 180px;
+            width: 100%;
+            max-width: 100%;
+            height: 280px;
 
-            place-items: center;
+            min-width: 0;
+
+            align-items: center;
+            justify-content: center;
         }
+
+
+        /* IMAGE OFFICIELLE ZYNTH */
 
         .zynth-logo {
             display: block;
 
-            width: auto;
-            height: auto;
+            width: 100%;
+            height: 100%;
 
-            max-width: 90%;
-            max-height: 150px;
+            max-width: 100%;
+            max-height: 100%;
 
             object-fit: contain;
+            object-position: center center;
+
+            padding: 10px;
         }
 
         .zynth-logo[hidden] {
             display: none;
         }
 
+
+        /* LOGO DE REMPLACEMENT */
+
         .zynth-logo-fallback {
             color: var(--text);
 
-            font-size: clamp(3rem,6vw,5.3rem);
+            font-size: clamp(3rem,7vw,5.5rem);
             font-weight: 1000;
             letter-spacing: -0.105em;
+
+            text-align: center;
+            white-space: nowrap;
 
             text-shadow: 0 0 50px var(--accent-glow);
         }
@@ -853,18 +886,58 @@
             display: none;
         }
 
+
+        /* PETIT TEXTE SOUS LE LOGO */
+
         .zynth-visual-tag {
             position: absolute;
-            right: 18px;
-            bottom: 16px;
+
+            right: 20px;
+            bottom: 17px;
 
             color: var(--text-muted);
 
             font-size: 0.65rem;
             font-weight: 750;
             letter-spacing: 0.16em;
+
             text-transform: uppercase;
         }
+
+
+        /* RESPONSIVE LOGO */
+
+        @media (max-width: 700px) {
+
+            .zynth-visual {
+                min-height: 290px;
+                padding: 25px 20px 55px;
+            }
+
+            .zynth-logo-wrap {
+                height: 200px;
+            }
+
+            .zynth-logo {
+                padding: 5px;
+            }
+
+        }
+
+        @media (max-width: 380px) {
+
+            .zynth-visual {
+                min-height: 250px;
+            }
+
+            .zynth-logo-wrap {
+                height: 175px;
+            }
+
+        }
+
+
+        /* TEXTE ZYNTH */
 
         .zynth-content {
             position: relative;
@@ -1168,6 +1241,33 @@
             display: grid;
             grid-template-columns: repeat(4,minmax(0,1fr));
             gap: 18px;
+        }
+
+        .artwork-media {
+            background: var(--surface-hover);
+        }
+
+        .art-fallback {
+            background:
+                radial-gradient(circle at 50% 35%,var(--accent-glow),transparent 60%),
+                var(--surface);
+        }
+
+        .art-fallback[hidden] {
+            display: none;
+        }
+
+        .fallback-symbol {
+            width: 57px;
+            height: 57px;
+
+            border-radius: 18px;
+
+            font-size: 1.55rem;
+        }
+
+        .fallback-title {
+            font-size: 0.82rem;
         }
 
 
@@ -1615,7 +1715,7 @@
 
 
         /* =========================================
-           16. ANIMATIONS D'APPARITION
+           16. ANIMATIONS
         ========================================= */
 
         .reveal {
@@ -1793,8 +1893,9 @@
             }
 
             .zynth-visual {
-                min-height: 240px;
+                min-height: 290px;
                 order: 1;
+                padding: 25px 20px 55px;
             }
 
             .zynth-content {
@@ -1802,7 +1903,11 @@
             }
 
             .zynth-logo-wrap {
-                height: 145px;
+                height: 200px;
+            }
+
+            .zynth-logo {
+                padding: 5px;
             }
 
             .zynth-content h3 {
@@ -1898,6 +2003,15 @@
             .clothing-media,
             .artwork-media {
                 aspect-ratio: 5 / 4;
+            }
+
+            .zynth-visual {
+                min-height: 250px;
+                padding: 20px 15px 50px;
+            }
+
+            .zynth-logo-wrap {
+                height: 175px;
             }
 
             .visual-core {
@@ -2306,23 +2420,15 @@
                     <!--
                         LOGO ZYNTH
 
-                        LIGNE À MODIFIER SI BESOIN :
+                        Le fichier logo.png doit être placé
+                        dans le même dossier que index.html.
 
-                        src="logo.png"
+                        Si ton logo se trouve dans un dossier images :
+                        remplace src="logo.png" par src="images/logo.png".
 
-                        Pour ajouter ton logo, place simplement
-                        ton fichier logo.png à côté de index.html.
-
-                        Exemple :
-                        mon-site/
-                        ├── index.html
-                        └── logo.png
-
-                        Si ton logo est dans un dossier images :
-                        src="images/logo.png"
-
-                        Si le fichier n'existe pas, le texte ZYNTH
-                        s'affiche automatiquement.
+                        L'image utilise object-fit: contain :
+                        elle est entièrement visible, sans recadrage
+                        et sans déformation.
                     -->
 
 
@@ -3173,7 +3279,6 @@
 
     <!-- =========================================
          FOOTER
-         Sans mention "Fait par Amir".
     ========================================= -->
 
     <footer class="site-footer">
@@ -3679,7 +3784,7 @@
 
 
         /* =========================================
-           08. IMAGES
+           08. GESTION DES IMAGES
         ========================================= */
 
         /*
@@ -3698,16 +3803,16 @@
             dessin3.jpg
             dessin4.jpg
 
-            Tous ces fichiers peuvent être placés dans le même
-            dossier que index.html.
+            Les chemins correspondent à des fichiers placés
+            dans le même dossier que index.html.
 
             Si une image manque :
-            - son emplacement affiche un joli cadre de remplacement ;
+            - son emplacement affiche un cadre de remplacement ;
             - l'image cassée est masquée ;
             - la lightbox reste désactivée sur cette carte.
 
-            Le logo utilise également un remplacement typographique
-            lorsque logo.png n'est pas encore disponible.
+            Le logo utilise object-fit: contain afin de conserver
+            l'intégralité de l'image, sans recadrage ni déformation.
         */
 
 
