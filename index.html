@@ -825,9 +825,6 @@
                 var(--background-secondary);
         }
 
-
-        /* Conteneur de l'image du logo */
-
         .zynth-logo-wrap {
             position: relative;
             z-index: 2;
@@ -837,15 +834,11 @@
             width: 100%;
             max-width: 100%;
             height: 280px;
-
             min-width: 0;
 
             align-items: center;
             justify-content: center;
         }
-
-
-        /* IMAGE OFFICIELLE ZYNTH */
 
         .zynth-logo {
             display: block;
@@ -866,9 +859,6 @@
             display: none;
         }
 
-
-        /* LOGO DE REMPLACEMENT */
-
         .zynth-logo-fallback {
             color: var(--text);
 
@@ -886,9 +876,6 @@
             display: none;
         }
 
-
-        /* PETIT TEXTE SOUS LE LOGO */
-
         .zynth-visual-tag {
             position: absolute;
 
@@ -902,38 +889,6 @@
             letter-spacing: 0.16em;
 
             text-transform: uppercase;
-        }
-
-
-        /* RESPONSIVE LOGO */
-
-        @media (max-width: 700px) {
-
-            .zynth-visual {
-                min-height: 290px;
-                padding: 25px 20px 55px;
-            }
-
-            .zynth-logo-wrap {
-                height: 200px;
-            }
-
-            .zynth-logo {
-                padding: 5px;
-            }
-
-        }
-
-        @media (max-width: 380px) {
-
-            .zynth-visual {
-                min-height: 250px;
-            }
-
-            .zynth-logo-wrap {
-                height: 175px;
-            }
-
         }
 
 
@@ -1241,33 +1196,6 @@
             display: grid;
             grid-template-columns: repeat(4,minmax(0,1fr));
             gap: 18px;
-        }
-
-        .artwork-media {
-            background: var(--surface-hover);
-        }
-
-        .art-fallback {
-            background:
-                radial-gradient(circle at 50% 35%,var(--accent-glow),transparent 60%),
-                var(--surface);
-        }
-
-        .art-fallback[hidden] {
-            display: none;
-        }
-
-        .fallback-symbol {
-            width: 57px;
-            height: 57px;
-
-            border-radius: 18px;
-
-            font-size: 1.55rem;
-        }
-
-        .fallback-title {
-            font-size: 0.82rem;
         }
 
 
@@ -3232,7 +3160,7 @@
 
 
                         <span class="contact-email" id="contactEmail">
-                            ton-email@exemple.com
+                            amirziad.id@gmail.com
                         </span>
 
                     </div>
@@ -3371,14 +3299,9 @@
            01. CONFIGURATION E-MAIL
         ========================================= */
 
-        /*
-            REMPLACE CETTE ADRESSE PAR TON ADRESSE.
+        /* Ton adresse e-mail personnelle */
 
-            Exemple :
-            const EMAIL = "amir@gmail.com";
-        */
-
-        const EMAIL = "ton-email@exemple.com";
+        const EMAIL = "amirziad.id@gmail.com";
 
 
         /* =========================================
@@ -3473,7 +3396,7 @@
 
             } catch (error) {
 
-                // Le site fonctionne même sans stockage local.
+                /* Le site fonctionne même sans stockage local. */
 
             }
 
@@ -3659,19 +3582,6 @@
 
         async function copyEmail() {
 
-            if (
-                !EMAIL ||
-                EMAIL === "amirziad.id@gmail.com"
-            ) {
-
-                showToast(
-                    "Pense à configurer ton adresse e-mail dans le code."
-                );
-
-                return;
-
-            }
-
             try {
 
                 if (
@@ -3719,6 +3629,8 @@
 
 
         copyEmailButton.addEventListener("click", copyEmail);
+
+        /* Afficher automatiquement la bonne adresse */
 
         contactEmail.textContent = EMAIL;
 
@@ -3803,8 +3715,8 @@
             dessin3.jpg
             dessin4.jpg
 
-            Les chemins correspondent à des fichiers placés
-            dans le même dossier que index.html.
+            Tous ces fichiers peuvent être placés dans le même
+            dossier que index.html.
 
             Si une image manque :
             - son emplacement affiche un cadre de remplacement ;
