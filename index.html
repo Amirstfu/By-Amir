@@ -2,1756 +2,1205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#07070c">
-<title>BY AMIRz — Creative Universe</title>
-<meta name="description" content="The creative universe of Amir. Design, fashion, ideas and independent game development.">
-
-<style>
-/* =========================
-   GLOBAL SETTINGS
-========================= */
-
-:root {
-    --bg: #07070c;
-    --surface: #11111a;
-    --surface2: #171723;
-    --text: #f5f5fa;
-    --muted: #9292a5;
-    --accent: #3b82f6;
-    --accent2: #8b5cf6;
-    --border: rgba(255,255,255,.09);
-    --gradient: linear-gradient(120deg,#3b82f6,#8b5cf6);
-    --shadow: 0 20px 70px rgba(0,0,0,.25);
-}
-
-body.light {
-    --bg: #fff9fb;
-    --surface: #ffffff;
-    --surface2: #fff0f4;
-    --text: #24202a;
-    --muted: #827681;
-    --accent: #ffb7c5;
-    --accent2: #f472b6;
-    --border: rgba(150,90,120,.15);
-    --gradient: linear-gradient(120deg,#ffb7c5,#f472b6);
-    --shadow: 0 20px 70px rgba(180,100,130,.10);
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: Arial, Helvetica, sans-serif;
-    transition: background .4s,color .4s;
-    overflow-x: hidden;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-button {
-    font-family: inherit;
-    cursor: pointer;
-}
-
-img {
-    max-width: 100%;
-    display: block;
-}
-
-.container {
-    width: min(1150px,90%);
-    margin: auto;
-}
-
-section {
-    padding: 110px 0;
-}
-
-.section-label {
-    color: var(--accent2);
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    margin-bottom: 18px;
-}
-
-.section-title {
-    font-size: clamp(35px,6vw,65px);
-    font-weight: 900;
-    letter-spacing: -3px;
-    margin-bottom: 20px;
-}
-
-.section-description {
-    color: var(--muted);
-    max-width: 650px;
-    line-height: 1.8;
-    font-size: 16px;
-}
-
-.gradient-text {
-    background: var(--gradient);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-}
-
-/* =========================
-   NAVIGATION
-========================= */
-
-header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 1000;
-    backdrop-filter: blur(20px);
-    background: color-mix(in srgb,var(--bg) 80%,transparent);
-    border-bottom: 1px solid var(--border);
-}
-
-.navbar {
-    height: 75px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.nav-logo {
-    font-size: 23px;
-    font-weight: 950;
-    letter-spacing: -1px;
-}
-
-.nav-logo span {
-    color: var(--accent2);
-}
-
-.nav-right {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-}
-
-.nav-links a {
-    color: var(--muted);
-    font-size: 13px;
-    transition: .3s;
-}
-
-.nav-links a:hover {
-    color: var(--accent2);
-}
-
-.theme-toggle {
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    border-radius: 50px;
-    padding: 10px 15px;
-    font-size: 17px;
-}
-
-.menu-toggle {
-    display: none;
-    color: var(--text);
-    border: 1px solid var(--border);
-    background: var(--surface);
-    border-radius: 8px;
-    padding: 9px 12px;
-    font-size: 20px;
-}
-
-/* =========================
-   HERO
-========================= */
-
-.hero {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    position: relative;
-    overflow: hidden;
-    padding-top: 100px;
-}
-
-.hero::before {
-    content: "";
-    position: absolute;
-    width: 550px;
-    height: 550px;
-    background: var(--accent2);
-    opacity: .13;
-    filter: blur(150px);
-    border-radius: 50%;
-    right: -100px;
-    top: 10%;
-    pointer-events: none;
-}
-
-.hero-content {
-    position: relative;
-    z-index: 1;
-}
-
-.hero-tag {
-    display: inline-block;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--muted);
-    padding: 10px 17px;
-    border-radius: 50px;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin-bottom: 30px;
-}
-
-.hero h1 {
-    font-size: clamp(65px,12vw,145px);
-    line-height: .95;
-    font-weight: 1000;
-    letter-spacing: -8px;
-    margin-bottom: 30px;
-}
-
-.hero h1 span {
-    display: block;
-}
-
-.hero-description {
-    max-width: 600px;
-    color: var(--muted);
-    font-size: 17px;
-    line-height: 1.9;
-}
-
-.hero-buttons {
-    display: flex;
-    gap: 15px;
-    margin-top: 35px;
-    flex-wrap: wrap;
-}
-
-.btn {
-    padding: 15px 25px;
-    border-radius: 8px;
-    font-weight: 700;
-    font-size: 13px;
-    transition: .3s;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.btn-primary {
-    background: var(--gradient);
-    color: white;
-    border: none;
-}
-
-.btn-secondary {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    color: var(--text);
-}
-
-.btn:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow);
-}
-
-.scroll-indicator {
-    position: absolute;
-    bottom: 35px;
-    left: 0;
-    color: var(--muted);
-    font-size: 11px;
-    letter-spacing: 3px;
-}
-
-/* =========================
-   ABOUT
-========================= */
-
-.about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 70px;
-    align-items: center;
-    margin-top: 50px;
-}
-
-.about-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 40px;
-    box-shadow: var(--shadow);
-}
-
-.about-card h3 {
-    font-size: 26px;
-    margin-bottom: 20px;
-}
-
-.about-card p {
-    color: var(--muted);
-    line-height: 1.9;
-    margin-bottom: 15px;
-}
-
-.interest-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 25px;
-}
-
-.interest {
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    padding: 10px 14px;
-    border-radius: 50px;
-    font-size: 12px;
-}
-
-/* =========================
-   CREATIONS / ZYNTH
-========================= */
-
-.creation-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-    gap: 30px;
-    margin-bottom: 55px;
-}
-
-.zynth-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 24px;
-    overflow: hidden;
-    box-shadow: var(--shadow);
-}
-
-.zynth-header {
-    padding: 65px 40px;
-    text-align: center;
-    background:
-        radial-gradient(ellipse at 50% 100%,rgba(139,92,246,.18),transparent 65%),
-        var(--surface);
-}
-
-body.light .zynth-header {
-    background:
-        radial-gradient(ellipse at 50% 100%,rgba(244,114,182,.15),transparent 65%),
-        var(--surface);
-}
-
-.zynth-logo {
-    height: 180px;
-    max-width: 100%;
-    width: 100%;
-    object-fit: contain;
-    margin: auto;
-}
-
-.zynth-fallback {
-    font-size: clamp(65px,12vw,110px);
-    font-weight: 1000;
-    letter-spacing: -7px;
-    background: var(--gradient);
-    background-clip: text;
-    -webkit-background-clip: text;
-    color: transparent;
-}
-
-.zynth-info {
-    padding: 35px 40px;
-    border-top: 1px solid var(--border);
-}
-
-.zynth-info h3 {
-    font-size: 27px;
-    margin-bottom: 15px;
-}
-
-.zynth-info p {
-    color: var(--muted);
-    line-height: 1.8;
-    max-width: 750px;
-}
-
-.zynth-gallery {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 15px;
-    padding: 0 35px 35px;
-}
-
-.image-card {
-    position: relative;
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    overflow: hidden;
-    aspect-ratio: 4/5;
-}
-
-.image-card img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .5s;
-    cursor: zoom-in;
-}
-
-.image-card:hover img {
-    transform: scale(1.06);
-}
-
-.image-placeholder {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    color: var(--muted);
-    text-align: center;
-    padding: 15px;
-}
-
-.image-placeholder span:first-child {
-    font-size: 35px;
-    opacity: .5;
-}
-
-.image-placeholder strong {
-    color: var(--text);
-    font-size: 13px;
-}
-
-/* =========================
-   DRAWINGS
-========================= */
-
-.art-grid {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 18px;
-    margin-top: 45px;
-}
-
-.art-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    overflow: hidden;
-}
-
-.art-card .image-card {
-    border: none;
-    border-radius: 0;
-}
-
-.art-caption {
-    padding: 17px;
-    font-size: 13px;
-    font-weight: 700;
-}
-
-/* =========================
-   VIDEO GAMES / ECLIPSE
-========================= */
-
-.game-intro {
-    margin-bottom: 45px;
-}
-
-.eclipse-card {
-    border: 1px solid var(--border);
-    background: var(--surface);
-    border-radius: 24px;
-    overflow: hidden;
-    box-shadow: var(--shadow);
-}
-
-.eclipse-banner {
-    min-height: 360px;
-    display: flex;
-    align-items: center;
-    padding: 55px;
-    background:
-        linear-gradient(90deg,rgba(7,7,12,.95),rgba(7,7,12,.3)),
-        url('eclipse-cover.jpg') center/cover,
-        #121326;
-    position: relative;
-}
-
-.eclipse-banner h3 {
-    font-size: clamp(45px,8vw,85px);
-    letter-spacing: -5px;
-    font-weight: 1000;
-    color: white;
-}
-
-.eclipse-banner p {
-    color: #b7b7c7;
-    letter-spacing: 4px;
-    font-size: 11px;
-    margin-top: 12px;
-    text-transform: uppercase;
-}
-
-.eclipse-content {
-    padding: 45px;
-}
-
-.eclipse-content > p {
-    color: var(--muted);
-    line-height: 1.9;
-    max-width: 850px;
-}
-
-.game-tags {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin: 25px 0 45px;
-}
-
-.game-tag {
-    padding: 9px 13px;
-    border-radius: 50px;
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    font-size: 11px;
-    color: var(--muted);
-}
-
-.game-subtitle {
-    font-size: 25px;
-    margin: 40px 0 20px;
-}
-
-.game-gallery {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 15px;
-    margin-top: 25px;
-}
-
-.game-gallery .image-card {
-    aspect-ratio: 16/10;
-}
-
-.game-gallery .wide {
-    grid-column: span 2;
-}
-
-.game-features {
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 15px;
-    margin-top: 25px;
-}
-
-.feature {
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    padding: 25px;
-    border-radius: 14px;
-}
-
-.feature h4 {
-    margin-bottom: 10px;
-    font-size: 16px;
-}
-
-.feature p {
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.8;
-}
-
-.abilities {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 12px;
-    margin-top: 25px;
-}
-
-.ability {
-    border: 1px solid var(--border);
-    background: var(--surface2);
-    padding: 22px 15px;
-    border-radius: 14px;
-}
-
-.ability .number {
-    font-size: 12px;
-    color: var(--accent2);
-    font-weight: 800;
-    letter-spacing: 2px;
-}
-
-.ability h4 {
-    font-size: 17px;
-    margin: 12px 0;
-}
-
-.ability p {
-    font-size: 12px;
-    color: var(--muted);
-    line-height: 1.7;
-}
-
-.status-list {
-    list-style: none;
-    margin-top: 20px;
-}
-
-.status-list li {
-    padding: 13px 0;
-    border-bottom: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 14px;
-}
-
-.status-list li::before {
-    content: "✦";
-    color: var(--accent2);
-    margin-right: 12px;
-}
-
-/* =========================
-   CONTACT
-========================= */
-
-.contact-box {
-    text-align: center;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 24px;
-    padding: 75px 30px;
-    box-shadow: var(--shadow);
-}
-
-.contact-box h2 {
-    font-size: clamp(40px,7vw,75px);
-    letter-spacing: -4px;
-    margin-bottom: 20px;
-}
-
-.contact-box p {
-    color: var(--muted);
-    line-height: 1.8;
-    margin-bottom: 30px;
-}
-
-.email-button {
-    background: var(--gradient);
-    color: white;
-    border: none;
-    padding: 17px 27px;
-    border-radius: 9px;
-    font-size: 14px;
-    font-weight: 800;
-}
-
-#copy-message {
-    color: var(--accent2);
-    margin-top: 15px;
-    min-height: 20px;
-    font-size: 13px;
-}
-
-/* =========================
-   FOOTER
-========================= */
-
-footer {
-    padding: 35px 0;
-    border-top: 1px solid var(--border);
-    text-align: center;
-    color: var(--muted);
-    font-size: 12px;
-}
-
-footer strong {
-    color: var(--text);
-}
-
-/* =========================
-   LIGHTBOX
-========================= */
-
-.lightbox {
-    display: none;
-    position: fixed;
-    inset: 0;
-    z-index: 2000;
-    background: rgba(0,0,0,.94);
-    align-items: center;
-    justify-content: center;
-    padding: 30px;
-}
-
-.lightbox.active {
-    display: flex;
-}
-
-.lightbox img {
-    max-width: 90%;
-    max-height: 85vh;
-    object-fit: contain;
-    border-radius: 8px;
-}
-
-.lightbox-close {
-    position: absolute;
-    top: 25px;
-    right: 35px;
-    color: white;
-    background: none;
-    border: none;
-    font-size: 40px;
-}
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media(max-width:850px) {
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        background: var(--surface);
-        padding: 25px;
-        flex-direction: column;
-        border-bottom: 1px solid var(--border);
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080811">
+  <title>BY AMIRz — Creative Portfolio</title>
+
+  <style>
+    :root {
+      --bg: #080811;
+      --surface: #11111d;
+      --surface-2: #191927;
+      --text: #f5f4ff;
+      --muted: #a4a2b7;
+      --accent: #9b83ff;
+      --accent-2: #5b9dff;
+      --border: rgba(255,255,255,.1);
+      --shadow: 0 20px 70px rgba(0,0,0,.25);
     }
 
-    .nav-links.active {
-        display: flex;
+    body.light {
+      --bg: #fff9fc;
+      --surface: #ffffff;
+      --surface-2: #fff0f6;
+      --text: #211a27;
+      --muted: #766b79;
+      --accent: #e77eae;
+      --accent-2: #a58bfa;
+      --border: rgba(60,30,60,.12);
+      --shadow: 0 20px 70px rgba(130,70,100,.10);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      transition: background .3s, color .3s;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    .section {
+      padding: 105px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 42px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.1;
+      letter-spacing: -1.5px;
+    }
+
+    .section-description {
+      color: var(--muted);
+      max-width: 620px;
+      margin-top: 14px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(110deg, var(--accent), var(--accent-2));
+      color: transparent;
+      background-clip: text;
+      -webkit-background-clip: text;
+    }
+
+    /* NAVIGATION */
+
+    header {
+      position: fixed;
+      z-index: 100;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 1.45rem;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: .88rem;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .theme-toggle,
+    .menu-toggle {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: .82rem;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .theme-toggle:hover,
+    .menu-toggle:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
     }
 
     .menu-toggle {
-        display: block;
+      display: none;
     }
 
-    .nav-right {
-        gap: 10px;
+    /* HERO */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 130px 0 90px;
     }
 
-    .about-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(100px);
+      opacity: .2;
+      pointer-events: none;
     }
 
-    .art-grid {
-        grid-template-columns: repeat(2,1fr);
+    .hero::before {
+      width: 420px;
+      height: 420px;
+      background: var(--accent);
+      top: 10%;
+      right: -120px;
     }
 
-    .abilities {
-        grid-template-columns: repeat(2,1fr);
+    .hero::after {
+      width: 320px;
+      height: 320px;
+      background: var(--accent-2);
+      bottom: -100px;
+      left: -100px;
     }
 
-    .creation-heading {
-        flex-direction: column;
-        align-items: flex-start;
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 850px;
     }
-}
 
-@media(max-width:550px) {
-    section {
-        padding: 80px 0;
+    .hero-label {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 30px;
+      padding: 8px 15px;
+      color: var(--muted);
+      font-size: .8rem;
+      margin-bottom: 28px;
     }
 
     .hero h1 {
-        letter-spacing: -5px;
+      font-size: clamp(4rem, 13vw, 9rem);
+      letter-spacing: -8px;
+      line-height: .9;
+      font-weight: 950;
     }
 
-    .zynth-gallery {
-        grid-template-columns: 1fr 1fr;
-        padding: 0 15px 20px;
+    .hero h1 span {
+      color: var(--accent);
     }
 
-    .zynth-header {
-        padding: 45px 15px;
+    .hero-subtitle {
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.3rem);
+      max-width: 570px;
+      margin: 28px 0 34px;
     }
 
-    .zynth-info {
-        padding: 25px;
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
     }
 
-    .eclipse-banner {
-        padding: 30px;
-        min-height: 260px;
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 30px;
+      padding: 13px 22px;
+      font-weight: 800;
+      font-size: .9rem;
+      transition: transform .2s, opacity .2s;
+      cursor: pointer;
+      border: 1px solid var(--border);
     }
 
-    .eclipse-content {
-        padding: 22px;
+    .button:hover {
+      transform: translateY(-3px);
     }
 
-    .game-gallery {
-        grid-template-columns: 1fr 1fr;
+    .button-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: transparent;
     }
 
-    .game-gallery .wide {
-        grid-column: span 2;
+    .button-secondary {
+      background: var(--surface);
+      color: var(--text);
     }
 
-    .game-features {
-        grid-template-columns: 1fr;
+    /* ABOUT */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 55px;
+      align-items: center;
     }
 
-    .abilities {
-        grid-template-columns: 1fr 1fr;
+    .about-text p {
+      color: var(--muted);
+      margin-top: 18px;
+      font-size: 1.04rem;
     }
+
+    .about-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 35px;
+      border-radius: 25px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-panel h3 {
+      font-size: 1.25rem;
+      margin-bottom: 18px;
+    }
+
+    .interest-list {
+      list-style: none;
+      display: grid;
+      gap: 13px;
+    }
+
+    .interest-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--muted);
+    }
+
+    .interest-list li span {
+      color: var(--accent);
+      font-weight: 900;
+    }
+
+    /* CREATIONS / ZYNTH */
+
+    .zynth-section {
+      background: var(--surface);
+    }
+
+    .zynth-intro {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 35px;
+      align-items: center;
+      margin-bottom: 45px;
+    }
+
+    .zynth-logo-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .zynth-logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .zynth-fallback {
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      font-weight: 950;
+      letter-spacing: -5px;
+      color: var(--text);
+    }
+
+    .zynth-copy p {
+      color: var(--muted);
+      margin-top: 15px;
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .image-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      min-height: 220px;
+    }
+
+    .image-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      transition: transform .4s;
+      cursor: pointer;
+    }
+
+    .image-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .image-caption {
+      padding: 14px 16px;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    /* ARTWORK */
 
     .art-grid {
-        gap: 10px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
     }
 
-    .about-card {
+    .art-grid .image-card img {
+      height: 240px;
+    }
+
+    /* PROJECT ECLIPSE */
+
+    .eclipse-section {
+      background:
+        radial-gradient(ellipse at 85% 15%, rgba(116,83,255,.15), transparent 40%),
+        var(--bg);
+    }
+
+    .eclipse-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 25px;
+      margin-bottom: 35px;
+    }
+
+    .status-label {
+      display: inline-block;
+      padding: 8px 13px;
+      border: 1px solid rgba(155,131,255,.4);
+      border-radius: 30px;
+      color: var(--accent);
+      font-size: .78rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .eclipse-intro {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 25px;
+      padding: clamp(24px, 5vw, 45px);
+      margin-bottom: 25px;
+    }
+
+    .eclipse-intro p {
+      color: var(--muted);
+      margin-top: 16px;
+    }
+
+    .looking-for {
+      margin-top: 28px;
+      padding: 20px 22px;
+      border-left: 3px solid var(--accent);
+      background: var(--surface-2);
+      border-radius: 0 14px 14px 0;
+    }
+
+    .looking-for strong {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--text);
+    }
+
+    .looking-for p {
+      margin: 0;
+      font-size: .94rem;
+    }
+
+    .no-gameplay {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: .88rem;
+      font-style: italic;
+    }
+
+    .eclipse-subtitle {
+      font-size: 1.5rem;
+      margin: 55px 0 22px;
+    }
+
+    .ability-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 17px;
+    }
+
+    .ability-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 25px;
+      transition: transform .2s, border-color .2s;
+    }
+
+    .ability-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .ability-number {
+      color: var(--accent);
+      font-size: .8rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .ability-card h4 {
+      font-size: 1.3rem;
+      margin: 8px 0;
+    }
+
+    .ability-card p {
+      color: var(--muted);
+      font-size: .93rem;
+    }
+
+    .technical-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      list-style: none;
+    }
+
+    .technical-list li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .technical-list li::before {
+      content: "✦";
+      color: var(--accent);
+      margin-right: 9px;
+    }
+
+    .development-status {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 25px;
+    }
+
+    .development-status p {
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* CONTACT */
+
+    .contact-card {
+      text-align: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: clamp(30px, 7vw, 65px);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      margin: 16px auto 25px;
+      max-width: 550px;
+    }
+
+    .email-copy {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 18px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      border-radius: 30px;
+      color: var(--text);
+      cursor: pointer;
+      word-break: break-word;
+    }
+
+    .email-copy:hover {
+      border-color: var(--accent);
+    }
+
+    .copy-feedback {
+      min-height: 25px;
+      color: var(--accent);
+      font-size: .85rem;
+      margin-top: 12px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: .83rem;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    /* LIGHTBOX */
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      z-index: 200;
+      inset: 0;
+      background: rgba(0,0,0,.92);
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 95%;
+      max-height: 90vh;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 25px;
+      color: white;
+      background: transparent;
+      border: 0;
+      font-size: 2.5rem;
+      cursor: pointer;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 850px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        padding: 25px 5%;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+      }
+
+      .about-grid,
+      .zynth-intro {
+        grid-template-columns: 1fr;
+      }
+
+      .art-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .image-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .section {
+        padding: 75px 0;
+      }
+
+      .hero h1 {
+        letter-spacing: -4px;
+      }
+
+      .image-grid,
+      .art-grid,
+      .ability-grid,
+      .technical-list {
+        grid-template-columns: 1fr;
+      }
+
+      .eclipse-heading {
+        flex-direction: column;
+      }
+
+      .theme-toggle {
+        padding: 9px 11px;
+        font-size: .75rem;
+      }
+
+      .about-panel {
         padding: 25px;
+      }
     }
-
-    .contact-box {
-        padding: 50px 20px;
-    }
-}
-</style>
+  </style>
 </head>
 
 <body>
 
-<!-- =========================
-     NAVIGATION
-========================= -->
-
-<header>
+  <!-- NAVIGATION -->
+  <header>
     <div class="container navbar">
+      <a href="#home" class="brand">BY <span>AMIRz</span></a>
 
-        <a href="#home" class="nav-logo">
-            BY <span>AMIRz</span>
-        </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#creations">Creations</a></li>
+        <li><a href="#artwork">Artwork</a></li>
+        <li><a href="#games">Video Games</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
-        <div class="nav-right">
-
-            <nav class="nav-links" id="navLinks">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#creations">Creations</a>
-                <a href="#art">Artwork</a>
-                <a href="#games">Video Games</a>
-                <a href="#contact">Contact</a>
-            </nav>
-
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                ☀️
-            </button>
-
-            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
-                ☰
-            </button>
-
-        </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button">
+          ☀ Clear Mode
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">
+          ☰
+        </button>
+      </div>
     </div>
-</header>
+  </header>
 
+  <!-- HOME -->
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-label">Creative portfolio · Design · Ideas</div>
 
-<!-- =========================
-     HERO
-========================= -->
+          <h1>BY <span>AMIRz.</span></h1>
 
-<section class="hero" id="home">
-    <div class="container hero-content">
+          <p class="hero-subtitle">
+            A place where creativity, personal projects, visual ideas and
+            imagination come together.
+          </p>
 
-        <div class="hero-tag">
-            INDEPENDENT CREATIVE UNIVERSE
+          <div class="button-row">
+            <a href="#creations" class="button button-primary">Explore my creations</a>
+            <a href="#about" class="button button-secondary">Discover more</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <div class="eyebrow">A little introduction</div>
+          <h2>About <span class="gradient-text">me.</span></h2>
+
+          <p>
+            I'm Amir, a young creative person interested in drawing,
+            fashion, visual design, storytelling and video game ideas.
+          </p>
+
+          <p>
+            I enjoy imagining new concepts, exploring different styles
+            and turning ideas into projects. This website is a space
+            where I can share what I create and what I'm working on.
+          </p>
         </div>
 
-        <h1>
-            BY <span class="gradient-text">AMIRz.</span>
-        </h1>
+        <div class="about-panel">
+          <h3>Things I enjoy</h3>
+          <ul class="interest-list">
+            <li><span>✦</span> Drawing and illustration</li>
+            <li><span>✦</span> Fashion and clothing design</li>
+            <li><span>✦</span> Video game concepts</li>
+            <li><span>✦</span> Worldbuilding and storytelling</li>
+            <li><span>✦</span> Creative experimentation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-        <p class="hero-description">
-            A young creative mind with a passion for design, fashion,
-            technology and storytelling. Always sketching, imagining
-            new concepts, building ideas and exploring new possibilities.
-            This is where my universe comes together.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="#creations" class="btn btn-primary">
-                Explore my creations ↗
-            </a>
-
-            <a href="#about" class="btn btn-secondary">
-                Discover my world
-            </a>
+    <!-- CREATIONS / ZYNTH -->
+    <section class="section zynth-section" id="creations">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">My creative projects</div>
+          <h2>Creations & <span class="gradient-text">ZYNTH.</span></h2>
+          <p class="section-description">
+            A look at my creative work and my clothing brand concept.
+          </p>
         </div>
 
-    </div>
-
-    <div class="container scroll-indicator">
-        SCROLL TO EXPLORE ↓
-    </div>
-</section>
-
-
-<!-- =========================
-     ABOUT
-========================= -->
-
-<section id="about">
-    <div class="container">
-
-        <div class="section-label">01 / ABOUT ME</div>
-
-        <h2 class="section-title">
-            The mind behind <span class="gradient-text">the ideas.</span>
-        </h2>
-
-        <div class="about-grid">
-
-            <div>
-                <p class="section-description">
-                    I'm Amir, a high school student, dreamer and creative
-                    thinker. I love turning random ideas into concepts
-                    and giving life to things that previously existed
-                    only in my imagination.
-                    <br><br>
-                    Whether it's drawing in my notebooks, imagining
-                    clothing collections, designing fictional worlds
-                    or exploring game development, I'm constantly
-                    looking for something new to create.
-                    <br><br>
-                    I don't have everything figured out yet, and that's
-                    part of the journey. I'm here to experiment,
-                    learn, improve and build things that reflect
-                    who I am.
-                </p>
-
-                <div class="interest-list">
-                    <span class="interest">Creative Direction</span>
-                    <span class="interest">Fashion</span>
-                    <span class="interest">Drawing</span>
-                    <span class="interest">Video Games</span>
-                    <span class="interest">Technology</span>
-                    <span class="interest">Storytelling</span>
-                </div>
+        <div class="zynth-intro">
+          <div class="zynth-logo-frame">
+            <!-- Put your ZYNTH logo file next to index.html and name it logo.png -->
+            <img
+              src="logo.png"
+              alt="ZYNTH brand logo"
+              onerror="this.style.display='none'; document.getElementById('zynthFallback').style.display='block';"
+            >
+            <div class="zynth-fallback" id="zynthFallback" style="display:none;">
+              ZYNTH
             </div>
+          </div>
 
-            <div class="about-card">
-                <h3>A world of ideas.</h3>
-
-                <p>
-                    I believe creativity has no single direction.
-                    A drawing can become a design, a design can become
-                    a brand, and an idea can eventually become
-                    an entire world.
-                </p>
-
-                <p>
-                    This website is my personal space to collect
-                    everything I create, everything I'm working on
-                    and everything I hope to build in the future.
-                </p>
-
-                <p class="gradient-text">
-                    Think it. Imagine it. Create it.
-                </p>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-<!-- =========================
-     CREATIONS / ZYNTH
-========================= -->
-
-<section id="creations">
-    <div class="container">
-
-        <div class="creation-heading">
-            <div>
-                <div class="section-label">02 / MY CREATIONS</div>
-
-                <h2 class="section-title">
-                    Made from <span class="gradient-text">imagination.</span>
-                </h2>
-
-                <p class="section-description">
-                    Ideas, concepts and personal projects.
-                    One of the biggest parts of my creative universe
-                    is my clothing brand.
-                </p>
-            </div>
+          <div class="zynth-copy">
+            <div class="eyebrow">Clothing brand concept</div>
+            <h2><span class="gradient-text">ZYNTH</span></h2>
+            <p>
+              ZYNTH is my clothing brand concept. It is a creative space
+              where I can explore fashion, clothing ideas, visual identity
+              and different styles.
+            </p>
+            <p>
+              This section will evolve as I create more designs and develop
+              the identity of the brand.
+            </p>
+          </div>
         </div>
 
-        <div class="zynth-card">
-
-            <div class="zynth-header">
-
-                <!-- Replace logo.png with your actual logo.
-                     The fallback appears automatically if missing. -->
-
-                <div id="zynthLogoFallback" class="zynth-fallback">
-                    ZYNTH
-                </div>
-
-                <img
-                    src="logo.png"
-                    alt="ZYNTH clothing brand logo"
-                    class="zynth-logo"
-                    id="zynthLogo"
-                    style="display:none"
-                    onload="this.style.display='block';document.getElementById('zynthLogoFallback').style.display='none';"
-                    onerror="this.style.display='none';document.getElementById('zynthLogoFallback').style.display='block';"
-                >
-
-            </div>
-
-            <div class="zynth-info">
-
-                <div class="section-label">INDEPENDENT FASHION BRAND</div>
-
-                <h3>
-                    ZYNTH — More than just clothing.
-                </h3>
-
-                <p>
-                    ZYNTH is my own clothing brand, born from my
-                    imagination and my passion for design.
-                    What started with drawings and ideas on paper
-                    is slowly becoming a real visual identity.
-                    <br><br>
-                    My goal is to create a distinctive brand with
-                    its own aesthetic, identity and personality.
-                    Every concept, graphic and clothing design
-                    is part of the vision I'm building.
-                </p>
-
-            </div>
-
-            <div class="zynth-gallery">
-
-                <div class="image-card">
-                    <img src="zynth1.jpg" alt="ZYNTH clothing design 1"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✦</span>
-                        <strong>ZYNTH DESIGN 01</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-
-                <div class="image-card">
-                    <img src="zynth2.jpg" alt="ZYNTH clothing design 2"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✦</span>
-                        <strong>ZYNTH DESIGN 02</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-
-                <div class="image-card">
-                    <img src="zynth3.jpg" alt="ZYNTH clothing design 3"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✦</span>
-                        <strong>ZYNTH DESIGN 03</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-
-                <div class="image-card">
-                    <img src="zynth4.jpg" alt="ZYNTH clothing design 4"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✦</span>
-                        <strong>ZYNTH DESIGN 04</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-
-                <div class="image-card">
-                    <img src="zynth5.jpg" alt="ZYNTH clothing design 5"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✦</span>
-                        <strong>ZYNTH DESIGN 05</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-
-                <div class="image-card">
-                    <img src="zynth6.jpg" alt="ZYNTH clothing design 6"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✦</span>
-                        <strong>ZYNTH DESIGN 06</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-
-            </div>
+        <div class="image-grid">
+          <div class="image-card">
+            <img src="zynth1.jpg" alt="ZYNTH clothing design 1" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">ZYNTH — Design 01</div>
+          </div>
+          <div class="image-card">
+            <img src="zynth2.jpg" alt="ZYNTH clothing design 2" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">ZYNTH — Design 02</div>
+          </div>
+          <div class="image-card">
+            <img src="zynth3.jpg" alt="ZYNTH clothing design 3" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">ZYNTH — Design 03</div>
+          </div>
+          <div class="image-card">
+            <img src="zynth4.jpg" alt="ZYNTH clothing design 4" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">ZYNTH — Design 04</div>
+          </div>
+          <div class="image-card">
+            <img src="zynth5.jpg" alt="ZYNTH clothing design 5" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">ZYNTH — Design 05</div>
+          </div>
+          <div class="image-card">
+            <img src="zynth6.jpg" alt="ZYNTH clothing design 6" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">ZYNTH — Design 06</div>
+          </div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-
-<!-- =========================
-     ARTWORK
-========================= -->
-
-<section id="art">
-    <div class="container">
-
-        <div class="section-label">03 / ART & SKETCHES</div>
-
-        <h2 class="section-title">
-            From paper to <span class="gradient-text">reality.</span>
-        </h2>
-
-        <p class="section-description">
-            A collection of drawings, sketches and visual ideas.
-            Every creation starts somewhere.
-        </p>
+    <!-- ARTWORK -->
+    <section class="section" id="artwork">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Visual experiments</div>
+          <h2>My <span class="gradient-text">Artwork.</span></h2>
+          <p class="section-description">
+            Drawings, illustrations and other visual creations.
+          </p>
+        </div>
 
         <div class="art-grid">
-
-            <div class="art-card">
-                <div class="image-card">
-                    <img src="dessin1.jpg" alt="Personal artwork 1"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✎</span>
-                        <strong>SKETCH #01</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-                <div class="art-caption">Sketch / 01</div>
-            </div>
-
-            <div class="art-card">
-                <div class="image-card">
-                    <img src="dessin2.jpg" alt="Personal artwork 2"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✎</span>
-                        <strong>SKETCH #02</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-                <div class="art-caption">Sketch / 02</div>
-            </div>
-
-            <div class="art-card">
-                <div class="image-card">
-                    <img src="dessin3.jpg" alt="Personal artwork 3"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✎</span>
-                        <strong>SKETCH #03</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-                <div class="art-caption">Sketch / 03</div>
-            </div>
-
-            <div class="art-card">
-                <div class="image-card">
-                    <img src="dessin4.jpg" alt="Personal artwork 4"
-                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                    <div class="image-placeholder" style="display:none">
-                        <span>✎</span>
-                        <strong>SKETCH #04</strong>
-                        <small>Coming soon</small>
-                    </div>
-                </div>
-                <div class="art-caption">Sketch / 04</div>
-            </div>
-
+          <div class="image-card">
+            <img src="dessin1.jpg" alt="Artwork 1" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">Artwork 01</div>
+          </div>
+          <div class="image-card">
+            <img src="dessin2.jpg" alt="Artwork 2" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">Artwork 02</div>
+          </div>
+          <div class="image-card">
+            <img src="dessin3.jpg" alt="Artwork 3" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">Artwork 03</div>
+          </div>
+          <div class="image-card">
+            <img src="dessin4.jpg" alt="Artwork 4" onclick="openLightbox(this)" onerror="this.parentElement.style.display='none'">
+            <div class="image-caption">Artwork 04</div>
+          </div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-
-<!-- =========================
-     VIDEO GAMES
-========================= -->
-
-<section id="games">
-    <div class="container">
-
-        <div class="section-label">04 / GAME DEVELOPMENT</div>
-
-        <h2 class="section-title">
-            Worlds beyond <span class="gradient-text">reality.</span>
-        </h2>
-
-        <div class="game-intro">
+    <!-- PROJECT ECLIPSE -->
+    <section class="section eclipse-section" id="games">
+      <div class="container">
+        <div class="eclipse-heading">
+          <div>
+            <div class="eyebrow">Independent game project</div>
+            <h2>PROJECT <span class="gradient-text">ECLIPSE.</span></h2>
             <p class="section-description">
-                I've always had a lot of ideas for video games.
-                I love imagining characters, abilities, environments,
-                stories and entire worlds.
-                PROJECT ECLIPSE is one of the biggest concepts
-                I've started developing.
+              An ambitious open-world 3D game concept.
             </p>
+          </div>
+          <div class="status-label">In development</div>
         </div>
 
-        <div class="eclipse-card">
-
-            <div class="eclipse-banner">
-                <div>
-                    <div class="section-label">INDEPENDENT GAME PROJECT</div>
-                    <h3>PROJECT<br>ECLIPSE</h3>
-                    <p>AN OPEN-WORLD EXPERIENCE</p>
-                </div>
-            </div>
-
-            <div class="eclipse-content">
-
-                <div class="game-tags">
-                    <span class="game-tag">OPEN-WORLD 3D</span>
-                    <span class="game-tag">GODOT 4.8</span>
-                    <span class="game-tag">GDSCRIPT</span>
-                    <span class="game-tag">SUPERNATURAL</span>
-                    <span class="game-tag">NEW YORK CITY</span>
-                    <span class="game-tag">IN DEVELOPMENT</span>
-                </div>
-
-                <!-- THE VISION -->
-
-                <h3 class="game-subtitle">01 — The Vision</h3>
-
-                <p>
-                    PROJECT ECLIPSE is an ambitious 3D open-world game
-                    concept set in a stylized, immersive version of
-                    New York City.
-                    Inspired by the visual atmosphere of
-                    Spider-Man: Into the Spider-Verse, the project
-                    combines a cinematic art direction, supernatural
-                    abilities, urban exploration and an evolving world.
-                    <br><br>
-                    The goal is to create a living version of New York,
-                    beginning with Manhattan and eventually expanding
-                    to all five boroughs.
-                    <br><br>
-                    The visual identity aims for a balance of
-                    approximately 55% realism and 45% stylization,
-                    combining detailed environments, expressive
-                    characters, cinematic lighting and a distinctive
-                    graphic treatment.
-                </p>
-
-                <!-- GAME GALLERY -->
-
-                <h3 class="game-subtitle">02 — Visual Development</h3>
-
-                <p class="section-description">
-                    Concept art, character references, environments
-                    and visual experiments. More images will be added
-                    as the project evolves.
-                </p>
-
-                <div class="game-gallery">
-
-                    <div class="image-card wide">
-                        <img src="eclipse1.jpg" alt="Project Eclipse New York environment"
-                             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                        <div class="image-placeholder" style="display:none">
-                            <span>🌆</span>
-                            <strong>NEW YORK CITY</strong>
-                            <small>Environment concept — Coming soon</small>
-                        </div>
-                    </div>
-
-                    <div class="image-card">
-                        <img src="eclipse2.jpg" alt="Project Eclipse character concept"
-                             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                        <div class="image-placeholder" style="display:none">
-                            <span>◈</span>
-                            <strong>MAIN CHARACTER</strong>
-                            <small>Coming soon</small>
-                        </div>
-                    </div>
-
-                    <div class="image-card">
-                        <img src="eclipse3.jpg" alt="Project Eclipse gameplay concept"
-                             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                        <div class="image-placeholder" style="display:none">
-                            <span>✦</span>
-                            <strong>GAMEPLAY</strong>
-                            <small>Coming soon</small>
-                        </div>
-                    </div>
-
-                    <div class="image-card">
-                        <img src="eclipse4.jpg" alt="Project Eclipse supernatural abilities"
-                             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                        <div class="image-placeholder" style="display:none">
-                            <span>⚡</span>
-                            <strong>ABILITIES</strong>
-                            <small>Coming soon</small>
-                        </div>
-                    </div>
-
-                    <div class="image-card">
-                        <img src="eclipse5.jpg" alt="Project Eclipse additional concept art"
-                             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                        <div class="image-placeholder" style="display:none">
-                            <span>✧</span>
-                            <strong>CONCEPT ART</strong>
-                            <small>Coming soon</small>
-                        </div>
-                    </div>
-
-                    <div class="image-card">
-                        <img src="eclipse6.jpg" alt="Project Eclipse additional artwork"
-                             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-
-                        <div class="image-placeholder" style="display:none">
-                            <span>◈</span>
-                            <strong>EXTRA VISUALS</strong>
-                            <small>Coming soon</small>
-                        </div>
-                    </div>
-
-                </div>
-
-
-                <!-- MAIN CHARACTER -->
-
-                <h3 class="game-subtitle">03 — Main Character: Amir</h3>
-
-                <p>
-                    Amir is the 15-year-old protagonist of the game.
-                    His visual identity is built around dark, curly hair
-                    with a taper, a youthful and expressive face,
-                    a black minimalist streetwear outfit and a
-                    distinctive eye that reveals his supernatural
-                    abilities.
-                    <br><br>
-                    His eye normally appears completely black with
-                    a tiny blue point. Its appearance changes when
-                    a power is activated.
-                </p>
-
-
-                <!-- FOUR ABILITIES -->
-
-                <h3 class="game-subtitle">04 — Four Supernatural Abilities</h3>
-
-                <div class="abilities">
-
-                    <div class="ability">
-                        <div class="number">01 / POWER</div>
-                        <h4>⚡ Lightning</h4>
-                        <p>
-                            A violet, black and blue visual signature.
-                            This ability gives Amir control over
-                            lightning and the power to slow down
-                            or temporarily stop time.
-                        </p>
-                    </div>
-
-                    <div class="ability">
-                        <div class="number">02 / POWER</div>
-                        <h4>🌙 Lunar</h4>
-                        <p>
-                            Available only at night. A crescent-shaped
-                            eye in green, blue and violet tones allows
-                            Amir to manipulate objects and his
-                            surroundings through telekinesis.
-                        </p>
-                    </div>
-
-                    <div class="ability">
-                        <div class="number">03 / POWER</div>
-                        <h4>🌀 Space</h4>
-                        <p>
-                            A cosmic visual effect associated with
-                            spatial distortion, teleportation
-                            and portals.
-                        </p>
-                    </div>
-
-                    <div class="ability">
-                        <div class="number">04 / POWER</div>
-                        <h4>✧ Reality</h4>
-                        <p>
-                            A luminous multicolored eye that allows
-                            temporary environmental alterations,
-                            energy constructs and combinations
-                            with other abilities.
-                        </p>
-                    </div>
-
-                </div>
-
-
-                <!-- TECHNICAL DEVELOPMENT -->
-
-                <h3 class="game-subtitle">05 — Technical Development</h3>
-
-                <p>
-                    The project is being developed with
-                    <strong>Godot 4.8</strong>, using GDScript
-                    and a modular architecture.
-                    <br><br>
-                    The initial foundation includes:
-                </p>
-
-                <div class="game-features">
-
-                    <div class="feature">
-                        <h4>Character Systems</h4>
-                        <p>
-                            Third-person character movement,
-                            walking, running, sprinting,
-                            jumping and a third-person camera system.
-                        </p>
-                    </div>
-
-                    <div class="feature">
-                        <h4>World Systems</h4>
-                        <p>
-                            Day/night cycle, seasonal system
-                            foundations and a 3D testing environment.
-                        </p>
-                    </div>
-
-                    <div class="feature">
-                        <h4>Game Infrastructure</h4>
-                        <p>
-                            Six save slots, settings,
-                            input configuration and modular architecture.
-                        </p>
-                    </div>
-
-                    <div class="feature">
-                        <h4>Supernatural Systems</h4>
-                        <p>
-                            Initial foundations for the Lightning
-                            and Lunar abilities.
-                        </p>
-                    </div>
-
-                </div>
-
-                <p style="margin-top:25px;">
-                    The project also includes a testing framework.
-                    Its creator reported 107 unit tests and 19
-                    end-to-end tests passing in the development
-                    environment.
-                </p>
-
-
-                <!-- DEVELOPMENT STATUS -->
-
-                <h3 class="game-subtitle">06 — Current Development Status</h3>
-
-                <p>
-                    PROJECT ECLIPSE is an ongoing independent
-                    game development project.
-                    The current foundation is in place, while
-                    major elements remain under development:
-                </p>
-
-                <ul class="status-list">
-                    <li>Complete New York environment.</li>
-                    <li>Final 3D protagonist model and animations.</li>
-                    <li>NPCs and artificial intelligence.</li>
-                    <li>Vehicles and urban activities.</li>
-                    <li>Complete supernatural ability systems.</li>
-                    <li>Missions, interactions and world events.</li>
-                </ul>
-
-
-                <!-- CREATIVE DIRECTION -->
-
-                <h3 class="game-subtitle">07 — Creative Direction</h3>
-
-                <p>
-                    PROJECT ECLIPSE is driven by a simple ambition:
-                    create an immersive urban world where exploration,
-                    character identity, supernatural abilities and
-                    visual storytelling come together.
-                    <br><br>
-                    <strong class="gradient-text">
-                        A city that feels alive. A character with
-                        extraordinary powers. A world without
-                        ordinary limits.
-                    </strong>
-                </p>
-
-                <p style="margin-top:25px;font-size:12px;">
-                    Concept, creative direction and project development: Amir.
-                </p>
-
-            </div>
-        </div>
-
-    </div>
-</section>
-
-
-<!-- =========================
-     CONTACT
-========================= -->
-
-<section id="contact">
-    <div class="container">
-
-        <div class="contact-box">
-
-            <div class="section-label">05 / GET IN TOUCH</div>
-
-            <h2>
-                Let's create <span class="gradient-text">something.</span>
-            </h2>
-
+        <div class="eclipse-intro">
+          <h3>About the project</h3>
+
+          <p>
+            PROJECT ECLIPSE is an ambitious 3D open-world game concept set
+            in a stylized, immersive version of New York City. Inspired by
+            the visual atmosphere of Spider-Man: Into the Spider-Verse,
+            the project combines a cinematic art direction, supernatural
+            abilities, urban exploration and an evolving world.
+          </p>
+
+          <div class="looking-for">
+            <strong>I'm looking for a developer</strong>
             <p>
-                Have an idea, a question or just want to connect?
-                Feel free to reach out.
+              PROJECT ECLIPSE is an independent project, and I'm currently
+              looking for someone with game development and programming
+              skills who could help me bring the concept further to life.
+              The project is still evolving, and collaboration could help
+              turn its ideas into a more complete game.
             </p>
+          </div>
 
-            <button class="email-button" id="copyEmail">
-                Copy my email ↗
-            </button>
-
-            <div id="copy-message"></div>
-
+          <p class="no-gameplay">
+            There are currently no gameplay screenshots or gameplay videos
+            to show. The project is presented here through its concept,
+            creative direction and development plans.
+          </p>
         </div>
+
+        <h3 class="eclipse-subtitle">The Vision</h3>
+        <div class="eclipse-intro">
+          <p>
+            The goal is to create a living version of New York, beginning
+            with Manhattan and eventually expanding to all five boroughs.
+          </p>
+          <p>
+            The visual identity aims for a balance of approximately
+            55% realism and 45% stylization, combining detailed environments,
+            expressive characters, cinematic lighting and a distinctive
+            graphic treatment.
+          </p>
+        </div>
+
+        <h3 class="eclipse-subtitle">Main Character — Amir</h3>
+        <div class="eclipse-intro">
+          <p>
+            Amir is the 15-year-old protagonist of the game.
+            His visual identity is built around:
+          </p>
+          <p>
+            • Dark, curly hair with a taper.<br>
+            • A youthful, expressive face.<br>
+            • A black, minimalist streetwear outfit.<br>
+            • A distinctive eye that reveals his supernatural abilities.
+          </p>
+          <p>
+            His eye normally appears completely black with a tiny blue point.
+            Its appearance changes when a power is activated.
+          </p>
+        </div>
+
+        <h3 class="eclipse-subtitle">Four Supernatural Abilities</h3>
+
+        <div class="ability-grid">
+          <article class="ability-card">
+            <div class="ability-number">01 — ABILITY</div>
+            <h4>Lightning</h4>
+            <p>
+              A violet, black and blue visual signature. This ability gives
+              Amir control over lightning and the power to slow down or
+              temporarily stop time.
+            </p>
+          </article>
+
+          <article class="ability-card">
+            <div class="ability-number">02 — ABILITY</div>
+            <h4>Lunar</h4>
+            <p>
+              Available only at night. A crescent-shaped eye in green,
+              blue and violet tones allows Amir to manipulate objects
+              and his surroundings through telekinesis.
+            </p>
+          </article>
+
+          <article class="ability-card">
+            <div class="ability-number">03 — ABILITY</div>
+            <h4>Space</h4>
+            <p>
+              A cosmic visual effect associated with spatial distortion,
+              teleportation and portals.
+            </p>
+          </article>
+
+          <article class="ability-card">
+            <div class="ability-number">04 — ABILITY</div>
+            <h4>Reality</h4>
+            <p>
+              A luminous multicolored eye that allows temporary
+              environmental alterations, energy constructs and
+              combinations with other abilities.
+            </p>
+          </article>
+        </div>
+
+        <h3 class="eclipse-subtitle">Technical Development</h3>
+        <div class="eclipse-intro">
+          <p>
+            The project is being developed with Godot 4.8, using GDScript
+            and a modular architecture.
+          </p>
+          <p>The initial foundation includes:</p>
+        </div>
+
+        <ul class="technical-list">
+          <li>Third-person character movement</li>
+          <li>Walking, running, sprinting and jumping</li>
+          <li>Third-person camera system</li>
+          <li>Day/night cycle</li>
+          <li>Seasonal system foundations</li>
+          <li>Six save slots</li>
+          <li>Settings and input configuration</li>
+          <li>Initial foundations for Lightning and Lunar</li>
+          <li>A 3D testing environment</li>
+          <li>Testing framework with 107 unit tests and 19 end-to-end tests reported as passing</li>
+        </ul>
+
+        <h3 class="eclipse-subtitle">Current Development Status</h3>
+        <div class="development-status">
+          <h4>Ongoing independent game development</h4>
+          <p>
+            The current foundation is in place, while major elements
+            remain under development:
+          </p>
+          <p>
+            • Complete New York environment<br>
+            • Final 3D protagonist model and animations<br>
+            • NPCs and artificial intelligence<br>
+            • Vehicles and urban activities<br>
+            • Complete supernatural ability systems<br>
+            • Missions, interactions and world events
+          </p>
+        </div>
+
+        <h3 class="eclipse-subtitle">Creative Direction</h3>
+        <div class="eclipse-intro">
+          <p>
+            PROJECT ECLIPSE is driven by a simple ambition: create an
+            immersive urban world where exploration, character identity,
+            supernatural abilities and visual storytelling come together.
+          </p>
+          <p class="gradient-text">
+            “A city that feels alive. A character with extraordinary powers.
+            A world without ordinary limits.”
+          </p>
+          <p>
+            Concept, creative direction and project development: Amir.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="eyebrow">Get in touch</div>
+          <h2>Let's <span class="gradient-text">connect.</span></h2>
+          <p>
+            Interested in my creations or PROJECT ECLIPSE?
+            You can reach me by email.
+          </p>
+
+          <button class="email-copy" id="copyEmail" type="button">
+            amirziad.id@gmail.com
+            <span>⧉</span>
+          </button>
+
+          <div class="copy-feedback" id="copyFeedback" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-content">
+      <span>© <span id="year"></span> BY AMIRz</span>
+      <span>Personal creative portfolio</span>
     </div>
-</section>
+  </footer>
 
-
-<!-- =========================
-     FOOTER
-========================= -->
-
-<footer>
-    <div class="container">
-        <p>
-            © <span id="year"></span> <strong>BY AMIRz</strong>.
-            Made with creativity and curiosity.
-        </p>
-    </div>
-</footer>
-
-
-<!-- =========================
-     LIGHTBOX
-========================= -->
-
-<div class="lightbox" id="lightbox">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">
-        ×
-    </button>
-
+  <!-- IMAGE LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" type="button" aria-label="Close image">×</button>
     <img id="lightboxImage" src="" alt="Expanded artwork">
-</div>
+  </div>
 
+  <script>
+    // THEME SWITCH
+    const themeToggle = document.getElementById("themeToggle");
 
-<!-- =========================
-     JAVASCRIPT
-========================= -->
+    function updateThemeButton() {
+      const isLight = document.body.classList.contains("light");
+      themeToggle.textContent = isLight ? "☾ Dark Mode" : "☀ Clear Mode";
+    }
 
-<script>
+    themeToggle.addEventListener("click", () => {
+      document.body.classList.toggle("light");
 
-/* =========================
-   THEME SWITCH
-========================= */
+      const isLight = document.body.classList.contains("light");
+      localStorage.setItem("amirz-theme", isLight ? "light" : "dark");
 
-const themeToggle = document.getElementById("themeToggle");
+      updateThemeButton();
+    });
 
-function updateThemeIcon() {
-    themeToggle.textContent =
-        document.body.classList.contains("light") ? "🌙" : "☀️";
-}
+    // Load saved theme
+    const savedTheme = localStorage.getItem("amirz-theme");
 
-themeToggle.addEventListener("click", () => {
-    document.body.classList.toggle("light");
+    if (savedTheme === "light") {
+      document.body.classList.add("light");
+    }
 
-    const isLight =
-        document.body.classList.contains("light");
+    updateThemeButton();
 
-    localStorage.setItem("amirTheme", isLight ? "light" : "dark");
+    // MOBILE MENU
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
 
-    updateThemeIcon();
-});
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+      menuToggle.textContent = navLinks.classList.contains("open") ? "✕" : "☰";
+    });
 
-const savedTheme = localStorage.getItem("amirTheme");
-
-if (savedTheme === "light") {
-    document.body.classList.add("light");
-}
-
-updateThemeIcon();
-
-
-/* =========================
-   MOBILE MENU
-========================= */
-
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-
-    menuToggle.textContent =
-        navLinks.classList.contains("active") ? "×" : "☰";
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-        navLinks.classList.remove("active");
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
         menuToggle.textContent = "☰";
+      });
     });
-});
 
+    // COPY EMAIL
+    const copyEmail = document.getElementById("copyEmail");
+    const copyFeedback = document.getElementById("copyFeedback");
 
-/* =========================
-   COPY EMAIL
-========================= */
+    copyEmail.addEventListener("click", async () => {
+      const email = "amirziad.id@gmail.com";
 
-const email = "amirziad.id@gmail.com";
-
-document.getElementById("copyEmail").addEventListener("click", async () => {
-
-    const message = document.getElementById("copy-message");
-
-    try {
+      try {
         await navigator.clipboard.writeText(email);
-        message.textContent = "✓ Email copied to clipboard!";
-    } catch (error) {
-        const temporaryInput = document.createElement("textarea");
-
-        temporaryInput.value = email;
-        temporaryInput.style.position = "fixed";
-        temporaryInput.style.opacity = "0";
-
-        document.body.appendChild(temporaryInput);
-        temporaryInput.select();
-
-        const successful = document.execCommand("copy");
-
-        temporaryInput.remove();
-
-        message.textContent = successful
-            ? "✓ Email copied to clipboard!"
-            : "Please copy manually: " + email;
-    }
-
-});
-
-
-/* =========================
-   IMAGE LIGHTBOX
-========================= */
-
-const lightbox = document.getElementById("lightbox");
-const lightboxImage = document.getElementById("lightboxImage");
-const lightboxClose = document.getElementById("lightboxClose");
-
-document.querySelectorAll(".image-card img").forEach(img => {
-
-    img.addEventListener("click", () => {
-
-        if (
-            img.style.display === "none" ||
-            !img.complete ||
-            img.naturalWidth === 0
-        ) {
-            return;
-        }
-
-        lightboxImage.src = img.src;
-        lightboxImage.alt = img.alt;
-        lightbox.classList.add("active");
-
+        copyFeedback.textContent = "Email copied!";
+      } catch (error) {
+        copyFeedback.textContent = "Please copy the email manually: " + email;
+      }
     });
 
-});
+    // IMAGE LIGHTBOX
+    function openLightbox(image) {
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImage = document.getElementById("lightboxImage");
 
-function closeLightbox() {
-    lightbox.classList.remove("active");
-    lightboxImage.src = "";
-}
-
-lightboxClose.addEventListener("click", closeLightbox);
-
-lightbox.addEventListener("click", event => {
-    if (event.target === lightbox) {
-        closeLightbox();
+      lightboxImage.src = image.src;
+      lightbox.classList.add("active");
     }
-});
 
-document.addEventListener("keydown", event => {
-    if (event.key === "Escape") {
-        closeLightbox();
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("active");
     }
-});
 
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        closeLightbox();
+      }
+    });
 
-/* =========================
-   FOOTER YEAR
-========================= */
-
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-</script>
+    // CURRENT YEAR
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
